@@ -298,6 +298,10 @@ def main():
         "dimensions_ecrites": n_dims,
         "erreurs": {"articles": err_items, "metachamps": err_meta},
         "echantillon": sample,
+        "structure": {
+            k: [it.get(k) for it in items if it.get(k)][:3]
+            for k in ("package", "volumes", "order_multiple", "min_order_amount")
+        },
     })
 
 
