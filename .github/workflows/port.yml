@@ -1,0 +1,30 @@
+name: Truffeo - Report du transport dans le prix (Hofman)
+
+on:
+  push:
+    branches: [claude/poids-hofman]
+    paths:
+      - port_dans_prix.py
+      - .github/workflows/port.yml
+
+concurrency:
+  group: truffeo-port
+  cancel-in-progress: false
+
+jobs:
+  port:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Report du transport dans le prix
+        env:
+          HOFMAN_API_KEY: ${{ secrets.HOFMAN_API_KEY }}
+          SHOPIFY_TOKEN:  ${{ secrets.SHOPIFY_TOKEN }}
+          SHOPIFY_STORE:  ${{ secrets.SHOPIFY_STORE }}
+          DRY_RUN: "true"
+        run: python port_dans_prix.py
