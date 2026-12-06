@@ -1,0 +1,45 @@
+name: Truffeo - Poids, dimensions et prix d'achat Hofman
+
+on:
+  push:
+    branches: [claude/poids-hofman]
+    paths:
+      - maj_poids_hofman.py
+      - .github/workflows/poids.yml
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Simulation (rapport seulement, aucune ecriture produit)"
+        type: boolean
+        default: true
+
+concurrency:
+  group: truffeo-poids
+  cancel-in-progress: false
+
+jobs:
+  poids:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install requests
+
+      - name: Poids, dimensions et prix d'achat
+        env:
+          HOFMAN_API_KEY: ${{ secrets.HOFMAN_API_KEY }}
+          SHOPIFY_TOKEN:  ${{ secrets.SHOPIFY_TOKEN }}
+          SHOPIFY_STORE:  ${{ secrets.SHOPIFY_STORE }}
+          # Sur un push : simulation tant que POIDS_ECRIRE vaut "false".
+          POIDS_ECRIRE: "false"
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || 'true' }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = "push" ] && [ "$POIDS_ECRIRE" = "true" ]; then
+            export DRY_RUN=false
+          fi
+          python maj_poids_hofman.py
