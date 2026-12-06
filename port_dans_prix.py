@@ -49,14 +49,14 @@ EXCEPTIONS = [
 ITEMS_QUERY = """
 query($id: ID!, $cursor: String) {
   deliveryProfile(id: $id) {
-    profileItems(first: 50, after: $cursor) {
+    profileItems(first: 10, after: $cursor) {
       pageInfo { hasNextPage endCursor }
       nodes {
         product { id title status }
-        variants(first: 100) {
+        variants(first: 30) {
           nodes {
             id title price compareAtPrice
-            inventoryItem { inventoryLevels(first: 10) { nodes { location { name } } } }
+            inventoryItem { inventoryLevels(first: 3) { nodes { location { name } } } }
           }
         }
       }
