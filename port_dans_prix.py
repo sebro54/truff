@@ -187,4 +187,17 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except Exception as exc:
+        # Journaux publics : l'erreur est rangee dans le metachamp boutique.
+        import traceback
+        shop_id = core.gql("{ shop { id } }")["shop"]["id"]
+        core.gql("""
+        mutation($m: [MetafieldsSetInput!]!) {
+          metafieldsSet(metafields: $m) { userErrors { field message } }
+        }""", {"m": [{"ownerId": shop_id, "namespace": "truffeo",
+                      "key": "rapport_port_dans_prix", "type": "json",
+                      "value": json.dumps({"erreur": repr(exc)[:500],
+                                           "trace": traceback.format_exc()[-1500:]})}]})
+        raise
