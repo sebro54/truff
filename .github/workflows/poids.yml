@@ -36,7 +36,7 @@ jobs:
           SHOPIFY_TOKEN:  ${{ secrets.SHOPIFY_TOKEN }}
           SHOPIFY_STORE:  ${{ secrets.SHOPIFY_STORE }}
           # Sur un push : simulation tant que POIDS_ECRIRE vaut "false".
-          POIDS_ECRIRE: "false"
+          POIDS_ECRIRE: "true"
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || 'true' }}
         run: |
           if [ "$GITHUB_EVENT_NAME" = "push" ] && [ "$POIDS_ECRIRE" = "true" ]; then

@@ -212,6 +212,8 @@ def main():
     log.info("=== Poids, dimensions et prix d'achat Hofman ===")
     items = core.get_hofman_variants()
     keys, fields, units = detect_fields(items)
+    # Dans le flux Hofman, poids (kg) et dimensions (cm) sont dans "package" :
+    # consumer_net_weight, consumer_size_length / _width / _height.
     log.info(f"  Champs du flux : {', '.join(keys)}")
     for name, key in fields.items():
         log.info(f"  {name} -> {key or 'introuvable'} "
@@ -241,22 +243,23 @@ def main():
         n_match += 1
 
         inp, dims = {}, {}
-        if fields["poids"]:
+        pkg = it.get("package") if isinstance(it.get("package"), dict) else {}
+        w = num(pkg.get("consumer_net_weight"))
+        if w is None and fields["poids"]:
             w = num(it.get(fields["poids"]))
-            if w is not None:
-                kg = round(w * units["poids"][0], 3)
-                inp["measurement"] = {"weight": {"value": kg, "unit": "KILOGRAMS"}}
-                n_weight += 1
+        if w is not None:
+            inp["measurement"] = {"weight": {"value": round(w, 3), "unit": "KILOGRAMS"}}
+            n_weight += 1
         cost = num(it.get("your_price_ex_vat"))
         if cost is not None:
             inp["cost"] = f"{cost:.2f}"
             n_cost += 1
-        for name in ("longueur", "largeur", "hauteur"):
-            key = fields[name]
-            if key:
-                d = num(it.get(key))
-                if d is not None:
-                    dims[name] = round(d * units[name][0], 1)
+        for name, key in (("longueur", "consumer_size_length"),
+                          ("largeur", "consumer_size_width"),
+                          ("hauteur", "consumer_size_height")):
+            d = num(pkg.get(key))
+            if d is not None:
+                dims[name] = round(d, 1)
         if dims:
             n_dims += 1
             for name, cm in dims.items():
