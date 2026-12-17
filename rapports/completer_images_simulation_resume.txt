@@ -1,6 +1,6 @@
 Mode : SIMULATION
 Fiches avec images Hofman et sous l'objectif : 1194
-Statuts : {'rien-a-ajouter': 265, 'simulation': 929}
-Images ajoutees : 1898
-Fiches qui atteignent 3 images HD apres ajout : 271
-Fiches avec images existantes remplacables par une version HD : 22
+Statuts : {'rien-a-ajouter': 938, 'simulation': 256}
+Images ajoutees : 777
+Fiches qui atteignent 3 images HD apres ajout : 147
+Fiches avec images existantes remplacables par une version HD : 27
