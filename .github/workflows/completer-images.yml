@@ -9,6 +9,7 @@ on:
     paths:
       - "completer_images.py"
       - "config/completer_images_dry_run"
+      - "config/completer_images_limit"
       - ".github/workflows/completer-images.yml"
 
 permissions:
@@ -38,6 +39,7 @@ jobs:
           HOFMAN_API_KEY: ${{ secrets.HOFMAN_API_KEY }}
         run: |
           export DRY_RUN="$(tr -d '[:space:]' < config/completer_images_dry_run)"
+          export LIMIT="$(cat config/completer_images_limit 2>/dev/null | tr -d "[:space:]")"
           python completer_images.py
 
       - name: Enregistrer le rapport

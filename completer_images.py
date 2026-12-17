@@ -39,7 +39,7 @@ MIN_SIDE = int(os.environ.get("MIN_SIDE", "800"))
 TARGET = int(os.environ.get("TARGET_IMAGES", "3"))
 MAX_TOTAL = int(os.environ.get("MAX_TOTAL", "8"))
 MAX_SHARED = int(os.environ.get("MAX_SHARED", "3"))
-LIMIT = int(os.environ.get("LIMIT", "0"))  # 0 = pas de limite
+LIMIT = int(os.environ.get("LIMIT") or 0)  # 0 = pas de limite
 OUT_DIR = "rapports"
 
 if not SHOPIFY_TOKEN or not SHOPIFY_STORE or not HOFMAN_API_KEY:
