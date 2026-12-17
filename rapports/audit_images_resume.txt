@@ -1,0 +1,501 @@
+Flux Hofman : 4463 references
+Champs de l'article Hofman : article_number, brand, categories, countries, country_of_origin, created_at, created_at_formatted, downloads, ean, expected_delivery_date, expected_delivery_date_formatted, images, in_stock, is_adr_product, is_cascade_product, is_kba_product, is_kong_product, is_private_label_product, is_reg_nl_product, is_ura_product, is_vet_product, is_visible_for_consumers, list_price_ex_vat, materials, min_order_amount, not_suitable_for_sales, order_multiple, package, price_ex_vat, price_inc_vat, product_full_description, product_name, product_short_description, statistical_number, updated_at, updated_at_formatted, vat_percentage, volumes, warning_cons, your_price_ex_vat
+Champs contenant des URL d'image (nb d'occurrences) :
+  images : 12247
+  downloads : 707
+Exemple d'article (tronque) :
+{"ean": "8712721920223", "article_number": "ACTI004", "brand": "Veip", "product_name": "Veip Activet 5 l", "product_short_description": "<p>Huidreinigingsmiddel voor dieren.</p>", "product_full_description": "<p><span style=\"font-size: 10pt;\"><strong>Huidreinigingsmiddel voor dieren</strong></span><br /><span style=\"font-size: 10pt;\">Activet is een neutraal preoperatief huidreinigingsmiddel voor dieren. In verdunde vorm te gebruiken om dieren te wassen.</span><br /><br /><span style=\"font-size: 10pt;\"><strong>Wat is Activet?</strong></span><br /><span style=\"font-size: 10pt;\">Activet is een neutraal huidreinigingsmiddel voor dieren, maar het kan ook gebruikt worden voor de reiniging van voorwerpen en materialen in dierenverblijfplaatsen. Het middel reinigt en ontvet de dierenhuid en vacht. Tevens wordt de bloedcirculatie gestimuleerd. De shampoo is vriendelijk voor de huid, voorkomt roodheid of irritaties en heeft een aangename geur.</span><br /><br /><span style=\"font-size: 10pt;\">Activet heeft een uitstekend reinigend vermogen en wordt gebruikt binnen de agrarische en veterinaire sector om dieren te reinigen voor bijvoorbeeld keuringen, shows, demonstraties of pre-operatief wassen.&nbsp;Dit product heeft een neutrale pH en is daarom mild voor huid en haar en kan indien gewenst dagelijks worden gebruikt. Het huidreinigingsmiddel bevat de huid stimulerende stoffen eucalyptus en menthol.</span><br /><br /><span style=\"font-size: 10pt;\"><strong>Voordelen</strong></s
+
+Fiches actives : 6879  (HD = plus petit cote >= 1000 px, objectif 3 images HD)
+marque;ok;pas-assez-hd;pas-assez;aucune-image;total
+TOTAL;546;1148;5181;4;6879
+Topmast;80;79;327;0;486
+Phoenix Universal;2;34;282;0;318
+KONG;99;149;67;0;315
+Doogy;1;27;206;0;234
+Idealdog;0;23;167;0;190
+AFP;34;34;98;0;166
+Red Dingo;0;7;146;0;153
+Doogy Classic;0;29;123;0;152
+Bubimex;0;5;111;0;116
+Doogy Fashion;0;16;89;0;105
+Aesculap;0;5;97;0;102
+Excellent Horse;29;8;59;0;96
+Beaphar;0;3;92;0;95
+Générique;17;18;55;1;91
+ZoneGuard;2;18;64;0;84
+Excellent;19;15;45;0;79
+Renske;0;2;76;0;78
+Chuckit!;27;13;37;0;77
+Chadog;1;10;66;0;77
+eBarf;2;0;73;0;75
+Doogy Glam;0;1;74;0;75
+Voskes;0;3;70;0;73
+Bobby;0;1;64;0;65
+Petsafe;0;19;43;0;62
+Knock Pest;20;4;36;0;60
+Wahl;2;5;52;0;59
+Ladybel;0;1;58;0;59
+Farm Food;0;1;52;0;53
+Biogance;0;0;53;0;53
+Psh (pet Skin Healthcare);0;3;50;0;53
+Oster;0;0;53;0;53
+Dog Comets;34;12;6;0;52
+Pedigree;0;3;49;0;52
+Dog Generation;0;0;50;0;50
+Andis;0;4;43;0;47
+Savic;0;8;38;0;46
+Vplast;8;18;19;0;45
+Pawise;8;8;29;0;45
+Anju Beauté;0;0;45;0;45
+Hupple;0;4;40;0;44
+Excellent Pets;11;8;24;0;43
+Zolux;0;9;33;0;42
+Hofman Pest Control;4;7;28;0;39
+Croci;0;2;37;0;39
+Whimzees;0;0;39;0;39
+Heiniger;0;2;36;0;38
+Ehaso;0;0;37;0;37
+Les Filous;0;9;27;0;36
+Idealcut;0;1;35;0;36
+Monopets;0;0;36;0;36
+Beeztees;0;4;31;0;35
+Oh My Cat;0;3;32;0;35
+Yeowww!;5;5;24;0;34
+Morgan;0;0;34;0;34
+Jarco;0;0;33;0;33
+Kerbl;2;3;26;0;31
+Biofood;0;1;30;0;31
+Khara;0;0;30;0;30
+Stuzzy;0;1;27;0;28
+Roseline;0;0;28;0;28
+K9 Competition;0;2;25;0;27
+Animology;6;8;11;0;25
+King;0;0;25;0;25
+Versele Laga;0;0;25;0;25
+Flexi;0;11;13;0;24
+Jolly Pets;2;17;5;0;24
+Almo Nature;0;6;18;0;24
+Sibel;0;3;21;0;24
+JW;0;1;21;0;22
+Mesto;1;11;10;0;22
+Trixie;0;3;19;0;22
+Wellness CORE;0;3;19;0;22
+Pethead;0;17;4;0;21
+Cesar;0;0;21;0;21
+Eat Slow Live Longer;18;2;0;0;20
+Saniterpen;0;2;18;0;20
+Biovetol;0;8;12;0;20
+Schesir;0;7;13;0;20
+Smølke;0;1;18;0;19
+Ezydog;0;3;16;0;19
+Moderna;0;0;19;0;19
+Boerenwinkel;0;1;17;0;18
+Moser;0;3;15;0;18
+Birchmeier;0;3;14;0;17
+Growl;0;16;0;0;16
+Wolfood;13;0;3;0;16
+Deli Nature;0;9;7;0;16
+Versele-Laga;0;0;15;0;15
+Oh My Dog;0;1;14;0;15
+GimCat;0;8;7;0;15
+Idealplant;0;0;15;0;15
+Anka;0;4;11;0;15
+Braaaf;4;0;10;0;14
+Coolpets;5;1;8;0;14
+Ok-Plast;0;1;13;0;14
+Chewies;0;13;1;0;14
+Prins;0;1;13;0;14
+Sure Petcare;0;3;11;0;14
+Petstro;0;1;13;0;14
+Chuck It;0;8;6;0;14
+Pegase Universal;0;3;11;0;14
+Edgard & Cooper;0;13;0;0;13
+Dogsuppy;0;6;7;0;13
+Addicted!;5;7;0;0;12
+Outward Hound;6;3;3;0;12
+Yarrah;0;1;11;0;12
+Finecto+;0;0;12;0;12
+Technivet;0;4;8;0;12
+Paardenpraat TV;5;0;6;0;11
+Supreme;0;4;7;0;11
+Bunny;0;0;11;0;11
+Resoluut;3;3;4;0;10
+Arppe;0;1;9;0;10
+Metazoa;0;3;7;0;10
+Optilife;0;0;10;0;10
+PestWest;0;3;6;0;9
+Royal Dry;4;2;3;0;9
+Hartog;0;4;5;0;9
+Bunny Nature;0;6;3;0;9
+Sanicat;0;0;9;0;9
+Rodi;0;0;9;0;9
+Flexit;0;2;7;0;9
+Hery;0;0;9;0;9
+Show Tech;0;2;7;0;9
+Sans Marque;0;0;9;0;9
+Difac;0;0;9;0;9
+Varta;0;0;9;0;9
+Gobel;1;1;6;0;8
+Bunny Puppy;0;8;0;0;8
+Wild Life Collection;1;2;5;0;8
+YowUp!;0;1;7;0;8
+2 Glow;8;0;0;0;8
+PeeWee;0;0;8;0;8
+Halti;0;0;8;0;8
+Ebi;0;0;8;0;8
+Cat'S Fashion;0;0;8;0;8
+Hamiform;0;0;8;0;8
+Nylabone;0;0;8;0;8
+Marchioro;0;0;7;0;7
+Dräger;1;2;4;0;7
+Petmate;3;1;3;0;7
+Robocat;5;2;0;0;7
+Smoofl;0;5;2;0;7
+Inaba;0;4;3;0;7
+Biokat's;0;4;3;0;7
+Adaptil;0;2;5;0;7
+Kivo;0;1;6;0;7
+Camon;0;1;6;0;7
+Proden Plaque Off;0;0;7;0;7
+Desodor 2d / 3d;0;0;7;0;7
+Simpsons;0;0;7;0;7
+Edgard&Cooper;0;0;7;0;7
+Birdshield;2;1;3;0;6
+Goo-eez;6;0;0;0;6
+Horslyx;0;1;5;0;6
+Relaxopet;0;1;5;0;6
+Tickless;1;2;3;0;6
+DOOGY;0;2;4;0;6
+IdealDog;0;3;3;0;6
+Garvo;0;5;1;0;6
+Beyers;0;1;5;0;6
+HG;0;0;6;0;6
+Feliway;0;4;2;0;6
+Weenect;0;1;4;1;6
+PUUR;0;2;4;0;6
+Greyhound;0;0;6;0;6
+Canys;0;0;6;0;6
+Coachi;0;4;2;0;6
+Duvoplus;0;0;6;0;6
+Ji-Chuan;0;0;6;0;6
+GimDog;0;0;6;0;6
+Barf2go;0;0;6;0;6
+Duvo+;0;1;4;0;5
+Cat Dancer;1;0;4;0;5
+Catmoji;3;2;0;0;5
+FantaZoo;0;5;0;0;5
+FlowZone;0;0;5;0;5
+Gloria;0;0;5;0;5
+PoopyGo;4;0;1;0;5
+Shield Up;0;0;5;0;5
+Spotted! Pro;1;1;3;0;5
+Zenpet;1;3;1;0;5
+RED DINGO;0;4;1;0;5
+Wouapy;0;1;4;0;5
+Doogy Sport;0;1;4;0;5
+Arden Grange;0;3;2;0;5
+Sheba;0;3;2;0;5
+CSI;0;0;5;0;5
+Petstages;0;2;3;0;5
+Universal;0;0;5;0;5
+Vos Chiens Magazine;0;1;4;0;5
+Naiomy;0;0;5;0;5
+Nanosanitas;0;0;5;0;5
+Wesseling;0;1;4;0;5
+Herm Spreng;0;0;5;0;5
+Pet Rebellion;0;3;2;0;5
+Grande Finale;0;0;5;0;5
+Sans marque;2;0;3;0;5
+Jolly;0;0;5;0;5
+Jack Doggies;0;0;5;0;5
+YamiPets;0;0;5;0;5
+Easy Walk;0;3;1;0;4
+Hozies;0;4;0;0;4
+Bürsten Walter;0;0;4;0;4
+Let's Sleep;0;4;0;0;4
+Insect-O-Cutor;1;0;3;0;4
+Nightwalk;1;3;0;0;4
+Curadle;0;2;2;0;4
+Lucky Horse;0;0;4;0;4
+Plouf;0;0;4;0;4
+ZOLUX;0;0;4;0;4
+PHOENIX UNIVERSAL;0;1;3;0;4
+LES FILOUS;0;0;4;0;4
+VITALstyle;0;2;2;0;4
+Tiny Friends Farm;0;4;0;0;4
+Rokus;0;1;3;0;4
+CliNiC;0;0;4;0;4
+Cat's Best;0;2;2;0;4
+Catsan;0;1;3;0;4
+Beco;0;2;2;0;4
+Allspan;0;1;3;0;4
+Petosan;0;2;2;0;4
+PowAir;0;1;3;0;4
+Vetramil;0;2;2;0;4
+PetCooking;0;0;4;0;4
+Ysaky;0;0;4;0;4
+Wolfsblut;0;0;4;0;4
+Fokker;0;0;4;0;4
+HDV;0;1;3;0;4
+Petfoodie;0;0;4;0;4
+Besger Pet;0;3;0;0;3
+Bodyguard;0;3;0;0;3
+Cozy Dog;0;0;3;0;3
+eMitter;1;0;2;0;3
+Gevelfix;0;1;2;0;3
+Mr. Dutch;0;0;3;0;3
+Raxit;1;1;1;0;3
+Takara;0;1;2;0;3
+Hay Slow Feeder;2;0;1;0;3
+BEAPHAR;0;0;3;0;3
+BIOGANCE;0;0;3;0;3
+Petlux;1;0;2;0;3
+Ownat;0;0;3;0;3
+Hill's;0;2;1;0;3
+Chipsi;0;3;0;0;3
+Gourmet;0;3;0;0;3
+Pro Plan;0;1;2;0;3
+Flexadin;0;2;1;0;3
+Earth Rated;0;1;2;0;3
+Mini Hemp;0;1;2;0;3
+Douxo;0;2;1;0;3
+Leucillin;0;1;2;0;3
+Phytonics;0;0;3;0;3
+Ax Shop Hair;0;0;3;0;3
+Advantage / Advantix;0;1;2;0;3
+Powair;0;0;3;0;3
+Phoenix;0;1;2;0;3
+Litter Genie;0;3;0;0;3
+Nina Ottosson;0;1;2;0;3
+Jw;0;2;1;0;3
+Octoprotect;0;0;3;0;3
+Jaguar;0;0;3;0;3
+Article congelé;0;0;3;0;3
+Dentalife;0;0;3;0;3
+Ferplast;1;0;1;0;2
+Robinson Animal Healthcare;0;0;2;0;2
+Ballistol;0;0;2;0;2
+Bovi Hoof Care;0;0;2;0;2
+Antahi;0;0;2;0;2
+Floss Toss Natural Dental Ropes;0;2;0;0;2
+Floss Toss;0;1;1;0;2
+Flybuster;1;1;0;0;2
+Gaun;1;1;0;0;2
+Groomers Secret;1;1;0;0;2
+Minus One;0;0;2;0;2
+Luchs;0;0;2;0;2
+Gorilla Traps;0;0;2;0;2
+Eau de Paws;0;2;0;0;2
+Polti;1;1;0;0;2
+Proper Pets;0;2;0;0;2
+Calmoo;0;0;2;0;2
+Renofix;0;1;1;0;2
+Ruffwood;0;2;0;0;2
+Sticky Trap;0;0;2;0;2
+Maximus;1;1;0;0;2
+PETSAFE;0;2;0;0;2
+Keron;0;2;0;0;2
+Nara;1;1;0;0;2
+Mouseshield;0;0;2;0;2
+Dog Génération;0;0;2;0;2
+ANKA;0;0;2;0;2
+DOOGY SPORT;0;1;1;0;2
+EHASO;0;0;2;0;2
+EZYDOG;0;0;2;0;2
+HALTI;0;2;0;0;2
+BIOFOOD;0;0;2;0;2
+CANYS;0;0;2;0;2
+OH MY DOG;0;0;2;0;2
+La Meute Trufféo;1;0;0;1;2
+Whiskas;0;2;0;0;2
+Felix;0;2;0;0;2
+JR Farm;0;1;1;0;2
+CéDé;0;1;1;0;2
+Kittyfriend;0;0;2;0;2
+Trailstone;0;1;1;0;2
+Pet's Dream;0;1;1;0;2
+EasyPets;0;1;1;0;2
+Iceland Pet;0;0;2;0;2
+Pharma.pet;0;2;0;0;2
+Baskerville;0;1;1;0;2
+Pet Head;0;0;2;0;2
+Philips;0;0;2;0;2
+ProDen PlaqueOff;0;0;2;0;2
+Cernunos;0;2;0;0;2
+Seresto;0;0;2;0;2
+Kikkerland;0;0;2;0;2
+Hunter;0;2;0;0;2
+Puck;0;0;2;0;2
+Puppia;0;0;2;0;2
+Carsafe;0;2;0;0;2
+Dog Attitude;0;1;1;0;2
+Bossini;0;0;2;0;2
+Bite Force;0;0;2;0;2
+Gd.edi.;0;0;2;0;2
+Chewise;0;0;2;0;2
+Young Line;0;0;2;0;2
+Meteor;0;0;2;0;2
+Tikima;0;1;1;0;2
+Kissgrooming;0;2;0;0;2
+Mutexil;0;1;1;0;2
+Keller;0;0;2;0;2
+Hofman Animal Care;1;0;1;0;2
+Dog activity;1;0;0;0;1
+Travelaire;1;0;0;0;1
+FURminator;0;0;1;0;1
+Afrast;0;1;0;0;1
+Camelion;0;0;1;0;1
+Biolock;0;0;1;0;1
+Bird Free;0;1;0;0;1
+Birrdeeez;0;0;1;0;1
+BoxClean;0;0;1;0;1
+Compaws;1;0;0;0;1
+TaonX;0;0;1;0;1
+Doggy Fun;0;0;1;0;1
+Duo;0;0;1;0;1
+Forest Friends;0;1;0;0;1
+Fuzzle;0;1;0;0;1
+Hofman Garden Care;0;0;1;0;1
+Hoy Hoy;1;0;0;0;1
+KerbEX;0;1;0;0;1
+Dog Armor;1;0;0;0;1
+Ketrop;1;0;0;0;1
+Insectron;0;0;1;0;1
+Brandenburg;0;0;1;0;1
+Mustolet;0;0;1;0;1
+Olan;0;1;0;0;1
+Allflex;0;0;1;0;1
+Outward Hound (Kyjen);1;0;0;0;1
+Montreal;0;0;1;0;1
+Processierups Gel;0;0;1;0;1
+Skipper;0;0;1;0;1
+VisionSmart;0;0;1;0;1
+HIKMICRO;0;1;0;0;1
+Zedan;0;0;1;0;1
+Zee.dog;0;1;0;0;1
+Halo;0;0;1;0;1
+BASKERVILLE;0;1;0;0;1
+VentiBrush;0;0;1;0;1
+Ultimate Muzzle;0;1;0;0;1
+PowerFlex;0;0;1;0;1
+Walter Brush;1;0;0;0;1
+Fun;0;0;1;0;1
+Covalliero;0;0;1;0;1
+Gamma Vittles Vault;0;0;1;0;1
+Tubbease;0;1;0;0;1
+Horse Armor;0;0;1;0;1
+Horse Fly Trap;0;0;1;0;1
+Loer;0;1;0;0;1
+MacWet;0;0;1;0;1
+Dimartino;0;0;1;0;1
+Devoko;1;0;0;0;1
+Comfortbay;0;1;0;0;1
+Beau&Bess;0;1;0;0;1
+Sol-Vex;0;0;1;0;1
+Fluo-NP;0;1;0;0;1
+Larvenol;0;0;1;0;1
+Maxi;0;1;0;0;1
+Mouse & Rat Stop;1;0;0;0;1
+NetNox;0;0;1;0;1
+CavitySafe;0;1;0;0;1
+Tyvek;0;1;0;0;1
+Q-Chem;0;0;1;0;1
+INKBIRD;0;1;0;0;1
+Dentidog;0;0;1;0;1
+Elanco;0;1;0;0;1
+Héry;0;0;1;0;1
+CROCI;0;0;1;0;1
+DOOGY GLAM;0;0;1;0;1
+ULTRON;0;0;1;0;1
+YSAKY;0;0;1;0;1
+JI-CHUAN;0;0;1;0;1
+JAGUAR;0;0;1;0;1
+TECHNIVET;0;0;1;0;1
+HERY;0;0;1;0;1
+DOG GENERATION;0;0;0;1;1
+BIOVETOL;0;1;0;0;1
+LADYBEL;0;0;1;0;1
+KHARA;0;0;1;0;1
+K9 COMPETITION;0;0;1;0;1
+PET HEAD;0;0;1;0;1
+DOOGY CLASSIC;0;1;0;0;1
+GD.EDI.;0;1;0;0;1
+Rcom;0;0;1;0;1
+Acana;0;1;0;0;1
+Eukanuba;0;1;0;0;1
+Home Friends;0;1;0;0;1
+Purina ONE;0;1;0;0;1
+Perfect Fit;0;1;0;0;1
+IAMS;0;1;0;0;1
+Catisfactions;0;1;0;0;1
+Malanico;0;1;0;0;1
+Eurokat's;0;0;1;0;1
+Breeder Celect;0;1;0;0;1
+Joe's Cat;0;0;1;0;1
+Horta;0;1;0;0;1
+Plospan;0;0;1;0;1
+Sivocat;0;1;0;0;1
+Woody Cat;0;0;1;0;1
+World's Best Cat Litter;0;1;0;0;1
+ETI;0;0;1;0;1
+Back-2-Nature;0;1;0;0;1
+Little Friends;0;0;1;0;1
+The Natural Pet Brand;0;1;0;0;1
+Supreme Petfoods;0;0;1;0;1
+Bach;0;0;1;0;1
+Dog's Best;0;0;1;0;1
+Doils;0;0;1;0;1
+Posh Puppy;0;0;1;0;1
+Ecodor;0;0;1;0;1
+Fassisi;0;1;0;0;1
+FestyBites;0;1;0;0;1
+Grizzly;0;1;0;0;1
+Stop!;0;1;0;0;1
+ThunderShirt;0;1;0;0;1
+YOKUU;0;1;0;0;1
+IdealCut;0;0;1;0;1
+Lifland;0;1;0;0;1
+PetSafe;0;0;1;0;1
+Hindes;0;0;1;0;1
+Comed;0;0;1;0;1
+Magnet;0;0;1;0;1
+Bamboo Stick;0;0;1;0;1
+Vitacoat;0;0;1;0;1
+Tick Twister;0;1;0;0;1
+Matex;0;0;1;0;1
+Le Vrai Professionnel;0;0;1;0;1
+Sopromod;0;0;1;0;1
+Grommerwerk;0;1;0;0;1
+Genia;0;1;0;0;1
+Pet Corrector;0;1;0;0;1
+Innotek;0;0;1;0;1
+Technivet Beddings;0;1;0;0;1
+Proveto;0;0;1;0;1
+Karli;0;0;1;0;1
+Dogloo;0;0;1;0;1
+Dream And Dare;0;0;1;0;1
+Travel;0;0;1;0;1
+Seko;0;0;1;0;1
+Flamingo;0;0;1;0;1
+Boomer Ball;0;1;0;0;1
+Konforel;0;0;1;0;1
+Ultron;0;0;1;0;1
+Gm;0;0;1;0;1
+Saint Marc;0;0;1;0;1
+Ecolab;0;0;1;0;1
+Giss;0;0;1;0;1
+Anios;0;0;1;0;1
+Nature Spa;0;0;1;0;1
+Jinkies;0;0;1;0;1
+RugBe;0;1;0;0;1
+Catstages;0;0;1;0;1
+CSI Urine;0;0;1;0;1
+Maya;0;0;1;0;1
+HempFlax;0;0;1;0;1
+Hemparade;0;0;1;0;1
+Vigor&Sage;0;0;1;0;1
+DOUXO SPA;0;0;1;0;1
+Kivo Petfood;1;0;0;0;1
+
+A traiter : 6333, dont 1194 avec des images dans le flux Hofman
