@@ -1,0 +1,5 @@
+id,titre,statut,images_avant,hd_avant,ajoutees,images_apres,hd_apres,objectif_atteint,ignorees,remplacables,urls_ajoutees
+15396769202553,Addicted! Balle,rien-a-ajouter,4,1,0,4,1,non,trop-petite=1 deja-presente=1 generique=2,,
+15396769235321,Addicted! Bâton avec Souris et Plumes,ajoute,4,1,2,6,2,non,generique=2,,https://api-prod.hofmananimalcare.nl/storage/media/11680/ADDI014+2.png https://api-prod.hofmananimalcare.nl/storage/media/12083/ADDI014.png
+15396769300857,Addicted! Bâton avec Balles et Plumes,ajoute,4,0,2,6,0,non,generique=2,,https://api-prod.hofmananimalcare.nl/storage/media/12377/ADDI017.png https://api-prod.hofmananimalcare.nl/storage/media/7702/ADDI017+2.png
+15396769333625,Addicted! Oiseau avec Plumes,ajoute,4,0,1,5,0,non,trop-petite=1 generique=2,,https://api-prod.hofmananimalcare.nl/storage/media/7112/ADDI018.png
