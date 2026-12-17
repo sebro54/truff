@@ -1,0 +1,46 @@
+name: Truffeo - Audit images produit
+
+# Lecture seule cote Shopify et Hofman. Le rapport est commite dans rapports/.
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - "claude/**"
+    paths:
+      - "audit_images.py"
+      - ".github/workflows/audit-images.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: truffeo-audit-images
+  cancel-in-progress: true
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install requests
+
+      - name: Audit
+        env:
+          SHOPIFY_TOKEN:  ${{ secrets.SHOPIFY_TOKEN }}
+          SHOPIFY_STORE:  ${{ secrets.SHOPIFY_STORE }}
+          HOFMAN_API_KEY: ${{ secrets.HOFMAN_API_KEY }}
+        run: python audit_images.py
+
+      - name: Enregistrer le rapport
+        run: |
+          git config user.name "truffeo-audit"
+          git config user.email "actions@users.noreply.github.com"
+          git add rapports/
+          git commit -m "Rapport d'audit des images produit" || exit 0
+          git push
