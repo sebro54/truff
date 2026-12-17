@@ -18,6 +18,8 @@ DRY_RUN=true (defaut) : n'ecrit rien, produit le rapport de ce qui serait fait.
 
 import io
 import os
+import re
+from urllib.parse import unquote
 import csv
 import sys
 import json
@@ -155,7 +157,12 @@ def fetch_info(url):
             if r.status_code == 200:
                 im = Image.open(io.BytesIO(r.content))
                 w, h = im.size
-                g = im.convert("L").resize((9, 8), Image.LANCZOS)
+                # Transparence aplatie sur blanc : un PNG detoure et sa copie
+                # Shopify doivent donner la meme empreinte.
+                im = im.convert("RGBA")
+                bg = Image.new("RGBA", im.size, (255, 255, 255, 255))
+                bg.alpha_composite(im)
+                g = bg.convert("L").resize((9, 8), Image.LANCZOS)
                 px = list(g.getdata())
                 bits = 0
                 for row in range(8):
@@ -174,8 +181,20 @@ def shopify_thumb(url):
     return f"{url}{sep}width=256"
 
 
-def close(a, b, tol=6):
+def close(a, b, tol=10):
     return bin(a ^ b).count("1") <= tol
+
+
+_UUID = re.compile(r"_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$")
+
+
+def stem(url):
+    """Nom de fichier normalise, comme Shopify le reecrit a l'import :
+    'ADDI014+2.png' et '.../ADDI014_2_7d3d6f1b-....png' donnent 'addi014_2'."""
+    name = unquote(url.split("?")[0].rsplit("/", 1)[-1])
+    name = name.rsplit(".", 1)[0].lower()
+    name = _UUID.sub("", name)
+    return re.sub(r"[^a-z0-9]+", "_", name).strip("_")
 
 
 def main():
@@ -234,9 +253,13 @@ def main():
 
         to_add, skipped, replaceable = [], collections.Counter(), []
         seen_hashes = [h for _, h in existing]
+        existing_stems = {stem(m["image"]["url"]) for m in imgs}
         for u in urls:
             if freq[u] > MAX_SHARED:
                 skipped["generique"] += 1
+                continue
+            if stem(u) in existing_stems:
+                skipped["deja-presente"] += 1
                 continue
             inf = fetch_info(u)
             if not inf:
