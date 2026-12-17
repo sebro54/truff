@@ -1,0 +1,51 @@
+name: Truffeo - Completer les images (Hofman)
+
+# Mode lu dans config/completer_images_dry_run : "true" = simulation, "false" = ecriture.
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - "claude/**"
+    paths:
+      - "completer_images.py"
+      - "config/completer_images_dry_run"
+      - ".github/workflows/completer-images.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: truffeo-completer-images
+  cancel-in-progress: false
+
+jobs:
+  images:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install requests pillow
+
+      - name: Completer les images
+        env:
+          SHOPIFY_TOKEN:  ${{ secrets.SHOPIFY_TOKEN }}
+          SHOPIFY_STORE:  ${{ secrets.SHOPIFY_STORE }}
+          HOFMAN_API_KEY: ${{ secrets.HOFMAN_API_KEY }}
+        run: |
+          export DRY_RUN="$(tr -d '[:space:]' < config/completer_images_dry_run)"
+          python completer_images.py
+
+      - name: Enregistrer le rapport
+        if: always()
+        run: |
+          git config user.name "truffeo-images"
+          git config user.email "actions@users.noreply.github.com"
+          git add rapports/ || true
+          git commit -m "Rapport completion des images" || exit 0
+          git pull --rebase -q || true
+          git push
