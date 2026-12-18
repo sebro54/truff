@@ -1,0 +1,29 @@
+name: Truffeo - Export textes et images Hofman (lecture seule)
+
+on:
+  push:
+    branches: ["claude/export-fiches-hofman"]
+    paths: ["export_fiches.py", "config/export_fiches_refs.txt", ".github/workflows/export-fiches.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - env:
+          HOFMAN_API_KEY: ${{ secrets.HOFMAN_API_KEY }}
+        run: python export_fiches.py
+      - run: |
+          git config user.name "truffeo-export"
+          git config user.email "actions@users.noreply.github.com"
+          git add rapports/
+          git commit -m "Export textes et images Hofman" || exit 0
+          git push
