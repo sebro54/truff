@@ -48,7 +48,7 @@ def flux(locale):
 
 
 out = {}
-for loc in ("en", "fr"):
+for loc in ("en", "nl"):
     n = 0
     for it in flux(loc):
         ref = str(it.get("article_number") or "").strip()
