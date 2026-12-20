@@ -35,7 +35,7 @@ id,titre,statut,images_avant,hd_avant,ajoutees,images_apres,hd_apres,objectif_at
 15396774117753,Tapis de fouille pour chien – Stimulation mentale & anti-glouton,rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
 15396774281593,Collier Confort AFP – Néoprène Résistant et Réfléchissant vert olive,rien-a-ajouter,2,0,0,2,0,non,deja-presente=4,,
 15396774347129,Laisse Confort AFP – Poignée Néoprène Antidérapante - Vert Olive,rien-a-ajouter,2,0,0,2,0,non,deja-presente=4,,
-15396774576505,Laisse pour chien avec poignée confort Bionic – Résistante et sécurisée,simulation,4,2,2,6,2,non,deja-presente=2,,https://api-prod.hofmananimalcare.nl/storage/media/1299/AFPH07027.png https://api-prod.hofmananimalcare.nl/storage/media/7278/AFPH07027+1.png
+15396774576505,Laisse pour chien avec poignée confort Bionic – Résistante et sécurisée,rien-a-ajouter,6,2,0,6,2,non,deja-presente=4,,
 15396775035257,Sac à dos extensible pour chien – AFP Travel Dog Backpack,rien-a-ajouter,6,0,0,6,0,non,deja-presente=6,,
 15396775068025,Sac de transport pour chien à roulettes – AFP Travel Dog Rolling Pet Carrier,rien-a-ajouter,6,0,0,6,0,non,deja-presente=6,,
 15396775100793,Fontaine d’extérieur pour chien – Rafraîchissement et hydratation été,rien-a-ajouter,2,1,0,2,1,non,deja-presente=2,,
@@ -76,10 +76,9 @@ id,titre,statut,images_avant,hd_avant,ajoutees,images_apres,hd_apres,objectif_at
 15396778246521,Animology Stink Bomb – Spray déodorant chien 250 ml,rien-a-ajouter,2,1,0,2,1,non,deja-presente=2,,
 15396778279289,Animology Knot Sure – Spray démêlant chien 250 ml,rien-a-ajouter,2,1,0,2,1,non,deja-presente=2,,
 15396778344825,Nettoyant tache de larmes 100 ml - Animology,rien-a-ajouter,2,1,0,2,1,non,deja-presente=2,,
-15396779164025,Réservoir eau pliable 80L transport jardin élevage,simulation,4,2,2,6,4,oui,deja-presente=4,,https://api-prod.hofmananimalcare.nl/storage/media/66463/AQUA0001_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/66464/AQUA0001_02.jpg
 15396779393401,Ballistol Animal — huile de soin naturelle 100 ml,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
 15396779426169,"Huile de soin naturelle pour animaux – Peau, poil & protection 10ml",rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
-15396779884921,Bandage auto-adhésif Excellent Animal Profi 5 cm – Chien & chat,simulation,1,1,2,3,2,non,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/4663/BAND0000NG+2EXTRA.jpg https://api-prod.hofmananimalcare.nl/storage/media/10415/BAND0000NG.png
+15396779884921,Bandage auto-adhésif Excellent Animal Profi 5 cm – Chien & chat,rien-a-ajouter,3,2,0,3,2,non,deja-presente=3,,
 15396779983225,Bandage Animal Stop Mastication 5 cm,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 15396780048761,Bovi Hoof Care – Coupe-bandage pour onglons 55 cm,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 15396780081529,Bovi Hoof Care – Coupe-bandage pour onglons 150 cm,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
@@ -113,7 +112,6 @@ id,titre,statut,images_avant,hd_avant,ajoutees,images_apres,hd_apres,objectif_at
 15396781719929,Birdshield — Piquet d'ancrage au sol inox,rien-a-ajouter,2,0,0,2,0,non,deja-presente=1 generique=1,,
 15396781752697,Birdshield — Cerf-volant effaroucheur de rechange,rien-a-ajouter,2,1,0,2,1,non,deja-presente=1 generique=1,,
 15396781785465,Birdshield — mât télescopique en fibre de verre 7 m,rien-a-ajouter,2,0,0,2,0,non,deja-presente=1 generique=1,,
-15396782080377,Excellent Pets Bite Stop Spray – Spray anti-mordillage chien & chat,simulation,1,1,5,6,6,oui,deja-presente=1 trop-petite=1 doublon-hofman=4,,https://api-prod.hofmananimalcare.nl/storage/media/38568/BITE0425_01.png https://api-prod.hofmananimalcare.nl/storage/media/38569/BITE0425_02.png https://api-prod.hofmananimalcare.nl/storage/media/38570/BITE0425_03.png https://api-prod.hofmananimalcare.nl/storage/media/38571/BITE0425_04.png https://api-prod.hofmananimalcare.nl/storage/media/58659/BITE0415.png
 15396782113145,Spray anti-rongement Bite Stop 500 ml,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 15396782178681,Protège-commissures pour mors 90 mm — noir (lot de 2),rien-a-ajouter,3,1,0,3,1,non,deja-presente=3,,
 15396782211449,"Râteau à feuilles, jardin et pelouse 40 cm",rien-a-ajouter,2,1,0,2,1,non,deja-presente=2,,
@@ -150,10 +148,6 @@ id,titre,statut,images_avant,hd_avant,ajoutees,images_apres,hd_apres,objectif_at
 15396788765049,Cat Dancer Cat Charmer – Baguette à ruban pour chat,rien-a-ajouter,2,0,0,2,0,non,deja-presente=2,,
 15396788797817,Cat Dancer Catnip – Jouet interactif à l'herbe-à-chat,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 15396788830585,Cat Dancer Ring Tail Chasers – Balles de jeu pour chat (lot de 2),rien-a-ajouter,2,1,0,2,1,non,deja-presente=2,,
-15396788896121,Huile de saumon Excellent Pets pour chat – 250 ml / 500 ml,simulation,1,1,5,6,6,oui,deja-presente=1 doublon-hofman=4,,https://api-prod.hofmananimalcare.nl/storage/media/38592/CATF0500_02.png https://api-prod.hofmananimalcare.nl/storage/media/38594/CATF0500_03.png https://api-prod.hofmananimalcare.nl/storage/media/38596/CATF0500_4.png https://api-prod.hofmananimalcare.nl/storage/media/38595/CATF0500_01.png https://api-prod.hofmananimalcare.nl/storage/media/30724/CATF0250.png
-15396788928889,Excellent Pets Cat Flex 250 ml – Complément articulations pour chat,simulation,1,1,5,6,6,oui,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/38601/CATF0650_4.png https://api-prod.hofmananimalcare.nl/storage/media/38598/CATF0650_02.png https://api-prod.hofmananimalcare.nl/storage/media/38599/CATF0650_03.png https://api-prod.hofmananimalcare.nl/storage/media/38597/CATF0650_5.png https://api-prod.hofmananimalcare.nl/storage/media/38600/CATF0650_01.png
-15396789059961,Excellent Pets Catnip Spray – Herbe à chat en spray 50 ml / 150 ml,simulation,1,1,4,5,5,oui,deja-presente=1 trop-petite=1,,https://api-prod.hofmananimalcare.nl/storage/media/38619/CATN002_01.png https://api-prod.hofmananimalcare.nl/storage/media/38621/CATN002_03.png https://api-prod.hofmananimalcare.nl/storage/media/38620/CATN002_02.png https://api-prod.hofmananimalcare.nl/storage/media/38622/CATN002_04.png
-15396789125497,Excellent Pets Cat Parex 60 g – Complément digestion pour chat,simulation,2,1,4,6,5,oui,deja-presente=2,,https://api-prod.hofmananimalcare.nl/storage/media/38624/CATP003_03.png https://api-prod.hofmananimalcare.nl/storage/media/38623/CATP003_5.png https://api-prod.hofmananimalcare.nl/storage/media/38625/CATP003_01.png https://api-prod.hofmananimalcare.nl/storage/media/38626/CATP003_02.png
 15396789518713,Biscuits de Noël Excellent Horse — pomme 500 g,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 15396790927737,Chuckit! Tumble Bumper M – Apportable à Rebonds Imprévisibles,rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
 15396792074617,Frisbee Robuste Chuckit! Rugged Flyer L,rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
@@ -178,37 +172,22 @@ id,titre,statut,images_avant,hd_avant,ajoutees,images_apres,hd_apres,objectif_at
 15396795974009,Antahi Trusti Tuber – Pack de démarrage,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 15396796006777,Antahi Trusti – Poches à colostrum (lot de 10),rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 15396798529913,"Distributeur de friandises Dog Comets Ceres Treat Locker — 7 cm, orange",rien-a-ajouter,4,1,0,4,1,non,deja-presente=4,,
-15396798660985,"Distributeur de friandises Dog Comets Ceres Treat Locker — 7 cm, rose",simulation,4,1,1,5,2,non,deja-presente=5,,https://api-prod.hofmananimalcare.nl/storage/media/39397/COME032_4.jpg
+15396798660985,"Distributeur de friandises Dog Comets Ceres Treat Locker — 7 cm, rose",rien-a-ajouter,5,2,0,5,2,non,deja-presente=6,,
 15396799054201,Dog Comets Star Launcher rose – Lanceur de balle 58 cm,rien-a-ajouter,5,0,0,5,0,non,deja-presente=5 trop-petite=1,,
-15396799218041,Distributeur de friandises Dog Comets D1spencer — rapport et récompense,simulation,4,2,2,6,4,oui,deja-presente=4,,https://api-prod.hofmananimalcare.nl/storage/media/62956/COME045_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/62955/COME045_02.jpg
-15396799283577,Dog Comets Orion – Dummy flottant rose avec corde 20 cm,simulation,3,0,2,5,2,non,deja-presente=4,,https://api-prod.hofmananimalcare.nl/storage/media/39506/COME055B_5.jpg https://api-prod.hofmananimalcare.nl/storage/media/39502/COME055B_1.jpg
+15396799283577,Dog Comets Orion – Dummy flottant rose avec corde 20 cm,rien-a-ajouter,5,2,0,5,2,non,deja-presente=6,,
 15396799545721,Dog Comets Vortex – Balle flottante orange pour chien,rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
 15396799611257,Dog Comets Vortex – Balle flottante verte pour chien,rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
 15396799644025,Dog Comets Vortex Loop – Jouet corde réfléchissante orange,rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
 15396799676793,Dog Comets Vortex Loop – Jouet corde réfléchissante rose,rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
 15396802429305,Dog Comets Helix – Balle interactive rechargeable rose,rien-a-ajouter,3,1,0,3,1,non,deja-presente=3,,
-15396805902713,Tapis d’eau rafraîchissant pour chien,simulation,3,0,5,8,5,oui,plafond=3 doublon-hofman=4,,https://api-prod.hofmananimalcare.nl/storage/media/62684/COOL019M_00.jpg https://api-prod.hofmananimalcare.nl/storage/media/62693/COOL019M_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/62696/COOL019M_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/62691/COOL019M_03.jpg https://api-prod.hofmananimalcare.nl/storage/media/62692/COOL019M_04.jpg
-15396806099321,Piscine rafraîchissante avec jets d’eau pour chien – CoolPets Splash Pool,simulation,2,2,4,6,6,oui,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/62726/COOL019Z_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/62724/COOL019Z_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/62727/COOL019Z_03.jpg https://api-prod.hofmananimalcare.nl/storage/media/62725/COOL019Z_04.jpg
-15396807115129,Gilet rafraîchissant pour chien – CoolPets Cooling Vest,simulation,2,2,6,8,8,oui,plafond=11 doublon-hofman=13,,https://api-prod.hofmananimalcare.nl/storage/media/62333/COOL034XS_00.jpg https://api-prod.hofmananimalcare.nl/storage/media/62335/COOL034XS_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/62338/COOL034XS_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/62341/COOL034XS_03.jpg https://api-prod.hofmananimalcare.nl/storage/media/62336/COOL034XS_04.jpg https://api-prod.hofmananimalcare.nl/storage/media/62340/COOL034XS_05.jpg
-15396807999865,Gourde d’eau portable pour chien – Coolpets - 500 ml,simulation,1,0,7,8,6,oui,deja-presente=1 plafond=3 doublon-hofman=1,,https://api-prod.hofmananimalcare.nl/storage/media/63535/COOL065_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/63532/COOL065_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/63536/COOL065_03.jpg https://api-prod.hofmananimalcare.nl/storage/media/63531/COOL065_05.jpg https://api-prod.hofmananimalcare.nl/storage/media/63534/COOL065_06.jpg https://api-prod.hofmananimalcare.nl/storage/media/63548/COOL067_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/1725/COOL065.png
-15396808130937,Crème solaire pour chien – Coolpets - SPF 30+,simulation,2,0,5,7,5,oui,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/62845/COOL081_00.jpg https://api-prod.hofmananimalcare.nl/storage/media/62844/COOL081_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/62843/COOL081_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/62847/COOL081_04.jpg https://api-prod.hofmananimalcare.nl/storage/media/62848/COOL081_03.jpg
-15396808196473,Moule à glaces pour chien – Coolpets Dog Ice Mix Tray (8 portions),simulation,2,0,2,4,2,non,deja-presente=2,,https://api-prod.hofmananimalcare.nl/storage/media/63614/COOL090_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/63615/COOL090_02.jpg
-15396808229241,Moule glace pour chien en silicone – Coolpets Ice Cream - M,simulation,2,2,5,7,7,oui,doublon-hofman=1,,https://api-prod.hofmananimalcare.nl/storage/media/62126/COOL095M-1.png https://api-prod.hofmananimalcare.nl/storage/media/62125/COOL095M-3.png https://api-prod.hofmananimalcare.nl/storage/media/62128/COOL095S--COOL095M-1.png https://api-prod.hofmananimalcare.nl/storage/media/62130/COOL095M-5.png https://api-prod.hofmananimalcare.nl/storage/media/62127/COOL095M-7.png
-15396808262009,Moule glace pour chien en silicone – Coolpets Ice Cream - Taille S,simulation,2,2,4,6,6,oui,deja-presente=1 doublon-hofman=1,,https://api-prod.hofmananimalcare.nl/storage/media/62124/COOL095S-3.png https://api-prod.hofmananimalcare.nl/storage/media/62117/COOL095S-8.png https://api-prod.hofmananimalcare.nl/storage/media/62119/COOL095S-9.png https://api-prod.hofmananimalcare.nl/storage/media/62122/COOL095S-10.png
-15396810097017,"Doudou apaisant chiot Cozy Dog Bunny rose – chaleur, battement de cœur & lavande",simulation,2,0,2,4,2,non,deja-presente=2,,https://api-prod.hofmananimalcare.nl/storage/media/29459/COZY001A_04.jpg https://api-prod.hofmananimalcare.nl/storage/media/29461/COZY001A_01.jpg
-15396810129785,"Doudou apaisant Cozy Dog Bunny Vert – battement de cœur, chaleur & effet anti-stress",simulation,2,0,2,4,2,non,deja-presente=2,,https://api-prod.hofmananimalcare.nl/storage/media/29492/COZY001C_04.jpg https://api-prod.hofmananimalcare.nl/storage/media/29493/COZY001C_01.jpg
+15396808196473,Moule à glaces pour chien – Coolpets Dog Ice Mix Tray (8 portions),rien-a-ajouter,4,2,0,4,2,non,deja-presente=4,,
+15396810097017,"Doudou apaisant chiot Cozy Dog Bunny rose – chaleur, battement de cœur & lavande",rien-a-ajouter,4,2,0,4,2,non,deja-presente=4,,
+15396810129785,"Doudou apaisant Cozy Dog Bunny Vert – battement de cœur, chaleur & effet anti-stress",rien-a-ajouter,4,2,0,4,2,non,deja-presente=4,,
 15396810260857,Pièces de rechange pour les jouets Cozy Dog.,rien-a-ajouter,2,1,0,2,1,non,deja-presente=2,,
 15396810293625,Spray cataire Cupid – spray attractif & relaxant pour chat,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 15396810883449,Support mural pour TaonX Horse Flytrap Mini,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
 15396811473273,Excellent – Couvre-reins polaire anti-transpiration 135/185 cm,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
-15396812226937,Excellent Pets Dental Oral Care – Poudre dentaire chien & chat,simulation,1,1,5,6,6,oui,deja-presente=2 doublon-hofman=5,,https://api-prod.hofmananimalcare.nl/storage/media/38641/DENT014_01.png https://api-prod.hofmananimalcare.nl/storage/media/38642/DENT014_02.png https://api-prod.hofmananimalcare.nl/storage/media/38643/DENT014_03.png https://api-prod.hofmananimalcare.nl/storage/media/38644/DENT014_04.png https://api-prod.hofmananimalcare.nl/storage/media/38645/DENT014_05.png
-15396812259705,Excellent Pets Dental Care Seaweed – Hygiène dentaire chien & chat,simulation,1,1,6,7,7,oui,deja-presente=1 doublon-hofman=5,,https://api-prod.hofmananimalcare.nl/storage/media/63149/DENT015A_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/63152/DENT015A_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/63154/DENT015A_03.jpg https://api-prod.hofmananimalcare.nl/storage/media/63150/DENT015A_04.jpg https://api-prod.hofmananimalcare.nl/storage/media/63151/DENT015A_05.jpg https://api-prod.hofmananimalcare.nl/storage/media/59153/DENT014A.png
-15396812325241,Excellent Pets Dental Oral Spray 150 ml – Spray bucco-dentaire chien & chat,simulation,2,1,2,4,3,oui,deja-presente=2,,https://api-prod.hofmananimalcare.nl/storage/media/40025/DENT018_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/40024/DENT018_03.jpg
-15396813472121,Huile de saumon Excellent Pets pour chien – 250 ml / 500 ml / 1 L,simulation,1,1,5,6,6,oui,deja-presente=3 doublon-hofman=10,,https://api-prod.hofmananimalcare.nl/storage/media/40036/DOGF0500_05.jpg https://api-prod.hofmananimalcare.nl/storage/media/40034/DOGF0500_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/40033/DOGF0500_03.jpg https://api-prod.hofmananimalcare.nl/storage/media/40032/DOGF0500_04.jpg https://api-prod.hofmananimalcare.nl/storage/media/40035/DOGF0500_01.jpg
-15396813570425,Excellent Pets Dog Flex – Complément articulations pour chien 250 / 500 ml,simulation,1,1,5,6,6,oui,deja-presente=2 doublon-hofman=5,,https://api-prod.hofmananimalcare.nl/storage/media/40049/DOGF1260_05.jpg https://api-prod.hofmananimalcare.nl/storage/media/40047/DOGF1260_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/40051/DOGF1260_03.jpg https://api-prod.hofmananimalcare.nl/storage/media/40050/DOGF1260_04.jpg https://api-prod.hofmananimalcare.nl/storage/media/40048/DOGF1260_01.jpg
 15396813603193,Doggy Fun – Balles souples en mousse 4 cm – Lot de 2,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
-15396813701497,Excellent Pets Dog Parex – Complément digestion chien 90 / 180 / 270 / 630 g,simulation,1,1,7,8,8,oui,deja-presente=1 doublon-hofman=14 plafond=2,,https://api-prod.hofmananimalcare.nl/storage/media/40061/DOGG0180_05.jpg https://api-prod.hofmananimalcare.nl/storage/media/40059/DOGG0180_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/40063/DOGG0180_03.jpg https://api-prod.hofmananimalcare.nl/storage/media/40062/DOGG0180_04.jpg https://api-prod.hofmananimalcare.nl/storage/media/40058/DOGG0180_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/30916/DOGG0090.png https://api-prod.hofmananimalcare.nl/storage/media/30697/DOGG0270.png
-15396813898105,Excellent Pets Dog Mobility+ – Complément mobilité chien 100 / 250 / 750 g,simulation,2,1,5,7,6,oui,deja-presente=4 trop-petite=1 doublon-hofman=5,,https://api-prod.hofmananimalcare.nl/storage/media/38663/DOGM0255_01.png https://api-prod.hofmananimalcare.nl/storage/media/38654/DOGM0100_02.png https://api-prod.hofmananimalcare.nl/storage/media/38655/DOGM0100_03.png https://api-prod.hofmananimalcare.nl/storage/media/38659/DOGM0100_4.png https://api-prod.hofmananimalcare.nl/storage/media/30920/DOGM0755.png
 15396813996409,Parfum pour chien Excellent – Fleurs sauvages 50 ml,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 15396814684537,Masque Anti-Poussière Dräger X-plore FFP2 – Lot de 10,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
 15396816781689,Étrier de protection universel pour abreuvoir,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
@@ -227,7 +206,6 @@ id,titre,statut,images_avant,hd_avant,ajoutees,images_apres,hd_apres,objectif_at
 15396828184953,Catmoji Angry – Jouet émoji pour chat,rien-a-ajouter,3,1,0,3,1,non,deja-presente=3,,
 15396828479865,Excellent Horse Glucosamine + MSM 1 kg,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 15396828610937,Excellent Horse Muscle Cream — baume musculaire 1 kg,rien-a-ajouter,3,2,0,3,2,non,deja-presente=3,,
-15396828643705,Excellent Horse PureFree — soutien locomoteur naturel 1 kg,simulation,1,1,3,4,4,oui,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/63237/B0DWST22C3.PT01.jpg https://api-prod.hofmananimalcare.nl/storage/media/63238/B0DWST22C3.PT02.jpg https://api-prod.hofmananimalcare.nl/storage/media/63239/B0DWST22C3.PT03.jpg
 15396828807545,Excellent Horse Shield Spons-On 75 ml — applicateur éponge,rien-a-ajouter,3,0,0,3,0,non,deja-presente=3,,
 15396828905849,Excellent Horse Shield Block 10 kg — pierre à lécher anti-odeur,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 15396828938617,"Excellent Horse Psyllium Plus 1,2 kg — élimination du sable",rien-a-ajouter,2,1,0,2,1,non,deja-presente=2 trop-petite=1,,
@@ -237,31 +215,22 @@ id,titre,statut,images_avant,hd_avant,ajoutees,images_apres,hd_apres,objectif_at
 15396829430137,"Excellent Horse Gastro Support 1,8 kg — confort de l'estomac",rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 15396829495673,Excellent Horse Oxy Cell 1 L — fer & transport de l'oxygène,rien-a-ajouter,2,1,0,2,1,non,deja-presente=2,,
 15396829561209,Excellent Horse Probiotics 600 g — flore intestinale,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
-15396829593977,Excellent Horse Vinaigre de cidre 1 L — résistance & condition,simulation,1,1,3,4,4,oui,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/63300/B07Q7STX3L.PT01.jpg https://api-prod.hofmananimalcare.nl/storage/media/63301/B07Q7STX3L.PT02.jpg https://api-prod.hofmananimalcare.nl/storage/media/63302/B07Q7STX3L.PT03.jpg
 15396829659513,Excellent Horse Algues en granulés 1 kg — minéraux & vitamines,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 15396829757817,Excellent Horse Vita Forte 1 kg — vitamines & oligo-éléments,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 15396830151033,Excellent Horse C-Lic 100 ml — confort digestif (ballonnements),rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
 15396830183801,Excellent Horse Hoof & Sole Gel Pro — gel sabots à l'acide salicylique,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 15396830413177,Excellent Horse Harpagophyton liquide (griffe du diable),rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 15396831494521,Excellent Peigne Flexi + couteau de chaleur 2-en-1,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
-15396831691129,"Excellent Pets No Stress — Bouchées apaisantes chien, 16 x 4 g",simulation,2,1,4,6,5,oui,deja-presente=2,,https://api-prod.hofmananimalcare.nl/storage/media/40094/EXCE5010F_05.jpg https://api-prod.hofmananimalcare.nl/storage/media/40097/EXCE5010F_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/40096/EXCE5010F_03.jpg https://api-prod.hofmananimalcare.nl/storage/media/40095/EXCE5010F_04.jpg
 15396831723897,"Excellent Pets Mobility — Bouchées articulations chien, 60 pièces",rien-a-ajouter,4,1,0,4,1,non,deja-presente=4,,
 15396831756665,"Excellent Pets Mobility — Bouchées articulations chien, 120 pièces",rien-a-ajouter,4,1,0,4,1,non,deja-presente=4,,
 15396831789433,"Excellent Pets Skin & Coat — Bouchées peau et pelage chien, 60 pièces",rien-a-ajouter,4,1,0,4,1,non,deja-presente=4,,
 15396831822201,"Excellent Pets Skin & Coat — Bouchées peau et pelage chien, 120 pièces",rien-a-ajouter,4,1,0,4,1,non,deja-presente=4,,
 15396831854969,"Excellent Pets Gland Guard — Bouchées glandes anales chien, 60 pièces",rien-a-ajouter,4,1,0,4,1,non,deja-presente=4,,
 15396831887737,"Excellent Pets Gland Guard — Bouchées glandes anales chien, 120 pièces",rien-a-ajouter,4,1,0,4,1,non,deja-presente=4,,
-15396831920505,Excellent Pets Gland Guard Powder 100 g – Prébiotiques & probiotiques,simulation,1,1,4,5,5,oui,deja-presente=1 trop-petite=1,,https://api-prod.hofmananimalcare.nl/storage/media/63009/EXCE5040B7_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/63008/EXCE5040B7_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/63010/EXCE5040B7_03.jpg https://api-prod.hofmananimalcare.nl/storage/media/63011/EXCE5040B7_04.jpg
-15396832051577,Excellent Pets Digestive Support – Pâte digestive chien & chat 30 ml,simulation,2,2,4,6,6,oui,deja-presente=2,,https://api-prod.hofmananimalcare.nl/storage/media/63645/EXCE5052__01.png https://api-prod.hofmananimalcare.nl/storage/media/63643/EXCE5052__02.png https://api-prod.hofmananimalcare.nl/storage/media/63646/EXCE5052__03.png https://api-prod.hofmananimalcare.nl/storage/media/63647/EXCE5052__04.png
 15396832084345,"Excellent Pets Multi-Vit — Bouchées multivitaminées chien, 60 pièces",rien-a-ajouter,4,1,0,4,1,non,deja-presente=4,,
 15396832117113,"Excellent Pets Multi-Vit — Bouchées multivitaminées chien, 120 pièces",rien-a-ajouter,4,1,0,4,1,non,deja-presente=4,,
-15396832280953,Pommade Excellent Pets Propolis & Miel  50 ml,simulation,1,1,5,6,6,oui,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/40159/EXCE5075_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/40160/EXCE5075_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/40157/EXCE5075_03.jpg https://api-prod.hofmananimalcare.nl/storage/media/40158/EXCE5075_04.jpg https://api-prod.hofmananimalcare.nl/storage/media/40161/EXCE5075_05.jpg
 15396833624441,Peluche Cheval FantaZoo ultra douce et résistante pour chien,rien-a-ajouter,3,1,0,3,1,non,deja-presente=3 generique=1,,
 15396833886585,Jouet doudou Alpaga pour chien – FantaZoo,rien-a-ajouter,3,1,0,3,1,non,deja-presente=3 generique=1,,
-15396838179193,"Corde dentaire Floss Toss en coton naturel — 85 cm, 4 nœuds",simulation,5,1,3,8,4,oui,deja-presente=1 plafond=2,,https://api-prod.hofmananimalcare.nl/storage/media/66075/FLOS0014_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/66078/FLOS0014_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/66076/FLOS0014_03.jpg
-15396838211961,Floss Toss – Corde en coton 5 nœuds 145 cm,simulation,5,1,3,8,4,oui,deja-presente=1 plafond=2,,https://api-prod.hofmananimalcare.nl/storage/media/66081/FLOS0015_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/66084/FLOS0015_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/66082/FLOS0015_03.jpg
-15396838277497,"Corde dentaire géante Floss Toss 2 nœuds – 85 cm, 1,5 kg",simulation,2,1,5,7,6,oui,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/66093/FLOS0017_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/66090/FLOS0017_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/66091/FLOS0017_03.jpg https://api-prod.hofmananimalcare.nl/storage/media/66092/FLOS0017_04.jpg https://api-prod.hofmananimalcare.nl/storage/media/66094/FLOS0017_05.jpg
-15396838310265,Corde dentaire avec balle Floss Toss Extreme Tug & Ball – 60 cm,simulation,3,2,5,8,7,oui,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/66095/FLOS0018_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/66096/FLOS0018_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/66097/FLOS0018_03.jpg https://api-prod.hofmananimalcare.nl/storage/media/66098/FLOS0018_04.jpg https://api-prod.hofmananimalcare.nl/storage/media/66099/FLOS0018_05.jpg
 15396838474105,"Batterie FlowZone Concrete 18V / 5,2 Ah",rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
 15396838506873,Vanne Rotative FlowZone Concrete – Pièce Détachée,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 15396838539641,Rallonge de Lance Inox 45 cm – FlowZone Concrete,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
@@ -269,7 +238,6 @@ id,titre,statut,images_avant,hd_avant,ajoutees,images_apres,hd_apres,objectif_at
 15396838637945,Buse Standard – FlowZone Concrete – Pièce Détachée,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 15396838769017,Recharge d'Appât Flybuster Garden – Lot de 4 x 20g,rien-a-ajouter,3,0,0,3,0,non,deja-presente=3,,
 15396838998393,Forest Friends – Souris bleue naturelle avec Madnip 8 cm,rien-a-ajouter,3,0,0,3,0,non,deja-presente=3,,
-15396839227769,"Peluche couinante Fuzzle – hippopotame, vache ou lapin",simulation,6,2,2,8,4,oui,deja-presente=6 trop-petite=3 plafond=1,,https://api-prod.hofmananimalcare.nl/storage/media/8921/FUZZ003+1.jpg https://api-prod.hofmananimalcare.nl/storage/media/9564/FUZZ002-FUZZ003-FUZZ004+GROEP1.jpg
 15396839522681,Mangeoire à oiseaux Flip & Twist,rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
 15396839555449,Bande pansement Gamgee 500g,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
 15396841193849,Gaun – Abreuvoir sur pieds pour volailles 3 L,rien-a-ajouter,3,1,0,3,1,non,deja-presente=3,,
@@ -329,7 +297,6 @@ id,titre,statut,images_avant,hd_avant,ajoutees,images_apres,hd_apres,objectif_at
 15396862034297,Support Piège Géo Anti-Mites (lot de 10),rien-a-ajouter,4,2,0,4,2,non,deja-presente=4,,
 15396862067065,Piège de Surveillance Punaises de Lit (lot de 10),rien-a-ajouter,2,0,0,2,0,non,deja-presente=2,,
 15396862460281,Piège de Surveillance Insectes Rampants,rien-a-ajouter,5,0,0,5,0,non,deja-presente=5,,
-15396862493049,Plaque Adhésive Anti-Insectes (livre),simulation,3,2,3,6,5,oui,deja-presente=3,,https://api-prod.hofmananimalcare.nl/storage/media/66466/INSE12003_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/66467/INSE12003_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/66468/INSE12003_03.jpg
 15396862525817,Plaques Adhésives Surveillance Insectes Rampants (lot de 100),rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 15396864393593,"Jolly Pets Soccer Ball orange/blanc XXS 7,5 cm",rien-a-ajouter,3,1,0,3,1,non,deja-presente=1 trop-petite=1,,
 15396864786809,Jolly Pets Soccer Ball orange/blanc XS 10 cm,rien-a-ajouter,3,1,0,3,1,non,deja-presente=1 trop-petite=1,,
@@ -369,21 +336,11 @@ id,titre,statut,images_avant,hd_avant,ajoutees,images_apres,hd_apres,objectif_at
 15396870160761,"JW Hol-ee Football – Ballon ajouré à garnir M 14,5 cm",rien-a-ajouter,4,0,0,4,0,non,deja-presente=4,,
 15396871897465,Répulsif KerbEX Rouge 1 L,rien-a-ajouter,3,2,0,3,2,non,deja-presente=1,,
 15396873273721,Aspirateur à Insectes Knock Pest – Capture Sans Contact,rien-a-ajouter,2,1,0,2,1,non,deja-presente=2,,
-15396873339257,Piège à Insectes Knock Pest,simulation,4,2,2,6,4,oui,deja-presente=4,,https://api-prod.hofmananimalcare.nl/storage/media/67211/KNOC00024_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/67213/KNOC00024_02.jpg
-15396873404793,Plaque de Glu de Recharge – Pour Piège à Insectes Knock Pest,simulation,1,1,3,4,4,oui,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/67214/KNOC00024E_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/67216/KNOC00024E_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/67215/KNOC00024E_03.jpg
-15396873830777,Anti-Larves de Moustiques 50ml – Knock Pest Mosquito Larvae Stop,simulation,1,1,4,5,5,oui,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/67241/KNOC00041_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/67242/KNOC00041_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/67239/KNOC00041_03.jpg https://api-prod.hofmananimalcare.nl/storage/media/67240/KNOC00041_04.jpg
 15396873929081,Répulsif solaire à ultrasons Knock Pest,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
 15396873961849,Répulsif animaux pour véhicule Knock Pest,rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
-15396874060153,Répulsif souris Knock Pest StayAway,simulation,1,1,4,5,5,oui,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/67269/KNOC00073_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/67272/KNOC00073_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/67270/KNOC00073_03.jpg https://api-prod.hofmananimalcare.nl/storage/media/67271/KNOC00073_04.jpg
 15396874125689,Pièges à glu Knock Pest – Lot de 2,rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
 15396874158457,Piège électrique rats et souris Knock Pest,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 15396874191225,Répulsif taupes solaire Knock Pest,rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
-15396874387833,Coffret Piège à Mites – Knock Pest,simulation,2,2,4,6,6,oui,deja-presente=2,,https://api-prod.hofmananimalcare.nl/storage/media/67640/KNOC00114K_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/67643/KNOC00114K_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/67641/KNOC00114K_03.jpg https://api-prod.hofmananimalcare.nl/storage/media/67642/KNOC00114K_04.jpg
-15396874912121,Pipette antipuces/tiques pour chien,simulation,2,2,4,6,6,oui,deja-presente=2 doublon-hofman=4,,https://api-prod.hofmananimalcare.nl/storage/media/67816/KNOC00116M_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/67817/KNOC00116M_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/67818/KNOC00116M_03.jpg https://api-prod.hofmananimalcare.nl/storage/media/67819/KNOC00116M_04.jpg
-15396874944889,Shampooing Anti-Puces Knock Pest – 100 ml,simulation,1,1,4,5,5,oui,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/67836/KNOC00116X5_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/67838/KNOC00116X5_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/67839/KNOC00116X5_03.jpg https://api-prod.hofmananimalcare.nl/storage/media/67837/KNOC00116X5_04.jpg
-15396874977657,Shampooing anti-puces sans insecticide – Chien & Chat,simulation,2,2,4,6,6,oui,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/67857/KNOC00116X6_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/67856/KNOC00116X6_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/67858/KNOC00116X6_03.jpg https://api-prod.hofmananimalcare.nl/storage/media/67859/KNOC00116X6_04.jpg
-15396875141497,Piège à Poissons d'Argent Delta – Knock Pest,simulation,2,2,4,6,6,oui,deja-presente=2,,https://api-prod.hofmananimalcare.nl/storage/media/68308/KNOC00117_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/68311/KNOC00117_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/68310/KNOC00117_03.jpg https://api-prod.hofmananimalcare.nl/storage/media/68309/KNOC00117_04.jpg
-15396875305337,Piège à Mouches de Fenêtre – Knock Pest,simulation,1,1,3,4,4,oui,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/68342/KNOC00118_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/68343/KNOC00118_03.jpg https://api-prod.hofmananimalcare.nl/storage/media/68344/KNOC00118_04.jpg
 15396875796857,Piège à Mouches des Fruits – Knock Pest,rien-a-ajouter,4,1,0,4,1,non,deja-presente=4,,
 15396875927929,Kit Cordon Gluant Anti-Mouches Complet 400m – Knock Pest,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 15396875960697,Rouleau de Rechange Cordon Gluant Anti-Mouches 400m – Knock Pest,rien-a-ajouter,3,1,0,3,1,non,deja-presente=3,,
@@ -393,14 +350,14 @@ id,titre,statut,images_avant,hd_avant,ajoutees,images_apres,hd_apres,objectif_at
 15396876288377,Piège à rats non létal Knock Pest,rien-a-ajouter,2,1,0,2,1,non,deja-presente=2,,
 15396876648825,Gel appât Knock Pest Reward,rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
 15396876681593,Huile de Paraffine – Knock Pest,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
-15396878680441,Robinet pour bidon 20 à 25 L (DIN61),simulation,1,0,2,3,2,non,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/66470/KRAA0025_01.png https://api-prod.hofmananimalcare.nl/storage/media/66469/KRAA0025_02.png
+15396878680441,Robinet pour bidon 20 à 25 L (DIN61),rien-a-ajouter,3,2,0,3,2,non,deja-presente=3,,
 15396879466873,Pinceau applicateur pour soins du sabot,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
 15396879499641,Pinceau applicateur – soin et brillance de la corne,rien-a-ajouter,2,1,0,2,1,non,deja-presente=2,,
-15396880482681,Lampe chauffante animaux sans ampoule IPX4 - 5 m de câble,simulation,1,0,1,2,0,non,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/37952/LAMP0005.png
+15396880482681,Lampe chauffante animaux sans ampoule IPX4 - 5 m de câble,rien-a-ajouter,2,0,0,2,0,non,deja-presente=2,,
 15396880679289,Ampoule chauffante en verre trempé,rien-a-ajouter,3,1,0,3,1,non,deja-presente=2,,
 15396881891705,Bürsten Walter – Brosse à lustrer le cuir,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 15396883661177,Tipi douillet Let's Sleep Pet Cave TeePee pour chat et petit chien,rien-a-ajouter,5,2,0,5,2,non,deja-presente=5 trop-petite=1,,
-15396883792249,Let's Sleep – Panier donut gris clair,simulation,4,0,2,6,0,non,deja-presente=5,,https://api-prod.hofmananimalcare.nl/storage/media/11923/LETS380D.png https://api-prod.hofmananimalcare.nl/storage/media/4635/LETS380D+3.png
+15396883792249,Let's Sleep – Panier donut gris clair,rien-a-ajouter,6,0,0,6,0,non,deja-presente=7,,
 15396883890553,Let's Sleep – Panier donut gris foncé,rien-a-ajouter,4,0,0,4,0,non,deja-presente=5,,
 15396884021625,Let's Stuff It Bring It On – Panier de rangement gris Ø 36 cm,rien-a-ajouter,3,1,0,3,1,non,deja-presente=3,,
 15396884382073,Plaques de Glu Insectron 200/300 – Lot de 6,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
@@ -435,7 +392,6 @@ id,titre,statut,images_avant,hd_avant,ajoutees,images_apres,hd_apres,objectif_at
 15396899651961,Piège Vivant Catch-A-Mouse – Couvercle Transparent,rien-a-ajouter,2,1,0,2,1,non,deja-presente=2,,
 15396899684729,Tapette à souris Gorilla,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
 15396899750265,Spray anti nuisible Mustolet,rien-a-ajouter,2,0,0,2,0,non,deja-presente=2,,
-15396903092601,Gilet de sécurité réfléchissant Nightwalk pour chien,simulation,4,2,1,5,3,oui,deja-presente=11 doublon-hofman=1,,https://api-prod.hofmananimalcare.nl/storage/media/66446/20240220_NIGH061_01.png
 15396903289209,Harnais de sécurité fluorescent Nightwalk pour adulte,rien-a-ajouter,4,1,0,4,1,non,deja-presente=4,,
 15396903321977,Collier de sécurité de nuit Orange,rien-a-ajouter,3,2,0,3,2,non,deja-presente=3 trop-petite=1,,
 15396903813497,Olan Skudo Baby – Protection électronique anti-puces et tiques,rien-a-ajouter,4,0,0,4,0,non,deja-presente=4,,
@@ -445,9 +401,6 @@ id,titre,statut,images_avant,hd_avant,ajoutees,images_apres,hd_apres,objectif_at
 15396904468857,Crochet en plastique pour licol et accessoires d’écurie,rien-a-ajouter,3,1,0,3,1,non,deja-presente=3,,
 15396904534393,Marchepied montoir équitation 1 marche – Siège stable,rien-a-ajouter,3,1,0,3,1,non,deja-presente=2,,
 15396904567161,Marchepied de monte 3 marches antidérapant pour cheval,rien-a-ajouter,4,0,0,4,0,non,deja-presente=8 trop-petite=1,,
-15396905189753,Jouets os pour Chien en Latex Renforcé,simulation,1,0,5,6,5,oui,deja-presente=1,67649957560697,https://api-prod.hofmananimalcare.nl/storage/media/61729/ORAN0019_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/61730/ORAN0019_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/61726/ORAN0019_04.jpg https://api-prod.hofmananimalcare.nl/storage/media/61728/ORAN0019_05.jpg https://api-prod.hofmananimalcare.nl/storage/media/61731/ORAN0019_06.jpg
-15396905255289,Balle Mr. Dutch en Latex Naturel – Jouet Résistant pour Chien L,simulation,1,1,5,6,6,oui,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/61733/ORAN0021L_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/61734/ORAN0021L_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/61736/ORAN0021L_03.jpg https://api-prod.hofmananimalcare.nl/storage/media/61735/ORAN0021L_04.jpg https://api-prod.hofmananimalcare.nl/storage/media/61737/ORAN0021L_05.jpg
-15396905353593,Ballon de foot orange Mr WK pour chien – L,simulation,1,1,7,8,8,oui,deja-presente=1 doublon-hofman=3 plafond=1,,https://api-prod.hofmananimalcare.nl/storage/media/61725/ORAN0022L_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/61719/ORAN0022L_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/61721/ORAN0022L_03.jpg https://api-prod.hofmananimalcare.nl/storage/media/61723/ORAN0022L_04.jpg https://api-prod.hofmananimalcare.nl/storage/media/61722/ORAN0022L_05.jpg https://api-prod.hofmananimalcare.nl/storage/media/61714/ORAN0022M_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/38984/ORAN0022M.png
 15396905451897,Outward Hound Orbee-Tuff Snoop – Bleu L,rien-a-ajouter,6,1,0,6,1,non,deja-presente=6,,
 15396905484665,Outward Hound Orbee-Tuff Snoop – Orange L,rien-a-ajouter,6,1,0,6,1,non,deja-presente=6,,
 15396906107257,Combinaison de pulvérisation Montréal,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
@@ -467,10 +420,10 @@ id,titre,statut,images_avant,hd_avant,ajoutees,images_apres,hd_apres,objectif_at
 15396907909497,Barrière souple voiture pour chien – Séparation sièges avant/arrière,rien-a-ajouter,2,1,0,2,1,non,deja-presente=2,,
 15396908106105,Protection de coffre voiture pour chien – Déperlante 140 x 135 cm,rien-a-ajouter,3,1,0,3,1,non,deja-presente=3,,
 15396908171641,Tube adresse Pawise De Luxe pour chien et chat – 36 mm,rien-a-ajouter,3,0,0,3,0,non,deja-presente=1,,
-15396908237177,Collerette gonflable chien et chat – Protection post-opératoire,simulation,3,1,2,5,1,non,deja-presente=3,,https://api-prod.hofmananimalcare.nl/storage/media/6638/PAWI13006.png https://api-prod.hofmananimalcare.nl/storage/media/970/PAWI13008.png
+15396908237177,Collerette gonflable chien et chat – Protection post-opératoire,rien-a-ajouter,5,1,0,5,1,non,deja-presente=5,,
 15396908335481,Muselière en nylon pour chien – Réglable et confortable,rien-a-ajouter,2,0,0,2,0,non,deja-presente=5,,
 15396908925305,Laisse Mains Libres pour Chien – Idéale pour Running et Jogging,rien-a-ajouter,4,2,0,4,2,non,deja-presente=4,,
-15396908958073,Laisse Longue pour Chien – Laisse d’Entraînement en Coton,simulation,2,0,1,3,0,non,deja-presente=3,,https://api-prod.hofmananimalcare.nl/storage/media/5249/PAWI13516.png
+15396908958073,Laisse Longue pour Chien – Laisse d’Entraînement en Coton,rien-a-ajouter,3,0,0,3,0,non,deja-presente=4,,
 15396909089145,Pawise Latex Pig Boss – Jouet Cochon Sonore pour Chien,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
 15396909678969,Pawise Rainbow World – Anneau de jeu M pour chien,rien-a-ajouter,2,0,0,2,0,non,deja-presente=2,,
 15396909744505,Pawise Giggle Toy – Jouet Sonore pour Chien,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
@@ -495,7 +448,7 @@ id,titre,statut,images_avant,hd_avant,ajoutees,images_apres,hd_apres,objectif_at
 15396916953465,Socles Adhésifs 3M pour Fil de Fixation (lot de 100),rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 15396916986233,Crochets pour Fil de Fixation (lot de 100),rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 15396917019001,Pince à Sertir pour Manchons,rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
-15396917117305,Pulvérisateur de poudre Pro,simulation,4,0,2,6,2,non,deja-presente=4,,https://api-prod.hofmananimalcare.nl/storage/media/66486/POED007_01.png https://api-prod.hofmananimalcare.nl/storage/media/66484/POED007_02.png
+15396917117305,Pulvérisateur de poudre Pro,rien-a-ajouter,6,2,0,6,2,non,deja-presente=6,,
 15396917281145,Excellent Horse – Bloc de pansage,rien-a-ajouter,4,0,0,4,0,non,deja-presente=4,,
 15396917444985,Kit de pansage chevaux complet dans sac à dos transparent,rien-a-ajouter,3,1,0,3,1,non,deja-presente=3,,
 15396917510521,Détergent Polti HPMed – 2 x 50 ml,rien-a-ajouter,3,2,0,3,2,non,deja-presente=3,,
@@ -509,8 +462,6 @@ id,titre,statut,images_avant,hd_avant,ajoutees,images_apres,hd_apres,objectif_at
 15396919148921,Gel Anti-Chenilles Processionnaires – Processierups,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
 15396919443833,Brosse Anti-Poils pour Animaux – Élimination Rapide des Poils sur Canapés et Tapis,rien-a-ajouter,3,0,0,3,0,non,deja-presente=3,,
 15396919476601,Rouleau anti-poils – Élimine facilement poils et peluches,rien-a-ajouter,3,0,0,3,0,non,deja-presente=3,,
-15396919607673,Excellent Pets Dog Psyllium+ 100 g,simulation,1,1,5,6,6,oui,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/40210/PSYL002_05.jpg https://api-prod.hofmananimalcare.nl/storage/media/40208/PSYL002_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/40209/PSYL002_03.jpg https://api-prod.hofmananimalcare.nl/storage/media/40211/PSYL002_04.jpg https://api-prod.hofmananimalcare.nl/storage/media/40207/PSYL002_01.jpg
-15396919640441,Excellent Pets Cat Psyllium+ – Fibres naturelles pour le confort digestif du chat -100g,simulation,1,1,5,6,6,oui,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/40215/PSYL006_05.jpg https://api-prod.hofmananimalcare.nl/storage/media/40213/PSYL006_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/40216/PSYL006_03.jpg https://api-prod.hofmananimalcare.nl/storage/media/40214/PSYL006_04.jpg https://api-prod.hofmananimalcare.nl/storage/media/40212/PSYL006_01.jpg
 15396919837049,Tapette à rats Luchs,rien-a-ajouter,2,1,0,2,1,non,deja-presente=2,,
 15396919869817,Tapette à Rats Snap-A-Rat,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
 15396919902585,Tapette à Rats Snap-A-Rat – Sensibilité Réglable,rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
@@ -518,7 +469,6 @@ id,titre,statut,images_avant,hd_avant,ajoutees,images_apres,hd_apres,objectif_at
 15396920066425,Bas de Porte Flexible Raxit 5 Mètres,rien-a-ajouter,4,0,0,4,0,non,deja-presente=4,,
 15396920099193,Bas de Porte Raxit avec Profilé Inox – 1 Mètre,rien-a-ajouter,2,1,0,2,1,non,deja-presente=2,,
 15396920263033,RelaxoPet EASY Dog – Appareil sonore de relaxation pour chien,rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
-15396920295801,RelaxoPet PRO – Coach de relaxation sonore pour chat,simulation,3,2,1,4,3,oui,,,https://api-prod.hofmananimalcare.nl/storage/media/68272/RELA0117T.png
 15396920394105,Calmoo – Système de relaxation Pure Relax,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 15396920525177,RelaxoPet Cosy Multi-Dry – Serviette microfibre 75 × 90 cm,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 15396920623481,Relaxopet Jouet Câlin pour Chien avec Système de Parfum Relaxant,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
@@ -535,19 +485,12 @@ id,titre,statut,images_avant,hd_avant,ajoutees,images_apres,hd_apres,objectif_at
 15396921311609,Caméra d'Observation Resoluut,rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
 15396922687865,Robocat Mouse – Souris interactive grise à capteur pour chat,rien-a-ajouter,4,0,0,4,0,non,deja-presente=4,,
 15396922786169,Robocat Mouse : la souris interactive pour réveiller l’instinct de chasse de votre chat,rien-a-ajouter,4,0,0,4,0,non,deja-presente=4,,
-15396924359033,Gant microfibre Royal Dry pour chien – Séchage & retrait des poils,simulation,2,1,3,5,4,oui,deja-presente=2 trop-petite=1,,https://api-prod.hofmananimalcare.nl/storage/media/29377/ROYA0018_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/29375/ROYA0018_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/40567/ROYA0018_03.jpg
-15396924391801,Serviette microfibre Royal Dry pour chien – Ultra-absorbante,simulation,2,1,4,6,5,oui,deja-presente=2,,https://api-prod.hofmananimalcare.nl/storage/media/29380/ROYA0020_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/29379/ROYA0020_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/40570/ROYA0020_04.jpg https://api-prod.hofmananimalcare.nl/storage/media/40571/ROYA0020_01.jpg
-15396924424569,Tapis absorbant Royal Dry pour gamelles chien & chat – Antidérapant,simulation,1,1,5,6,6,oui,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/29383/ROYA0022_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/29384/ROYA0022_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/29382/ROYA0022_03.jpg https://api-prod.hofmananimalcare.nl/storage/media/40577/ROYA0024_04.jpg https://api-prod.hofmananimalcare.nl/storage/media/40578/ROYA0024_05.jpg
-15396924457337,Tapis absorbant Royal Dry pour chien – Ultra-absorbant,simulation,4,1,3,7,4,oui,deja-presente=4,,https://api-prod.hofmananimalcare.nl/storage/media/29386/ROYA0024_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/29385/ROYA0024_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/29387/ROYA0024_03.jpg
-15396924916089,Royal Dry – Coussin absorbant pour chien M 53 × 76 cm,simulation,3,1,3,6,4,oui,deja-presente=3,,https://api-prod.hofmananimalcare.nl/storage/media/40636/ROYA0026_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/40637/ROYA0026_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/40634/ROYA0026_03.jpg
 15396924981625,Ruffwood Coffee – Bois de caféier à mâcher S 20 cm,rien-a-ajouter,5,2,0,5,2,non,deja-presente=5 trop-petite=1,,
 15396925014393,Ruffwood Coffee – Bois de caféier à mâcher M 22 cm,rien-a-ajouter,4,2,0,4,2,non,deja-presente=3 trop-petite=1,,
 15396926620025,Collier de Serrage Shield Up Stay Away – 73 cm,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 15396926652793,Support Mural Shield Up Stay Away – 80 mm,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 15396926816633,Skin Derm Propolis Spray 50 ml – Soin protecteur pour la peau,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
-15396927078777,Barrière de Porte Anti-Rongeurs Skipper Roller,simulation,1,0,2,3,2,non,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/68470/c04cffa8-452e-4f1f-ab87-3270af772663.jpg https://api-prod.hofmananimalcare.nl/storage/media/68471/039ea0f1-a976-4325-8bfd-75d47b1df3c6.jpg
-15396927734137,Mangeoire à Oiseaux Intelligente avec Caméra AI,simulation,2,2,6,8,8,oui,,,https://api-prod.hofmananimalcare.nl/storage/media/62447/SMART0020_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/62448/SMART0020_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/62449/SMART0020_03.jpg https://api-prod.hofmananimalcare.nl/storage/media/62454/SMART0020_04.jpg https://api-prod.hofmananimalcare.nl/storage/media/62450/SMART0020_05.jpg https://api-prod.hofmananimalcare.nl/storage/media/62457/SMART0020_06.jpg
-15396927832441,Excellent Pets Smell Control – Neutralisant d’odeurs 250 ml,simulation,1,1,4,5,5,oui,deja-presente=1 trop-petite=1,,https://api-prod.hofmananimalcare.nl/storage/media/64973/SMEL0251_01.png https://api-prod.hofmananimalcare.nl/storage/media/64975/SMEL0251_02.png https://api-prod.hofmananimalcare.nl/storage/media/64974/SMEL0251_03.png https://api-prod.hofmananimalcare.nl/storage/media/64976/SMEL0251_04.png
+15396927078777,Barrière de Porte Anti-Rongeurs Skipper Roller,rien-a-ajouter,3,2,0,3,2,non,deja-presente=3,,
 15396927963513,Anneau de présentation pour licol,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
 15396928422265,Spotted! Pro – Médaille connectée chien & chat M,rien-a-ajouter,6,1,0,6,1,non,deja-presente=3,,
 15396928520569,"Laisse pour Chien Professionnelle – Légère, Robuste et Confortable - Vert - 120 cm",rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
@@ -566,20 +509,15 @@ id,titre,statut,images_avant,hd_avant,ajoutees,images_apres,hd_apres,objectif_at
 15396935762297,"Tickless mini, spécial petit chiens - Rechargeable noir",rien-a-ajouter,1,0,0,1,0,non,deja-presente=1 trop-petite=1,,
 15396935795065,Répulsif anti-tiques & puces à ultrasons pour cheval - 6 mois de protection,rien-a-ajouter,7,2,0,7,2,non,deja-presente=4 trop-petite=1,,
 15396935860601,"TICKLESS® Home – Répulsif Ultrasons Anti-Tiques, Puces et Acariens pour la Maison",rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
-15396936286585,Excellent Pets Total Balance – Soutien digestif chien et chat,simulation,1,1,4,5,5,oui,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/65211/TOTA014_01.png https://api-prod.hofmananimalcare.nl/storage/media/65212/TOTA014_02.png https://api-prod.hofmananimalcare.nl/storage/media/65213/TOTA014_03.png https://api-prod.hofmananimalcare.nl/storage/media/65210/TOTA014_04.png
-15396937728377,Spray nettoyant urine Excellent Pets – Anti-taches et anti-odeurs,simulation,1,1,6,7,7,oui,deja-presente=1 trop-petite=2 doublon-hofman=1,,https://api-prod.hofmananimalcare.nl/storage/media/65472/URIN0015_01.png https://api-prod.hofmananimalcare.nl/storage/media/65473/URIN0015_02.png https://api-prod.hofmananimalcare.nl/storage/media/65474/URIN0015_03.png https://api-prod.hofmananimalcare.nl/storage/media/65263/URIN0014_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/65266/URIN0014_03.jpg https://api-prod.hofmananimalcare.nl/storage/media/30907/URIN0014.png
-15396937761145,Poudre Destructrice d’Odeurs et de Taches d’Urine 1400 ml,simulation,1,1,5,6,6,oui,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/65568/URIN1400_01.png https://api-prod.hofmananimalcare.nl/storage/media/65569/URIN1400_02.png https://api-prod.hofmananimalcare.nl/storage/media/65570/URIN1400_03.png https://api-prod.hofmananimalcare.nl/storage/media/65571/URIN1400_4.png https://api-prod.hofmananimalcare.nl/storage/media/65567/URIN1400_50.png
 15396938088825,"Vaseline protectrice Maxi – peau, coussinets & usages multiples 150ml",rien-a-ajouter,3,1,0,3,1,non,deja-presente=3,,
 15396938154361,"Vaseline protectrice Maxi – peau, coussinets & usages multiples 500ml",rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 15396940284281,Jouet Interactif Chat – Jeu du Fromage et Souris Robot,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
-15396940349817,Excellent Pets Vitamines E+ 250 g,simulation,1,1,5,6,6,oui,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/40225/VITA00250_05.jpg https://api-prod.hofmananimalcare.nl/storage/media/40224/VITA00250_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/40226/VITA00250_03.jpg https://api-prod.hofmananimalcare.nl/storage/media/40223/VITA00250_04.jpg https://api-prod.hofmananimalcare.nl/storage/media/40222/VITA00250_01.jpg
 15396941070713,Starter TL S2/FS22 pour Tube UV,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
 15396941103481,Boerenwinkel – Tapette à mouches,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
 15396941595001,RugBe Zebra – Couverture anti-mouches et anti-eczéma cheval,rien-a-ajouter,3,0,0,3,0,non,deja-presente=3,,
 15396941857145,Raclette Premium Bürsten ultra robuste,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
 15396941922681,Bürsten Walter – Lame de rechange pour tire-l'eau 80 cm,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 15396941955449,Peigne anti-puces et poussières 13 cm pour chien et chat,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
-15396942086521,Conteneur de Stockage pour Aliments – 70 Litres avec Fermeture Twist Lock,simulation,4,2,3,7,5,oui,deja-presente=3,,https://api-prod.hofmananimalcare.nl/storage/media/66498/VOER00004_01.png https://api-prod.hofmananimalcare.nl/storage/media/66500/VOER00004_02.png https://api-prod.hofmananimalcare.nl/storage/media/66499/VOER00004_03.png
 15396942184825,Seau de stockage hermétique avec couvercle verrouillable 40 ou 80L,rien-a-ajouter,4,1,0,4,1,non,deja-presente=4,,
 15396942217593,Double gamelle inox 2 × 450 ml,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
 15396942381433,Pelle à nourriture graduée 2 L en plastique robuste,rien-a-ajouter,6,2,0,6,2,non,deja-presente=3,,
@@ -647,15 +585,12 @@ id,titre,statut,images_avant,hd_avant,ajoutees,images_apres,hd_apres,objectif_at
 15396952670585,Excellent Horse Sand-Away — Élimination du sable & confort intestinal du cheval 6 x 200 g,rien-a-ajouter,2,1,0,2,1,non,deja-presente=2,,
 15396952867193,Shampoing Bio ZEDAN Ginkgo,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
 15396952965497,Jouet Super Veggiez – Le Chou-Fleur,rien-a-ajouter,6,2,0,6,2,non,deja-presente=6,,
-15396953260409,Collerette de convalescence confort ZenCollar,simulation,4,1,4,8,2,non,deja-presente=4 plafond=2 trop-petite=1 doublon-hofman=1,,https://api-prod.hofmananimalcare.nl/storage/media/10799/ZENP5916+1.jpg https://api-prod.hofmananimalcare.nl/storage/media/6691/ZENP5916_ZENP5919_ZENP5922_ZENP5924+GROEP.png https://api-prod.hofmananimalcare.nl/storage/media/11217/ZENP5916.png https://api-prod.hofmananimalcare.nl/storage/media/2501/ZENP5916-ZENP5919-ZENP5922-ZENP5924+GROEP+1.jpg
-15396953391481,Collerette de Convalescence Souple ZenCone,simulation,5,1,3,8,2,non,deja-presente=5 plafond=2 doublon-hofman=2,,https://api-prod.hofmananimalcare.nl/storage/media/10799/ZENP5916+1.jpg https://api-prod.hofmananimalcare.nl/storage/media/14481/ZENP5916+2.jpg https://api-prod.hofmananimalcare.nl/storage/media/11217/ZENP5916.png
+15396953260409,Collerette de convalescence confort ZenCollar,rien-a-ajouter,8,2,0,8,2,non,deja-presente=9 plafond=2 trop-petite=1,,
+15396953391481,Collerette de Convalescence Souple ZenCone,rien-a-ajouter,8,2,0,8,2,non,deja-presente=10 plafond=2,,
 15396953424249,T-Shirt Anti-Stress pour Chien XL,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
-15396953522553,Électrificateur secteur ZoneGuard Energizer Pro 12 km,simulation,2,2,3,5,5,oui,deja-presente=2,,https://api-prod.hofmananimalcare.nl/storage/media/66516/ZONE00015_2.jpg https://api-prod.hofmananimalcare.nl/storage/media/66517/ZONE00015_3.jpg https://api-prod.hofmananimalcare.nl/storage/media/66518/ZONE00015_4.jpg
 15396953555321,Électrificateur secteur ZoneGuard Energizer Pro 50 km,rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
 15396953588089,Électrificateur secteur ZoneGuard Energizer Pro 80 km,rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
 15396953620857,Électrificateur secteur ZoneGuard Energizer Pro 160 km,rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
-15396953653625,Électrificateur ZoneGuard Battery Energizer Pro 9 V - 10km,simulation,2,2,3,5,5,oui,deja-presente=2,,https://api-prod.hofmananimalcare.nl/storage/media/66522/ZONE00055_2.jpg https://api-prod.hofmananimalcare.nl/storage/media/66523/ZONE00055_3.jpg https://api-prod.hofmananimalcare.nl/storage/media/66524/ZONE00055_4.jpg
-15396953686393,Électrificateur solaire ZoneGuard 20 km – Batterie 12 V,simulation,1,1,3,4,4,oui,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/66528/ZONE00085_2.jpg https://api-prod.hofmananimalcare.nl/storage/media/66529/ZONE00085_3.jpg https://api-prod.hofmananimalcare.nl/storage/media/66530/ZONE00085_4.jpg
 15396953719161,Électrificateur solaire ZoneGuard 6 km – Batterie 12 V et panneau 5 W,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
 15396953751929,Kit de stabilité ZoneGuard pour électrificateur,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
 15396953784697,ZoneGuard Câble de raccordement de clip Crocodile 100 cm,rien-a-ajouter,2,1,0,2,1,non,deja-presente=2,,
@@ -676,13 +611,12 @@ id,titre,statut,images_avant,hd_avant,ajoutees,images_apres,hd_apres,objectif_at
 15396954538361,Ruban ZoneGuard BASIC blanc 20 mm 200 m – Chevaux et bovins,rien-a-ajouter,2,1,0,2,1,non,deja-presente=2,,
 15396954571129,Ruban clôture électrique noir 20 mm 200 m – Chevaux et bovins,rien-a-ajouter,2,1,0,2,1,non,deja-presente=2,,
 15396954603897,Ruban clôture électrique blanc 20 mm 200 m – Chevaux et bovins,rien-a-ajouter,2,1,0,2,1,non,deja-presente=2,,
-15396954636665,Ruban clôture électrique BASIC noir 40 mm 200 m – 250 kg,simulation,2,1,2,4,3,oui,deja-presente=2,,https://api-prod.hofmananimalcare.nl/storage/media/66535/Artboard-6.jpg https://api-prod.hofmananimalcare.nl/storage/media/66534/Artboard-7.jpg
 15396954669433,Ruban clôture électrique blanc 40 mm 200 m – Chevaux et bovins,rien-a-ajouter,2,1,0,2,1,non,deja-presente=2,,
 15396954734969,Câble de connexion 2 rubans clôture électrique 40 mm – 80 cm,rien-a-ajouter,2,1,0,2,1,non,deja-presente=2,,
 15396954767737,Câble de connexion ruban clôture électrique 50 mm – 130 cm,rien-a-ajouter,2,0,0,2,0,non,deja-presente=2,,
 15396954800505,ZoneGuard – Connecteurs poignée de porte pour ruban 40 mm – Lot de 10,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
 15396954833273,ZoneGuard – Plaques de départ et fin pour ruban 40 mm – Lot de 10,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
-15396954931577,Connecteurs ruban clôture électrique 20 ou 40 mm – Lot de 10,simulation,6,2,2,8,2,non,deja-presente=3,,https://api-prod.hofmananimalcare.nl/storage/media/12231/ZONE0256+2.png https://api-prod.hofmananimalcare.nl/storage/media/13161/ZONE0256.png
+15396954931577,Connecteurs ruban clôture électrique 20 ou 40 mm – Lot de 10,rien-a-ajouter,8,2,0,8,2,non,deja-presente=5,,
 15396954964345,Connecteurs plastiques ruban clôture électrique 60 mm – Lot de 5,rien-a-ajouter,2,0,0,2,0,non,deja-presente=2,,
 15396955095417,Isolateurs annulaires à distance 22 cm – Lot de 10,rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
 15396955128185,Isolateurs annulaires à clip 6 mm – Lot de 25,rien-a-ajouter,2,0,0,2,0,non,deja-presente=2,,
@@ -732,141 +666,120 @@ id,titre,statut,images_avant,hd_avant,ajoutees,images_apres,hd_apres,objectif_at
 15396956864889,Cravache de Dressage Pro Black,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
 15396956897657,Chambrière 180 cm,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
 15525537251705,Brosse répulsive de toiture VentiBrush 1 m,rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
-15525543346553,Bird Bouncer — cerf-volant effaroucheur anti-oiseaux,simulation,2,1,5,7,6,oui,deja-presente=2 doublon-hofman=1,,https://api-prod.hofmananimalcare.nl/storage/media/67217/KNOC00027_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/67219/KNOC00027_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/67218/KNOC00027_03.jpg https://api-prod.hofmananimalcare.nl/storage/media/67222/KNOC00029_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/67220/KNOC00029_02.jpg
 15525566382457,Plaques de glu de rechange Insect-O-Cutor (lot de 6),rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
 15525567037817,Piège anti-moustiques Knock Pest MosquitoMagnet,rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
-15525573394809,Piège à guêpes Knock Pest (appât inclus),simulation,2,2,5,7,7,oui,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/28/KNOC00118KL+1.jpg https://api-prod.hofmananimalcare.nl/storage/media/68385/KNOC00118KL_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/68386/KNOC00118KL_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/68388/KNOC00118KL_03.jpg https://api-prod.hofmananimalcare.nl/storage/media/68387/KNOC00118KL_04.jpg
-15525573591417,Appât à guêpes Knock Pest,simulation,3,1,4,7,5,oui,deja-presente=3 doublon-hofman=8,,https://api-prod.hofmananimalcare.nl/storage/media/68393/KNOC00118M_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/68395/KNOC00118M_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/68394/KNOC00118M_03.jpg https://api-prod.hofmananimalcare.nl/storage/media/68396/KNOC00118M_04.jpg
-15525574017401,"Spray hygiénique d'ambiance Knock Pest (puces, poux, tiques)",simulation,2,2,4,6,6,oui,deja-presente=2 doublon-hofman=4,,https://api-prod.hofmananimalcare.nl/storage/media/67877/KNOC00116X8_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/67878/KNOC00116X8_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/67876/KNOC00116X8_03.jpg https://api-prod.hofmananimalcare.nl/storage/media/67879/KNOC00116X8_04.jpg
-15525586076025,Rouleau collant jaune anti-mouches,simulation,2,1,5,7,6,oui,deja-presente=2 doublon-hofman=1 trop-petite=1,,https://api-prod.hofmananimalcare.nl/storage/media/8246/KNOC00119+3.jpg https://api-prod.hofmananimalcare.nl/storage/media/2289/KNOC00119+4.jpg https://api-prod.hofmananimalcare.nl/storage/media/35125/KNOC00118ZX+1.png https://api-prod.hofmananimalcare.nl/storage/media/179/KNOC00118ZX+4.png https://api-prod.hofmananimalcare.nl/storage/media/6221/KNOC00118ZX+6.png
 15525965267321,The Ultimate Muzzle — panier de pâturage anti-surpoids pour cheval,rien-a-ajouter,6,0,0,6,0,non,deja-presente=2,,
 15525975294329,Bandage PowerFlex Equine 10 cm,rien-a-ajouter,2,2,0,2,2,non,deja-presente=5 trop-petite=2,,
-15525982273913,Bandage auto-adhésif Animal Profi 10 cm,simulation,5,1,3,8,4,oui,deja-presente=5 doublon-hofman=1,,https://api-prod.hofmananimalcare.nl/storage/media/10814/BAND0000L+3.jpg https://api-prod.hofmananimalcare.nl/storage/media/13841/BAND0000L+4.jpg https://api-prod.hofmananimalcare.nl/storage/media/5172/BAND0000L+2EXTRA.jpg
-15525993709945,Brosse de pansage Excellent Horse,simulation,2,0,2,4,0,non,deja-presente=2 trop-petite=2,,https://api-prod.hofmananimalcare.nl/storage/media/14055/BORS0004E+2.png https://api-prod.hofmananimalcare.nl/storage/media/14803/BORS0004H+3.png
-15526725681529,Brosse démêlante crinière et queue Excellent Supreme,simulation,3,2,4,7,5,oui,deja-presente=3 trop-petite=1,,https://api-prod.hofmananimalcare.nl/storage/media/24225/BORS0005F+2.png https://api-prod.hofmananimalcare.nl/storage/media/33021/BORS0005G+3.png https://api-prod.hofmananimalcare.nl/storage/media/33019/BORS0005G+2.png https://api-prod.hofmananimalcare.nl/storage/media/819/BORS0005E+2.png
-15526866026873,Brosse-gant magnétique de massage pour cheval,simulation,3,0,2,5,0,non,deja-presente=5 trop-petite=2,,https://api-prod.hofmananimalcare.nl/storage/media/5586/BORS0022E.png https://api-prod.hofmananimalcare.nl/storage/media/3391/BORS0022E+1.jpg
-15528681308537,Brosse anti-poils et démêlante,simulation,2,0,1,3,0,non,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/8301/BORS002310+2.png
+15525993709945,Brosse de pansage Excellent Horse,rien-a-ajouter,4,0,0,4,0,non,deja-presente=4 trop-petite=2,,
+15526866026873,Brosse-gant magnétique de massage pour cheval,rien-a-ajouter,5,0,0,5,0,non,deja-presente=7 trop-petite=2,,
+15528681308537,Brosse anti-poils et démêlante,rien-a-ajouter,3,0,0,3,0,non,deja-presente=2,,
 15529335030137,Balai d'écurie Euro (fibres PVC rouges),rien-a-ajouter,4,1,0,4,1,non,deja-presente=1,,
 15529335325049,"Biozin Excellent Horse — complément sabots, poil & peau (arôme pomme)",rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
 15529595109753,Lustrant Hi Gloss crinière & queue (parfum pin),rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
 15529596158329,"Acide citrique 99,5 % (E330) — détartrant multi-usage",rien-a-ajouter,3,2,0,3,2,non,deja-presente=3,,
 15529604252025,Gel de massage Deep Ice — effet froid/chaud (cheval & humain),rien-a-ajouter,2,2,0,2,2,non,deja-presente=2 trop-petite=1,,
-15529604284793,Abreuvoir automatique à flotteur « Toutes espèces »,simulation,4,1,1,5,1,non,deja-presente=2,,https://api-prod.hofmananimalcare.nl/storage/media/13268/DRIN012B.png
-15529604317561,Abreuvoir à palette avec cuillère (bovins & chevaux),simulation,2,0,2,4,2,non,deja-presente=2,,https://api-prod.hofmananimalcare.nl/storage/media/11025/DRIN001A+2.jpg https://api-prod.hofmananimalcare.nl/storage/media/13339/DRIN001A+3.jpg
+15529604284793,Abreuvoir automatique à flotteur « Toutes espèces »,rien-a-ajouter,5,1,0,5,1,non,deja-presente=3,,
+15529604317561,Abreuvoir à palette avec cuillère (bovins & chevaux),rien-a-ajouter,4,2,0,4,2,non,deja-presente=4,,
 15529617588601,Duo Protection Hoof — soin des sabots à la graisse de cheval,rien-a-ajouter,4,1,0,4,1,non,deja-presente=1 trop-petite=1,,
 15529617686905,Élastiques de tressage (crinière & queue),rien-a-ajouter,3,0,0,3,0,non,deja-presente=1,,
-15529617719673,Élastiques silicone Rubber Bands (lot de 500),simulation,2,2,2,4,4,oui,deja-presente=2,,https://api-prod.hofmananimalcare.nl/storage/media/37337/ELAS0501+2.png https://api-prod.hofmananimalcare.nl/storage/media/37334/ELAS0502+2.png
-15529619194233,Seau 15 L avec bec verseur,simulation,5,1,3,8,2,non,deja-presente=5 trop-petite=1,,https://api-prod.hofmananimalcare.nl/storage/media/10897/EMME00019L+1.jpg https://api-prod.hofmananimalcare.nl/storage/media/5904/EMME00019P_EMME00019Q_EMME00019R_EMME00019B_EMME00019S+GROEP.png https://api-prod.hofmananimalcare.nl/storage/media/11553/EMME00019_EMME00019C_EMME00019EMME00019B_EMME00019L+GROEP.png
+15529619194233,Seau 15 L avec bec verseur,rien-a-ajouter,8,2,0,8,2,non,deja-presente=8 trop-petite=1,,
 15529619423609,Seau gradué avec échelle de mesure,rien-a-ajouter,2,0,0,2,0,non,deja-presente=2 trop-petite=1,,
-15529754886521,Excellent Horse Mobility Plus — complément articulations,simulation,2,2,3,5,5,oui,deja-presente=2 trop-petite=1,,https://api-prod.hofmananimalcare.nl/storage/media/63374/B0BX6YTTBP.PT01.jpg https://api-prod.hofmananimalcare.nl/storage/media/63372/B0BX6YTTBP.PT02.jpg https://api-prod.hofmananimalcare.nl/storage/media/63373/B0BX6YTTBP.PT03.jpg
 15529754919289,Excellent Horse Flex HA — complément articulations (liquide),rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
 15529754984825,Excellent Horse Total Balance — cure quotidienne (tourbe naturelle),rien-a-ajouter,2,2,0,2,2,non,deja-presente=2 trop-petite=2,,
 15529755017593,Excellent Horse Shield Spray — spray anti-odeur/insectifuge,rien-a-ajouter,2,1,0,2,1,non,deja-presente=1,,
 15529803940217,Excellent Horse Magnésium Citrate — concentration & muscles,rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
-15529803972985,Excellent Horse Turbo — développement musculaire (algues),simulation,2,2,3,5,5,oui,deja-presente=2,,https://api-prod.hofmananimalcare.nl/storage/media/63264/B0DWSX2R6V.PT01.jpg https://api-prod.hofmananimalcare.nl/storage/media/63265/B0DWSX2R6V.PT02.jpg https://api-prod.hofmananimalcare.nl/storage/media/63266/B0DWSX2R6V.PT03.jpg
 15529969156473,Excellent Horse Odour — spray neutralisant d'odeur,rien-a-ajouter,2,2,0,2,2,non,deja-presente=1,,
-15529987604857,Excellent Horse Baume pour sabots à l'huile de neem,simulation,2,2,2,4,4,oui,deja-presente=2,,https://api-prod.hofmananimalcare.nl/storage/media/59226/EQUI0028B+1.png https://api-prod.hofmananimalcare.nl/storage/media/59224/EQUI0028N+1.png
-15529987735929,Excellent Horse Wave Brush — brosse crinière & queue,simulation,2,2,3,5,5,oui,deja-presente=3 doublon-hofman=2,,https://api-prod.hofmananimalcare.nl/storage/media/41303/EXCE08020+2.png https://api-prod.hofmananimalcare.nl/storage/media/41305/EXCE08020+3.png https://api-prod.hofmananimalcare.nl/storage/media/41306/EXCE08020+4.png
 15529987768697,Excellent Horse Fenugrec — soutien des voies respiratoires,rien-a-ajouter,2,2,0,2,2,non,deja-presente=2 trop-petite=1,,
 15529987867001,Couteau de chaleur Fun 2-en-1 (poignée enfant/femme),rien-a-ajouter,2,0,0,2,0,non,deja-presente=1,,
 15529990914425,Excellent Horse Argile verte en pâte (prête à l'emploi),rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
 15529990947193,Excellent Horse Argile verte en poudre fine,rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
-15529990979961,Longe Exclusive réfléchissante Excellent Horse 2 m,simulation,5,0,3,8,0,non,deja-presente=6 plafond=4 doublon-hofman=2,,https://api-prod.hofmananimalcare.nl/storage/media/8414/HALS2000A+EXTRA2.png https://api-prod.hofmananimalcare.nl/storage/media/12117/HALS2000A+EXTRA1.png https://api-prod.hofmananimalcare.nl/storage/media/2323/HALS2000B+EXTRA1.png
+15529990979961,Longe Exclusive réfléchissante Excellent Horse 2 m,rien-a-ajouter,8,0,0,8,0,non,deja-presente=11 plafond=4,,
 15530031022457,Licol Essential Excellent Horse,rien-a-ajouter,20,0,0,20,0,non,deja-presente=20 plafond=7 trop-petite=1,,
 15530797465977,Paardenpraat TV – Shampoing pour chevaux,rien-a-ajouter,2,2,0,2,2,non,deja-presente=2 trop-petite=1,,
-15530974675321,Covalliero – Sac de pansage,simulation,2,0,1,3,0,non,deja-presente=2 trop-petite=4 doublon-hofman=1,,https://api-prod.hofmananimalcare.nl/storage/media/41050/POET0013+3.JPG
-15530974740857,Tire-bottes cavalier,simulation,2,0,1,3,0,non,deja-presente=2,,https://api-prod.hofmananimalcare.nl/storage/media/7661/RIJL009+3.png
-15530998727033,Vplast – Étrille Original 130 × 65 mm,simulation,2,2,2,4,4,oui,deja-presente=2,,https://api-prod.hofmananimalcare.nl/storage/media/4726/ROSK2003.jpg https://api-prod.hofmananimalcare.nl/storage/media/11510/ROSK2005.jpg
+15530974675321,Covalliero – Sac de pansage,rien-a-ajouter,3,0,0,3,0,non,deja-presente=4 trop-petite=4,,
+15530974740857,Tire-bottes cavalier,rien-a-ajouter,3,0,0,3,0,non,deja-presente=3,,
 15530999415161,Excellent – Pommade noire (soin cutané),rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
 15530999513465,"Excellent – Hand Clean, savon liquide pour les mains",rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
 15531081466233,Excellent Horse – Ail Allicin,rien-a-ajouter,2,2,0,2,2,non,deja-presente=2 trop-petite=1,,
 15531081564537,Excellent Horse – H.M.P. (voies respiratoires),rien-a-ajouter,2,1,0,2,1,non,deja-presente=2,,
-15531402133881,Excellent Horse – Herbes Camomille,simulation,2,1,1,3,1,non,deja-presente=2,,https://api-prod.hofmananimalcare.nl/storage/media/4256/HERB016+1.png
+15531402133881,Excellent Horse – Herbes Camomille,rien-a-ajouter,3,1,0,3,1,non,deja-presente=3,,
 15531402297721,Excellent Horse – Herbes Fenugrec (1 kg),rien-a-ajouter,2,2,0,2,2,non,deja-presente=1,,
-15531403182457,Excellent Horse – Hi Gloss Shampoing brillance couleur 500 ml,simulation,2,2,2,4,4,oui,deja-presente=2,,https://api-prod.hofmananimalcare.nl/storage/media/64567/B0BWV31C8W.PT01.jpg https://api-prod.hofmananimalcare.nl/storage/media/64566/B0BWV31C8W.PT02.jpg
 15531403247993,Excellent Horse – Hi Gloss Shampoing solide (savon) 60 g,rien-a-ajouter,8,0,0,8,0,non,deja-presente=8 trop-petite=3 plafond=6,,
 15531403280761,Excellent Horse – Hi Gloss Filet moussant pour savon,rien-a-ajouter,2,0,0,2,0,non,deja-presente=2,,
-15532597903737,Excellent Horse – Gel huile de sabot,simulation,2,1,1,3,1,non,deja-presente=2 trop-petite=1,,https://api-prod.hofmananimalcare.nl/storage/media/14093/HOEF0008AK+2.png
+15532597903737,Excellent Horse – Gel huile de sabot,rien-a-ajouter,3,1,0,3,1,non,deja-presente=3 trop-petite=1,,
 15532601737593,Excellent Horse – Pochoirs Hi Gloss (lot de 5),rien-a-ajouter,1,1,0,1,1,non,deja-presente=1 trop-petite=1,,
-15532601803129,Excellent Horse – Itch Stop huile alimentaire 1 l,simulation,1,1,3,4,4,oui,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/64710/ITCH0020_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/64712/ITCH0020_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/64711/ITCH0020_03.jpg
 15532601868665,Excellent Horse – Itch Stop Plus pierre à lécher 5 kg,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 15532601966969,Excellent Horse – Itch Stop Plus spray 250 ml,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 15532607504761,Excellent Horse – Huile de foie,rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
 15532607603065,Excellent Horse – Pierre à lécher minérale,rien-a-ajouter,2,0,0,2,0,non,deja-presente=2,,
 15532607635833,Excellent Horse – Tapis de fouille,rien-a-ajouter,2,2,0,2,2,non,deja-presente=2 trop-petite=10,,
-15532609110393,Excellent Horse – Crème Mud Fever Plus 250 ml,simulation,1,1,1,2,1,non,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/13854/MOKC0255+2.png
-15532609175929,Excellent Horse – No Stress Mix 1 kg,simulation,1,1,1,2,2,non,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/24156/STRE01000+STRE02500+1.jpg
+15532609110393,Excellent Horse – Crème Mud Fever Plus 250 ml,rien-a-ajouter,2,1,0,2,1,non,deja-presente=2,,
+15532609175929,Excellent Horse – No Stress Mix 1 kg,rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
 15532609274233,Excellent Horse – No Stress pâte 60 ml,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1 trop-petite=1,,
 15532609307001,"Excellent Horse – Prominent 2,5 kg",rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 15532609372537,Excellent Horse – Support pour pierre à lécher,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 15532609405305,Excellent Horse – Pierre à lécher naturelle (lot 3 × 2 kg),rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
-15532617531769,Excellent Horse – Friandises Sweet Blocks sans céréales,simulation,2,2,3,5,5,oui,deja-presente=1 doublon-hofman=1,,https://api-prod.hofmananimalcare.nl/storage/media/36538/SWEE002AA.png https://api-prod.hofmananimalcare.nl/storage/media/36404/SWEE002ADE.png https://api-prod.hofmananimalcare.nl/storage/media/36405/SWEE002AD+2.png
 15532624216441,Excellent Horse – Vitamine E Plus,rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
-15532624314745,Excellent Horse – Vitasporal (seringue 12 ml),simulation,2,2,4,6,5,oui,deja-presente=2 trop-petite=1,,https://api-prod.hofmananimalcare.nl/storage/media/36825/VITA024A+3.png https://api-prod.hofmananimalcare.nl/storage/media/27673/VITA024S+3.png https://api-prod.hofmananimalcare.nl/storage/media/27671/VITA024S+2.png https://api-prod.hofmananimalcare.nl/storage/media/23870/VITA024A+2.png
 15532624609657,Excellent – Graisse à cuir naturelle,rien-a-ajouter,2,2,0,2,2,non,deja-presente=1 trop-petite=1,,
-15532624707961,Excellent – Licosan Forte 1 kg,simulation,1,1,1,2,2,non,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/3163/LICO0005-LICO0005C+1.jpg
-15532963234169,Excellent – Licol Premium,simulation,5,0,3,8,0,non,deja-presente=20 plafond=5 doublon-hofman=3,,https://api-prod.hofmananimalcare.nl/storage/media/7266/HALS1101A+3.png https://api-prod.hofmananimalcare.nl/storage/media/13032/HALS1101A+1.png https://api-prod.hofmananimalcare.nl/storage/media/7341/HALS1101A+2.png
-15532963299705,"Excellent – Rehy-Tab Plus, comprimés effervescents anti-diarrhée",simulation,2,2,1,3,3,oui,deja-presente=2,,https://api-prod.hofmananimalcare.nl/storage/media/11418/REHY0050+2.jpg
-15532965855609,Excellent – Licol Superior,simulation,5,0,3,8,0,non,deja-presente=20 doublon-hofman=3 plafond=6,,https://api-prod.hofmananimalcare.nl/storage/media/9507/HALS1201A+1.png https://api-prod.hofmananimalcare.nl/storage/media/9180/HALS1201A+2.png https://api-prod.hofmananimalcare.nl/storage/media/10504/HALS1201A+3.png
-15532965888377,Excellent – Pommade propolis & miel Skin Derm,simulation,2,1,2,4,1,non,deja-presente=2,,https://api-prod.hofmananimalcare.nl/storage/media/65838/SKIN0174+1.png https://api-prod.hofmananimalcare.nl/storage/media/2244/SKIN0175+2.png
+15532624707961,Excellent – Licosan Forte 1 kg,rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
+15532963234169,Excellent – Licol Premium,rien-a-ajouter,8,0,0,8,0,non,deja-presente=26 plafond=5,,
+15532965855609,Excellent – Licol Superior,rien-a-ajouter,8,0,0,8,0,non,deja-presente=26 plafond=6,,
+15532965888377,Excellent – Pommade propolis & miel Skin Derm,rien-a-ajouter,4,1,0,4,1,non,deja-presente=4,,
 15532965921145,Excellent – Pierre à lécher en sel gemme naturel 10 kg,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1 trop-petite=1,,
 15532965953913,Excellent – Multivitamines liquides Vit Liquid 1 l,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 15532965986681,Frange anti-mouches,rien-a-ajouter,1,1,0,1,1,non,deja-presente=3 trop-petite=1,,
 15532966052217,Masque anti-mouches avec protection des oreilles,rien-a-ajouter,1,0,0,1,0,non,deja-presente=3,,
-15532967494009,Vplast – Mangeoire 15 l avec anse et crochet,simulation,4,0,1,5,0,non,deja-presente=1 doublon-hofman=3,,https://api-prod.hofmananimalcare.nl/storage/media/10824/VOERB01DB.png
-15532967559545,Vplast – Seau / gamelle d'angle 15 l,simulation,3,0,1,4,1,non,deja-presente=3,,https://api-prod.hofmananimalcare.nl/storage/media/6829/VOERB008D+1.jpg
+15532967494009,Vplast – Mangeoire 15 l avec anse et crochet,rien-a-ajouter,5,0,0,5,0,non,deja-presente=5,,
+15532967559545,Vplast – Seau / gamelle d'angle 15 l,rien-a-ajouter,4,1,0,4,1,non,deja-presente=4,,
 15532967592313,Vplast – Bouchon pour seau/gamelle 15 l,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
-15532967625081,Vplast – Cuillère mélangeuse pour aliments 38 cm,simulation,1,1,1,2,2,non,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/11758/VOERB01AM+2.png
+15532967625081,Vplast – Cuillère mélangeuse pour aliments 38 cm,rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
 15532967657849,Vplast – Mangeoire 6 l,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
 15532967690617,Mangeoire 30 l à crochets plastique,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
-15532967723385,Conteneur à croquettes Gamma Vittles Vault SoftStore #50,simulation,1,0,1,2,1,non,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/8658/GAMM4552+2.jpg
+15532967723385,Conteneur à croquettes Gamma Vittles Vault SoftStore #50,rien-a-ajouter,2,1,0,2,1,non,deja-presente=2,,
 15532969918841,Masque-licol intégré anti-mouches,rien-a-ajouter,3,0,0,3,0,non,deja-presente=3 trop-petite=6,,
-15532969984377,"Râteau à foin et à gazon 60 cm, 19 dents",simulation,1,0,1,2,0,non,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/9707/HOOI047.png
-15532970017145,"Râteau à bord lissant 64 cm, 16 dents",simulation,1,0,1,2,0,non,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/13325/HOOI048+2.png
-15532970082681,Râtelier à foin d'angle 300 l,simulation,1,0,1,2,1,non,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/24682/HOOI0003X.png
-15532970344825,Râtelier à foin Slow Feeder 140 L,simulation,1,0,1,2,1,non,deja-presente=1 trop-petite=2,,https://api-prod.hofmananimalcare.nl/storage/media/4429/HOOI0003M+1.jpg
-15532970443129,Corde de verrouillage pour Slow Feeder,simulation,1,0,2,3,2,non,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/66202/20230710_HOOI080_NL-1.jpg https://api-prod.hofmananimalcare.nl/storage/media/66203/20230710_HOOI080_NL-2.jpg
-15532970475897,Filet à foin cheval Classic,simulation,1,0,2,3,2,non,deja-presente=1 trop-petite=1,67649806434681,https://api-prod.hofmananimalcare.nl/storage/media/13802/HOOI0004+2.jpg https://api-prod.hofmananimalcare.nl/storage/media/13750/HOOI0004+3.jpg
+15532969984377,"Râteau à foin et à gazon 60 cm, 19 dents",rien-a-ajouter,2,0,0,2,0,non,deja-presente=2,,
+15532970017145,"Râteau à bord lissant 64 cm, 16 dents",rien-a-ajouter,2,0,0,2,0,non,deja-presente=2,,
+15532970082681,Râtelier à foin d'angle 300 l,rien-a-ajouter,2,1,0,2,1,non,deja-presente=2,,
+15532970344825,Râtelier à foin Slow Feeder 140 L,rien-a-ajouter,2,1,0,2,1,non,deja-presente=2 trop-petite=2,,
+15532970443129,Corde de verrouillage pour Slow Feeder,rien-a-ajouter,3,2,0,3,2,non,deja-presente=3,,
+15532970475897,Filet à foin cheval Classic,rien-a-ajouter,3,2,0,3,2,non,deja-presente=3 trop-petite=1,67649806434681,
 15532971590009,Râpe à sabot,rien-a-ajouter,2,1,0,2,1,non,deja-presente=2 trop-petite=2,,
-15532971622777,Tubbease – Chausson de sabot,simulation,4,0,3,7,2,non,deja-presente=4,,https://api-prod.hofmananimalcare.nl/storage/media/6802/HOEF109+2.jpg https://api-prod.hofmananimalcare.nl/storage/media/1407/HOEF107+2.jpg https://api-prod.hofmananimalcare.nl/storage/media/18398/HOEF112.png
+15532971622777,Tubbease – Chausson de sabot,rien-a-ajouter,7,2,0,7,2,non,deja-presente=7,,
 15532971721081,Goudron de sabot Hooftar (Stockholm) 1 kg,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 15532971753849,Horse Armor Knockdown – Couverture anti-mouches,rien-a-ajouter,2,0,0,2,0,non,deja-presente=3,,
 15532971884921,Pinceau pour Horse Fly Trap,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
-15532971917689,Horslyx Mini – pierre à lécher 650 g,simulation,6,1,2,8,2,non,deja-presente=6 doublon-hofman=6 plafond=3 trop-petite=1,67649810628985,https://api-prod.hofmananimalcare.nl/storage/media/11675/HORSL010+3.jpg https://api-prod.hofmananimalcare.nl/storage/media/9683/HORSL010+3-kopie.png
+15532971917689,Horslyx Mini – pierre à lécher 650 g,rien-a-ajouter,8,2,0,8,2,non,deja-presente=14 plafond=3 trop-petite=1,67649810628985,
 15532971983225,Horslyx Original 5 kg – pierre à lécher,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 15532972015993,Horslyx Mini – Coffret découverte 6 × 650 g,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 15532972081529,Pinceau à vernis pour sabots Hi Gloss Glitter,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 15595954930041,Jolly Ball 25 cm,rien-a-ajouter,8,0,0,8,0,non,deja-presente=8 plafond=17 trop-petite=2,,
-15595955028345,Jolly Ball Dual 20 cm,simulation,2,0,2,4,2,non,deja-presente=2 doublon-hofman=1,,https://api-prod.hofmananimalcare.nl/storage/media/7326/JOLL008D2+1.jpg https://api-prod.hofmananimalcare.nl/storage/media/13552/JOLL008D2+2.jpg
-15595956928889,Porte-pierre à lécher Robu 10 kg,simulation,2,1,5,7,4,oui,deja-presente=2,,https://api-prod.hofmananimalcare.nl/storage/media/6534/LIKS0001CG+2.jpg https://api-prod.hofmananimalcare.nl/storage/media/11796/LIKS0001C+2.jpg https://api-prod.hofmananimalcare.nl/storage/media/8234/LIKS0001C+3.jpg https://api-prod.hofmananimalcare.nl/storage/media/7996/LIKS0001C.png https://api-prod.hofmananimalcare.nl/storage/media/12042/LIKS0001CG.png
+15595955028345,Jolly Ball Dual 20 cm,rien-a-ajouter,4,2,0,4,2,non,deja-presente=5,,
 15595956961657,Porte-pierre à lécher 2 kg,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
 15595956994425,Vplast – Porte-pierre à lécher Slide 2 kg,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
 15595957059961,Porte-pierre à lécher Dura à encastrer 2 kg,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
-15595957125497,Vplast – Couvercle pour mangeoire 6 l,simulation,1,0,2,3,2,non,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/11597/VOERB009ZD+2.png https://api-prod.hofmananimalcare.nl/storage/media/12134/VOERB009ZD+1.png
-15595959353721,Piège à taons Loer,simulation,7,0,1,8,0,non,deja-presente=7 plafond=2 trop-petite=2,,https://api-prod.hofmananimalcare.nl/storage/media/5082/LOER0010+2.png
-15595959583097,Longe extra-souple 8 m,simulation,2,1,3,5,2,non,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/9184/LONG0002+2.jpg https://api-prod.hofmananimalcare.nl/storage/media/10930/LONG0002.png https://api-prod.hofmananimalcare.nl/storage/media/13968/LONG0002_LONG0004_LONG0007+GROEP.png
+15595957125497,Vplast – Couvercle pour mangeoire 6 l,rien-a-ajouter,3,2,0,3,2,non,deja-presente=3,,
+15595959353721,Piège à taons Loer,rien-a-ajouter,8,0,0,8,0,non,deja-presente=8 plafond=2 trop-petite=2,,
+15595959583097,Longe extra-souple 8 m,rien-a-ajouter,5,2,0,5,2,non,deja-presente=4,,
 15595959615865,MacWet Micro Mesh – Gants d'été (taille 9),rien-a-ajouter,1,0,0,1,0,non,deja-presente=1 trop-petite=1,,
 15595961024889,Lucky Horse – Spray pailleté vert 250 ml,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1 trop-petite=1,,
 15595961090425,Lucky Horse – Spray câlin 250 ml,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1 trop-petite=1,,
-15595961155961,Lucky Horse – Craies colorées arc-en-ciel,simulation,1,0,4,5,0,non,deja-presente=1 trop-petite=1,,https://api-prod.hofmananimalcare.nl/storage/media/13026/LUCK28+7.png https://api-prod.hofmananimalcare.nl/storage/media/939/LUCK28+4.png https://api-prod.hofmananimalcare.nl/storage/media/2327/LUCK28+3.png https://api-prod.hofmananimalcare.nl/storage/media/5790/LUCK28+5.png
+15595961155961,Lucky Horse – Craies colorées arc-en-ciel,rien-a-ajouter,5,0,0,5,0,non,deja-presente=5 trop-petite=1,,
 15595961188729,Lucky Horse – Shine Spray 250 ml,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1 trop-petite=1,,
 15595961254265,Horslyx Mini – Coffret gamme complète 6 × 650 g,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
-15596372525433,Vplast – Peigne à crinière,simulation,6,1,2,8,2,non,deja-presente=8 plafond=3,67649914241401,https://api-prod.hofmananimalcare.nl/storage/media/9138/MANE2001-MANE2002-MANE2003-MANE2004-MANE2005-MANE2006+GROEP.png https://api-prod.hofmananimalcare.nl/storage/media/3821/MANE2005.jpg
-15596372558201,Vplast – Raclette à crottin sans manche,simulation,1,1,2,3,3,oui,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/6777/MEST0006C+4.jpg https://api-prod.hofmananimalcare.nl/storage/media/6140/MEST0006C+3.png
-15596372590969,Brosse de massage & retire-œufs,simulation,1,0,2,3,2,non,deja-presente=4,,https://api-prod.hofmananimalcare.nl/storage/media/4526/POET0000+2.jpg https://api-prod.hofmananimalcare.nl/storage/media/9725/POET0000+1.jpg
+15596372525433,Vplast – Peigne à crinière,rien-a-ajouter,8,2,0,8,2,non,deja-presente=10 plafond=3,67649914241401,
+15596372590969,Brosse de massage & retire-œufs,rien-a-ajouter,3,2,0,3,2,non,deja-presente=6,,
 15596372623737,Excellent – Maxi Skin Cream 1 kg,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
-15596372656505,Maximus Feed & Play – cube à friandises,simulation,4,0,2,6,1,non,deja-presente=4 doublon-hofman=1,,https://api-prod.hofmananimalcare.nl/storage/media/194/MAXI5201+1.jpg https://api-prod.hofmananimalcare.nl/storage/media/2879/MAXI5201_MAXI5203_MAXI5205_MAXI5207+GROEP.png
+15596372656505,Maximus Feed & Play – cube à friandises,rien-a-ajouter,6,1,0,6,1,non,deja-presente=7,,
 15596373574009,Mistboy – pièce de rechange,rien-a-ajouter,2,0,0,2,0,non,deja-presente=2,,
 15596373606777,Vplast – Marchepied / siège d'écurie,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1 trop-petite=1,,
 15596375540089,OK Plast – Mangeoire pour poulain 7 l,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
-15596375605625,OK Plast – Mangeoire / abreuvoir à crochets 11 l,simulation,1,0,2,3,2,non,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/13706/VOERB01B+2.jpg https://api-prod.hofmananimalcare.nl/storage/media/5964/VOERB01B+1.jpg
-15596375638393,OK Plast – Distributeur de foin d'angle 200 l,simulation,1,0,4,5,4,oui,deja-presente=1 doublon-hofman=1,,https://api-prod.hofmananimalcare.nl/storage/media/1693/HOOI0003N+5.jpg https://api-prod.hofmananimalcare.nl/storage/media/10317/HOOI0003N+4.jpg https://api-prod.hofmananimalcare.nl/storage/media/2041/HOOI0003N.jpg https://api-prod.hofmananimalcare.nl/storage/media/2188/HOOI0003N+3.jpg
-15596375703929,OK Plast – Râtelier à foin XL mural 240 l,simulation,1,1,1,2,2,non,deja-presente=1 trop-petite=1,,https://api-prod.hofmananimalcare.nl/storage/media/38174/HOOI0003Z+3.png
+15596375605625,OK Plast – Mangeoire / abreuvoir à crochets 11 l,rien-a-ajouter,3,2,0,3,2,non,deja-presente=3,,
+15596375703929,OK Plast – Râtelier à foin XL mural 240 l,rien-a-ajouter,2,2,0,2,2,non,deja-presente=2 trop-petite=1,,
 15596375736697,OK Plast – Râtelier rond à foin,rien-a-ajouter,2,1,0,2,1,non,deja-presente=2 trop-petite=2,,
-15596375802233,OK Plast – Couvercle Slow Feeder Ø 126 cm,simulation,1,0,3,4,0,non,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/9519/HOOI0003V+2.png https://api-prod.hofmananimalcare.nl/storage/media/11773/HOOI0003V+3.png https://api-prod.hofmananimalcare.nl/storage/media/13181/HOOI0003V+1.png
+15596375802233,OK Plast – Couvercle Slow Feeder Ø 126 cm,rien-a-ajouter,4,0,0,4,0,non,deja-presente=4,,
 15596378980729,Vplast – Fourche à copeaux 115 cm,rien-a-ajouter,10,0,0,10,0,non,deja-presente=1,,
 15596379013497,Vplast – Fourche à copeaux sans manche,rien-a-ajouter,10,0,0,10,0,non,deja-presente=10 trop-petite=3 plafond=6,,
-15596379439481,Vplast – Fourche à copeaux avec manche,simulation,3,0,1,4,1,non,deja-presente=3 trop-petite=1,,https://api-prod.hofmananimalcare.nl/storage/media/35528/MEST0005G+verpakking.png
+15596379439481,Vplast – Fourche à copeaux avec manche,rien-a-ajouter,4,1,0,4,1,non,deja-presente=4 trop-petite=1,,
 15596382683513,Caoutchouc de rechange pour raclette de sol,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
 15596382716281,Porte-selle rond en métal 44 cm,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
 15596382781817,Excellent – Savon glycériné pour cuir 330 g (Citron),rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
@@ -878,9 +791,8 @@ id,titre,statut,images_avant,hd_avant,ajoutees,images_apres,hd_apres,objectif_at
 15596383535481,Plaque nominative d'écurie 70 × 95 mm,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 15596383568249,Anneau d'attache à visser,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
 15615372460409,Wahl – Brosse carde pour chien,rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
-15615372657017,Excellent Horse – Brosse de toilettage multifonction pour cheval,simulation,2,0,2,4,0,non,deja-presente=2 trop-petite=2,,https://api-prod.hofmananimalcare.nl/storage/media/227/BORS0004G+3.png https://api-prod.hofmananimalcare.nl/storage/media/4775/BORS0004F+3.png
-15615654691193,Chuckit! – Ultra Squeaker Ball pour chien,simulation,3,0,5,8,5,oui,deja-presente=3 generique=1 doublon-hofman=5 plafond=2,,https://api-prod.hofmananimalcare.nl/storage/media/39992/Chuckit---A+---Ultra-Balls_03---Standard-Image---Ball-1.png https://api-prod.hofmananimalcare.nl/storage/media/39994/Chuckit---A+---Ultra-Balls_04---Standard-Image---Ball-2.png https://api-prod.hofmananimalcare.nl/storage/media/39880/Chuckit---A+---Blue-Ultra_02---Standard-Image---Fetch.jpg https://api-prod.hofmananimalcare.nl/storage/media/39881/Chuckit---A+---Blue-Ultra_04---Standard-Image---Ball-2.jpg https://api-prod.hofmananimalcare.nl/storage/media/39883/Chuckit---A+---Blue-Ultra_03---Standard-Image---Ball-1.jpg
-15615736414585,Yeowww! – Cigare à l'herbe à chat pour chat,simulation,3,0,2,5,1,non,deja-presente=3 trop-petite=1,,https://api-prod.hofmananimalcare.nl/storage/media/639/YEOW014B+1.jpg https://api-prod.hofmananimalcare.nl/storage/media/14892/YEOW014_YEOW014B_YEOW014E+GROEP.png
+15615372657017,Excellent Horse – Brosse de toilettage multifonction pour cheval,rien-a-ajouter,4,0,0,4,0,non,deja-presente=4 trop-petite=2,,
+15615736414585,Yeowww! – Cigare à l'herbe à chat pour chat,rien-a-ajouter,5,1,0,5,1,non,deja-presente=5 trop-petite=1,,
 15615737135481,"Yeowww! – Chubby Mouse, souris à l'herbe à chat pour chat",rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 15615737168249,Yeowww! – Pomme à l'herbe à chat pour chat,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 15615737201017,Yeowww! – Banane Chicata à l'herbe à chat pour chat,rien-a-ajouter,3,1,0,3,1,non,deja-presente=3 trop-petite=3,,
@@ -889,91 +801,61 @@ id,titre,statut,images_avant,hd_avant,ajoutees,images_apres,hd_apres,objectif_at
 15615738413433,"Yeowww! – Lady Krinkle Bug, coccinelle à l'herbe à chat pour chat",rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 15615738446201,"Yeowww! – My Cat's Balls, duo de balles à l'herbe à chat",rien-a-ajouter,2,0,0,2,0,non,deja-presente=2,,
 15615738478969,Yeowww! – Citron Sour Puss à l'herbe à chat pour chat,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
-15618269839737,AFP Lambswool – Panier donut pour chat,simulation,2,0,5,7,4,oui,deja-presente=2,,https://api-prod.hofmananimalcare.nl/storage/media/11327/AFPK02136+1.jpg https://api-prod.hofmananimalcare.nl/storage/media/3340/AFPK02133+3.jpg https://api-prod.hofmananimalcare.nl/storage/media/3903/AFPK02133+2.jpg https://api-prod.hofmananimalcare.nl/storage/media/5627/AFPK02133+1.jpg https://api-prod.hofmananimalcare.nl/storage/media/1296/AFPK02133_AFOK02136+GROEP.png
 15618412183929,AFP Catoon – Baguette licorne pour chat,rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
 15618415591801,AFP Classic Comfort – Griffoir L pour chat,rien-a-ajouter,2,0,0,2,0,non,deja-presente=2,,
 15618415690105,AFP Knotty Habit – Balle de laine pour chat,rien-a-ajouter,2,0,0,2,0,non,deja-presente=2,,
 15618416902521,AFP Natural Instincts – Canne à plumes oiseau pour chat,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
-15619116368249,AFP Modern Cat – Flash Ball pour chat,simulation,1,0,2,3,2,non,trop-petite=1 deja-presente=1 doublon-hofman=2,,https://api-prod.hofmananimalcare.nl/storage/media/10720/AFPK02087-PINK.jpg https://api-prod.hofmananimalcare.nl/storage/media/1639/AFPK02087-ROZE+1.jpg
-15619116433785,AFP Modern Cat – Toupie Dizzy pour chat,simulation,1,1,2,3,3,oui,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/31711/AFPK02164+2.png https://api-prod.hofmananimalcare.nl/storage/media/31710/AFPK02164+3.png
+15619116368249,AFP Modern Cat – Flash Ball pour chat,rien-a-ajouter,3,2,0,3,2,non,trop-petite=1 deja-presente=5,,
 15619142025593,AFP Whisker Fiesta – Souris taco pour chat,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
 15619146285433,AFP Skywalk – Plateforme d'angle murale pour chat,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1 trop-petite=3,,
 15619146416505,AFP Treats In 'V' Hiders – Tronc écureuil (jeu de fouille) pour chien,rien-a-ajouter,3,2,0,3,2,non,deja-presente=3,,
-15619150152057,AFP Travel Dog – Sac vélo Deluxe avec support pour chien,simulation,1,0,2,3,0,non,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/11181/AFPH08126+3.png https://api-prod.hofmananimalcare.nl/storage/media/12106/AFPH08126+2.png
+15619150152057,AFP Travel Dog – Sac vélo Deluxe avec support pour chien,rien-a-ajouter,3,0,0,3,0,non,deja-presente=3,,
 15619153166713,AFP Natural Instincts – Oiseau rebondissant pour chat,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
 15620678582649,Boerenwinkel – Veste,rien-a-ajouter,1,0,0,1,0,non,deja-presente=5,,
-15662002831737,Lanceur de Balles Chuckit! Pro – Toutes Longueurs,simulation,3,1,4,7,5,oui,deja-presente=4 trop-petite=1 doublon-hofman=2,,"https://api-prod.hofmananimalcare.nl/storage/media/40357/31318_B010IGL3QA_CI_Chuckit-Pro-25M-Max-Glow-Dog-Ball-Launcher,-25-Inch,-Medium-Max-Glow-Ball(2.5-Inch)-20-60-Lbs_Nectar(1).jpg https://api-prod.hofmananimalcare.nl/storage/media/40361/31367_B010K9VN7Y_CI_Chuckit-Pro-18M-Max-Glow-Dog-Ball-Launcher,-18-Length,-Medium-Max-Glow-Ball(2.5-In)-20-60-Lbs_Nectar(5).jpg https://api-prod.hofmananimalcare.nl/storage/media/39761/Chuckit---A+---Launchers_03---Standard-Image---Ball-1.jpg https://api-prod.hofmananimalcare.nl/storage/media/39762/Chuckit---A+---Launchers_04---Standard-Image---Ball-2.jpg"
-15662002930041,"Balles Sifflantes Chuckit! The Whistler – Lot de 2, Toutes Tailles",simulation,2,1,6,8,7,oui,deja-presente=2 doublon-hofman=1 plafond=1,,https://api-prod.hofmananimalcare.nl/storage/media/2378/CHUC0520210+3.jpg https://api-prod.hofmananimalcare.nl/storage/media/40326/20220_B00280MUXU_CI_Chuckit!-Whistler-Ball-Medium-2pack_Nectar.jpg https://api-prod.hofmananimalcare.nl/storage/media/40327/20220_B00280MUXU_CI_Chuckit!-Whistler-Ball-Medium-2pack_Nectar(2).jpg https://api-prod.hofmananimalcare.nl/storage/media/40331/20220_B00280MUXU_CI_Chuckit!-Whistler-Ball-Medium-2pack_Nectar(1).jpg https://api-prod.hofmananimalcare.nl/storage/media/10407/CHUC0520210-CHUC252301+GROEP.jpg https://api-prod.hofmananimalcare.nl/storage/media/1508/CHUC0520210+1.jpg
-15662002995577,Balles de Rapport Chuckit! Fetch Ball – Toutes Tailles,simulation,4,0,4,8,4,oui,deja-presente=4 plafond=4 doublon-hofman=9,,https://api-prod.hofmananimalcare.nl/storage/media/8761/CHUC0519200-CHUC194002-CHUC19400-CHUC19600+GROEP.jpg https://api-prod.hofmananimalcare.nl/storage/media/39813/Chuckit---A+---Fetch-Medley-Bundle_02---Standard-Image---Fetch.jpg https://api-prod.hofmananimalcare.nl/storage/media/39812/Chuckit---A+---Fetch-Medley-Bundle_03---Standard-Image---Ball-1.jpg https://api-prod.hofmananimalcare.nl/storage/media/39815/Chuckit---A+---Fetch-Medley-Bundle_04---Standard-Image---Ball-2.jpg
-15662003061113,Frisbee Flottant Chuckit! Amphibious Zipflight – Toutes Tailles,simulation,2,1,1,3,2,non,deja-presente=2,,https://api-prod.hofmananimalcare.nl/storage/media/3211/CHUC181101-CHUC18100+GROEP.jpg
-15662003093881,Bumper Flottant Chuckit! Amphibious – Toutes Tailles,simulation,2,2,4,6,6,oui,deja-presente=2 trop-petite=3 doublon-hofman=3,,"https://api-prod.hofmananimalcare.nl/storage/media/40304/18300_B001AQZ4FE_CI_Chuckit,-Amphibious-Bumper_Nectar.jpg https://api-prod.hofmananimalcare.nl/storage/media/40318/bumper-1.jpg https://api-prod.hofmananimalcare.nl/storage/media/40319/bumper-2.jpg https://api-prod.hofmananimalcare.nl/storage/media/40320/bumper-3.jpg"
-15662003224953,Balles à Rebonds Fous Chuckit! Erratic – Toutes Tailles,simulation,3,0,1,4,1,non,deja-presente=3,,https://api-prod.hofmananimalcare.nl/storage/media/14552/CHUC20110-CHUC20120-CHUC20130-CHUC013LAD-CHUC013LAF+GROEP.jpg
-15662003257721,Frisbee Souple Chuckit! Paraflight – Toutes Tailles,simulation,2,0,6,8,6,oui,deja-presente=2 plafond=1 doublon-hofman=3,,https://api-prod.hofmananimalcare.nl/storage/media/703/CHUC221101+3.jpg https://api-prod.hofmananimalcare.nl/storage/media/40403/paraflight-1.jpg https://api-prod.hofmananimalcare.nl/storage/media/40404/paraflight-2.jpg https://api-prod.hofmananimalcare.nl/storage/media/40405/paraflight-3.jpg https://api-prod.hofmananimalcare.nl/storage/media/12961/CHUC221101+8.jpg https://api-prod.hofmananimalcare.nl/storage/media/14693/CHUC221101-CHUC221301+GROEP.jpg
-15662003421561,Jouet de Traction Chuckit! Ultra Tug – Toutes Tailles,simulation,3,0,5,8,3,oui,deja-presente=3 plafond=6,,"https://api-prod.hofmananimalcare.nl/storage/media/10490/CHUC231101+4.jpg https://api-prod.hofmananimalcare.nl/storage/media/13814/CHUC231101+5.jpg https://api-prod.hofmananimalcare.nl/storage/media/40486/232201_B008APMO7O_CI_Chuckit-Ultra-Duo-Tug-Dog-Toy,-Medium-Indoor-and-Outdoor-Dog-Ball-for-Dogs-20-60-Pounds_Nectar.jpg https://api-prod.hofmananimalcare.nl/storage/media/8194/CHUC231101+2.png https://api-prod.hofmananimalcare.nl/storage/media/13047/CHUC231201.jpg"
-15662003487097,Jouet de Traction Chuckit! Ultra Duo Tug – Toutes Tailles,simulation,2,1,4,6,4,oui,deja-presente=2,,https://api-prod.hofmananimalcare.nl/storage/media/7512/CHUC232101+4.jpg https://api-prod.hofmananimalcare.nl/storage/media/7683/CHUC232101+2.jpg https://api-prod.hofmananimalcare.nl/storage/media/8102/CHUC232101-CHUC232201+GROEP.jpg https://api-prod.hofmananimalcare.nl/storage/media/8530/CHUC232101.jpg
-15662003618169,"Ballon Chuckit! Kick Fetch – À Lancer du Pied, Toutes Tailles",simulation,2,2,6,8,8,oui,deja-presente=2 trop-petite=1 plafond=1 doublon-hofman=1,,https://api-prod.hofmananimalcare.nl/storage/media/2884/CHUC251101-CHUC251201+GROEP.jpg https://api-prod.hofmananimalcare.nl/storage/media/7038/CHUC251201.jpg https://api-prod.hofmananimalcare.nl/storage/media/9625/CHUC251201+3.jpg https://api-prod.hofmananimalcare.nl/storage/media/39939/Chuckit---A+---Kick-Fetch_03---Standard-Image---Ball-1.png https://api-prod.hofmananimalcare.nl/storage/media/39940/Chuckit---A+---Kick-Fetch_05---Standard-Image---Play.jpg https://api-prod.hofmananimalcare.nl/storage/media/39941/Chuckit---A+---Kick-Fetch_02---Standard-Image---Fetch.jpg
-15662003650937,Bumper Robuste Chuckit! Rugged Bumper – Toutes Tailles,simulation,2,1,6,8,7,oui,deja-presente=2 doublon-hofman=3,,https://api-prod.hofmananimalcare.nl/storage/media/40426/rugged-bumper-1.jpg https://api-prod.hofmananimalcare.nl/storage/media/39928/Chuckit---A+_Rugged-Bumper_03---Standard-Image---size.jpg https://api-prod.hofmananimalcare.nl/storage/media/39927/Chuckit---A+_Rugged-Bumper_05---Standard-Image---Durable-&-Rugged-.jpg https://api-prod.hofmananimalcare.nl/storage/media/39929/Chuckit---A+_Rugged-Bumper_02---Standard-Image---Make-Fetch-Happen.jpg https://api-prod.hofmananimalcare.nl/storage/media/39934/Chuckit---A+_Rugged-Bumper_04---Standard-Image-02.jpg https://api-prod.hofmananimalcare.nl/storage/media/7775/CHUC31929-CHUC33028+GROEP.jpg
-15662003978617,Balles Légères Chuckit! Air Fetch Ball – Toutes Tailles,simulation,4,2,4,8,6,oui,deja-presente=4 plafond=4 doublon-hofman=8 trop-petite=3,,"https://api-prod.hofmananimalcare.nl/storage/media/40362/32141_B07D3FZ15J_CI_Chuckit-Air-Fetch-Ball-Dog-Toy,-Medium-(2.5-Inch-Diameter),-for-dogs-20-60-lbs,-Pack-of-2_Nectar.jpg https://api-prod.hofmananimalcare.nl/storage/media/40368/32141_B07D3FZ15J_CI_Chuckit-Air-Fetch-Ball-Dog-Toy,-Medium-(2.5-Inch-Diameter),-for-dogs-20-60-lbs,-Pack-of-2_Nectar(2).jpg https://api-prod.hofmananimalcare.nl/storage/media/40369/32141_B07D3FZ15J_CI_Chuckit-Air-Fetch-Ball-Dog-Toy,-Medium-(2.5-Inch-Diameter),-for-dogs-20-60-lbs,-Pack-of-2_Nectar(3).jpg https://api-prod.hofmananimalcare.nl/storage/media/13251/CHUC31931-CHUC31932-CHUC31933+1.jpg"
-15662004568441,Lanceur Pliable Chuckit! Fetch & Fold – Original & Mini,simulation,2,2,2,4,4,oui,deja-presente=2 trop-petite=3,,https://api-prod.hofmananimalcare.nl/storage/media/12537/CHUC50739+2.png https://api-prod.hofmananimalcare.nl/storage/media/34152/CHUC60116+2.jpg
+15662003061113,Frisbee Flottant Chuckit! Amphibious Zipflight – Toutes Tailles,rien-a-ajouter,3,2,0,3,2,non,deja-presente=3,,
+15662003224953,Balles à Rebonds Fous Chuckit! Erratic – Toutes Tailles,rien-a-ajouter,4,1,0,4,1,non,deja-presente=4,,
 15662046052729,"Gants Nitrile Sol-Vex – Protection Chimique, Toutes Tailles",rien-a-ajouter,1,0,0,1,0,non,deja-presente=3 trop-petite=3,,
 15662046118265,Gant Keron Premium Basic – Toutes Tailles,rien-a-ajouter,5,0,0,5,0,non,deja-presente=5,,
 15662046183801,Gant Étanche Keron Fine-knit Agua – Toutes Tailles,rien-a-ajouter,5,0,0,5,0,non,deja-presente=5,,
-15662047363449,Leurre NARA Sans Allergène – Tous Parfums,simulation,7,2,1,8,3,oui,deja-presente=10 doublon-hofman=4,,https://api-prod.hofmananimalcare.nl/storage/media/9857/NARA0107+5.jpg
-15662047494521,Tube UV Anti-Moustiques – Toutes Puissances,simulation,2,0,2,4,2,non,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/2382/MUGG050+2.jpg https://api-prod.hofmananimalcare.nl/storage/media/13993/MUGG050+1.jpg
-15662047527289,Répulsif Ultrasonique Knock Pest – Toutes Portées,simulation,2,2,4,6,6,oui,deja-presente=2 trop-petite=2,,https://api-prod.hofmananimalcare.nl/storage/media/67265/KNOC00072_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/67267/KNOC00072_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/34136/KNOC00054+2.png https://api-prod.hofmananimalcare.nl/storage/media/34141/KNOC00072+1.png
+15662047494521,Tube UV Anti-Moustiques – Toutes Puissances,rien-a-ajouter,4,2,0,4,2,non,deja-presente=3,,
 15662047560057,Bloc Appât Fluo-NP Knock Pest – Souris & Rats,rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
-15662047658361,"Grille Anti-Nuisibles – Aération Protégée, Tous Diamètres",simulation,2,2,2,4,3,oui,deja-presente=2 trop-petite=1 doublon-hofman=1,,https://api-prod.hofmananimalcare.nl/storage/media/9879/BIJE005.jpg https://api-prod.hofmananimalcare.nl/storage/media/11375/BIJE005_BIJE007+GROEP.png
-15662047723897,Grillage Anti-Insectes GevelFix – Toutes Dimensions,simulation,2,0,2,4,0,non,deja-presente=1 trop-petite=1,,https://api-prod.hofmananimalcare.nl/storage/media/13505/GEVE0051A.png https://api-prod.hofmananimalcare.nl/storage/media/5836/GEVE0050A-GEVE0051A+1.jpg
+15662047723897,Grillage Anti-Insectes GevelFix – Toutes Dimensions,rien-a-ajouter,4,0,0,4,0,non,deja-presente=3 trop-petite=1,,
 15662054736249,Bloc Track & Trace Fluo-NP – Souris & Rats,rien-a-ajouter,3,2,0,3,2,non,deja-presente=3,,
 15662054769017,"Tube UV-A – Lampe Anti-Insectes, Toutes Puissances",rien-a-ajouter,2,0,0,2,0,non,deja-presente=2 trop-petite=1,,
-15662054801785,Tube UV-A Anti-Éclats BL368 – Tous Formats,simulation,3,0,2,5,2,non,deja-presente=2,,https://api-prod.hofmananimalcare.nl/storage/media/5557/VLIE0001IBE+2.png https://api-prod.hofmananimalcare.nl/storage/media/14378/VLIE0001IBE.png
-15662054834553,Tube UV-A 4 Broches – Lampe Anti-Insectes,simulation,2,0,1,3,0,non,deja-presente=1 trop-petite=2,,https://api-prod.hofmananimalcare.nl/storage/media/13219/VLIE0001IBM_VLIE0001IBN_VLIE0001IBP+GROEP.png
-15662055784825,Piège à Insectes Rampants Knock Pest – Toutes Tailles,simulation,2,2,6,8,5,oui,deja-presente=2 trop-petite=4,,https://api-prod.hofmananimalcare.nl/storage/media/67644/KNOC00115_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/67645/KNOC00115_03.jpg https://api-prod.hofmananimalcare.nl/storage/media/67648/KNOC00155_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/6820/KNOC00116+7.jpg https://api-prod.hofmananimalcare.nl/storage/media/27399/KNOC00116+5.png https://api-prod.hofmananimalcare.nl/storage/media/27396/KNOC00115+5.png
-15662055817593,Poste d'Appâtage pour Gel Knock Pest – Toutes Versions,simulation,2,0,6,8,6,oui,deja-presente=2 doublon-hofman=2,,https://api-prod.hofmananimalcare.nl/storage/media/13685/KNOC00117K+1.jpg https://api-prod.hofmananimalcare.nl/storage/media/68336/KNOC00117K_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/68337/KNOC00117K_03.jpg https://api-prod.hofmananimalcare.nl/storage/media/68338/KNOC00117K_04.jpg https://api-prod.hofmananimalcare.nl/storage/media/68341/KNOC00117K_03.jpg https://api-prod.hofmananimalcare.nl/storage/media/9463/KNOC00117L+1.jpg
-15662055981433,Granulés Appât Reward Knock Pest – Tous Formats,simulation,2,2,5,7,7,oui,deja-presente=2,,https://api-prod.hofmananimalcare.nl/storage/media/2138/KNOC0200+1.jpg https://api-prod.hofmananimalcare.nl/storage/media/67253/KNOC0050_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/67254/KNOC0050_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/67256/KNOC0050_03.jpg https://api-prod.hofmananimalcare.nl/storage/media/67255/KNOC0050_04.jpg
+15662054801785,Tube UV-A Anti-Éclats BL368 – Tous Formats,rien-a-ajouter,5,2,0,5,2,non,deja-presente=4,,
+15662054834553,Tube UV-A 4 Broches – Lampe Anti-Insectes,rien-a-ajouter,3,0,0,3,0,non,deja-presente=2 trop-petite=2,,
 15662056014201,"Larvenol 4GR – Larvicide Professionnel, Tous Formats",rien-a-ajouter,2,2,0,2,2,non,deja-presente=1,,
-15662058602873,Gants de Traite Maxi Milking Gloves DURA – Toutes Tailles,simulation,5,0,2,7,2,non,deja-presente=5,,https://api-prod.hofmananimalcare.nl/storage/media/12948/MAXI0171+MAXI0173+MAXI0175+MAXI0177+1.jpg https://api-prod.hofmananimalcare.nl/storage/media/4085/MAXI0171+1.jpg
+15662058602873,Gants de Traite Maxi Milking Gloves DURA – Toutes Tailles,rien-a-ajouter,7,2,0,7,2,non,deja-presente=7,,
 15662061748601,"Rallonge de Lance Laiton – Mesto, Tous Formats",rien-a-ajouter,2,0,0,2,0,non,deja-presente=2,,
 15663002976633,Piège à taupes Yankee — Junior ou Super,rien-a-ajouter,3,1,0,3,1,non,deja-presente=3,,
-15663003042169,Rouleau d'obturation inox anti-rongeurs NetNox,simulation,2,0,5,7,4,oui,deja-presente=2,,https://api-prod.hofmananimalcare.nl/storage/media/13988/NETN0020+2.jpg https://api-prod.hofmananimalcare.nl/storage/media/5084/NETN0020+1.jpg https://api-prod.hofmananimalcare.nl/storage/media/8757/NETN0010+1.jpg https://api-prod.hofmananimalcare.nl/storage/media/2010/NETN0010+2.jpg https://api-prod.hofmananimalcare.nl/storage/media/5435/NETN0010_NETN0020+GROEP.png
 15663003566457,Mouseshield Classic — mastic répulsif anti-rongeurs,rien-a-ajouter,2,0,0,2,0,non,trop-petite=2 deja-presente=2,,
 15663003599225,Mouseshield Metal Detectable — mastic répulsif détectable,rien-a-ajouter,2,0,0,2,0,non,deja-presente=2 trop-petite=3,,
-15663028175225,Grille d'aération inox anti-nuisibles CavitySafe — boîte de 20,simulation,3,1,5,8,5,oui,deja-presente=3,,https://api-prod.hofmananimalcare.nl/storage/media/66494/SPOU005A_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/66497/SPOU005A_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/3180/SPOU006A+1.jpg https://api-prod.hofmananimalcare.nl/storage/media/6299/SPOU005A+1.jpg https://api-prod.hofmananimalcare.nl/storage/media/5174/SPOU005A_SPOU006A+GROEP.png
 15663028207993,PestWest Chameleon 1×2 — piège lumineux mural à glu,rien-a-ajouter,3,0,0,3,0,non,deja-presente=3,,
 15663028863353,PestWest Chameleon 1×2 Discretion — piège lumineux mural discret,rien-a-ajouter,2,0,0,2,0,non,deja-presente=2,,
 15663028896121,PestWest Chameleon 2×2 — piège lumineux plafonnier à glu,rien-a-ajouter,2,0,0,2,0,non,deja-presente=1,,
-15663065563513,Pièces détachées Mesto Fix Plus — pulvérisateur acides,simulation,5,1,1,6,1,non,deja-presente=6,,https://api-prod.hofmananimalcare.nl/storage/media/8254/MEST450002.png
-15663065596281,Pièces détachées Mesto Inox Plus — pulvérisateur,simulation,5,2,2,7,3,oui,deja-presente=4,,https://api-prod.hofmananimalcare.nl/storage/media/7229/MEST440005+1.jpg https://api-prod.hofmananimalcare.nl/storage/media/5004/MEST440005.png
-15663065760121,Pièces détachées Mesto RS125 — pulvérisateur,simulation,4,2,4,8,4,oui,deja-presente=4 trop-petite=1,,https://api-prod.hofmananimalcare.nl/storage/media/14394/MEST460004+2.jpg https://api-prod.hofmananimalcare.nl/storage/media/10768/MEST460010.png https://api-prod.hofmananimalcare.nl/storage/media/13255/MEST460004.png https://api-prod.hofmananimalcare.nl/storage/media/11490/MEST460005+2.jpg
-15663065792889,Accessoires de pulvérisation Mesto — boucliers & lance télescopique,simulation,3,0,1,4,0,non,deja-presente=3 doublon-hofman=1,,https://api-prod.hofmananimalcare.nl/storage/media/6839/MEST470003+2.png
+15663065563513,Pièces détachées Mesto Fix Plus — pulvérisateur acides,rien-a-ajouter,6,1,0,6,1,non,deja-presente=7,,
+15663065792889,Accessoires de pulvérisation Mesto — boucliers & lance télescopique,rien-a-ajouter,4,0,0,4,0,non,deja-presente=5,,
 15663090073977,"Pistolet doseur pour gel insecticide (Maxforce, Resoluut) 22 cm",rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
 15663090106745,Tube LED UV-A 9 W rétrofit 60 cm pour désinsectiseur,rien-a-ajouter,3,1,0,3,1,non,deja-presente=3,,
-15666881266041,Combinaison de Protection Jetable Tyvek – Toutes Tailles,simulation,3,0,1,4,0,non,deja-presente=3 trop-petite=1,,https://api-prod.hofmananimalcare.nl/storage/media/1302/OVER551-OVER552-OVER553+1.jpg
+15666881266041,Combinaison de Protection Jetable Tyvek – Toutes Tailles,rien-a-ajouter,4,0,0,4,0,non,deja-presente=4 trop-petite=1,,
 15666881331577,Lampe Anti-Insectes PestWest Chameleon Uplight – Tous Coloris,rien-a-ajouter,3,0,0,3,0,non,deja-presente=1,,
-15666881364345,"Plaques de Glu PestWest Chameleon – Lot de 6, Tous Matériaux",simulation,2,0,1,3,0,non,deja-presente=2,,https://api-prod.hofmananimalcare.nl/storage/media/13216/PEST125048.png
+15666881364345,"Plaques de Glu PestWest Chameleon – Lot de 6, Tous Matériaux",rien-a-ajouter,3,0,0,3,0,non,deja-presente=3,,
 15666901352825,Tube Shield Up Stay Away – Toutes Longueurs,rien-a-ajouter,2,2,0,2,2,non,deja-presente=1,,
 15666901385593,Grille d'Aération Inox SpouwSafe – Toutes Longueurs,rien-a-ajouter,7,0,0,7,0,non,deja-presente=7 trop-petite=6,,
-15683097362809,Peluche lapin FantaZoo pour chien,simulation,4,2,2,6,3,oui,deja-presente=2 generique=1 doublon-hofman=2,,https://api-prod.hofmananimalcare.nl/storage/media/5797/FANT008+2.jpg https://api-prod.hofmananimalcare.nl/storage/media/13230/FANT008+1.jpg
-15683097493881,Peluche léopard FantaZoo pour chien,simulation,4,2,2,6,3,oui,deja-presente=2 generique=1 doublon-hofman=2,,https://api-prod.hofmananimalcare.nl/storage/media/14107/FANT011+2.jpg https://api-prod.hofmananimalcare.nl/storage/media/10573/FANT011+1.jpg
-15683097657721,Peluche girafe FantaZoo pour chien – L,simulation,3,2,2,5,3,oui,deja-presente=1 generique=1,,https://api-prod.hofmananimalcare.nl/storage/media/6230/FANT006+2.jpg https://api-prod.hofmananimalcare.nl/storage/media/253/FANT006+1.jpg
-15689882829177,KONG Bat-a-Bout Clackz Caterpillar – Jouet chat 13 cm,simulation,1,0,3,4,0,non,,,https://api-prod.hofmananimalcare.nl/storage/media/38466/KONGCA475E.png https://api-prod.hofmananimalcare.nl/storage/media/38465/KONGCA475E+2.png https://api-prod.hofmananimalcare.nl/storage/media/38467/KONGCA475E+3.png
-15689882894713,KONG Cat Luvs Lizard – Lézard pour chat 17 cm,simulation,1,0,4,5,0,non,,,https://api-prod.hofmananimalcare.nl/storage/media/38120/KONGCA116E.png https://api-prod.hofmananimalcare.nl/storage/media/38119/KONGCA116E+2.png https://api-prod.hofmananimalcare.nl/storage/media/38121/KONGCA116E+3.png https://api-prod.hofmananimalcare.nl/storage/media/38122/KONGCA116E+4.png
-15700069679481,Bâton de lancer Dog Comets Meteor,simulation,5,0,3,8,2,non,deja-presente=9 trop-petite=3 plafond=6 doublon-hofman=4,,https://api-prod.hofmananimalcare.nl/storage/media/39579/COME064_1.jpg https://api-prod.hofmananimalcare.nl/storage/media/2906/COME061+5.jpg https://api-prod.hofmananimalcare.nl/storage/media/4433/COME064+2EXTRA.png
-15700072333689,Seau de 6 balles Dog Comets Meteor Shower — Stardust taille M,simulation,1,1,4,5,5,oui,,,https://api-prod.hofmananimalcare.nl/storage/media/29734/COME019_04.jpg https://api-prod.hofmananimalcare.nl/storage/media/29732/COME019_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/29733/COME019_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/68494/COME019.png
-15700072792441,Balle à lancer avec ficelle rétractable Dog Comets Blazar Jet,simulation,3,0,5,8,0,non,deja-presente=3 doublon-hofman=4 trop-petite=1 plafond=2,,https://api-prod.hofmananimalcare.nl/storage/media/409/COME075A+3.jpg https://api-prod.hofmananimalcare.nl/storage/media/2894/COME075A+2.png https://api-prod.hofmananimalcare.nl/storage/media/3420/COME075A+4.png https://api-prod.hofmananimalcare.nl/storage/media/4240/COME075A+8.png https://api-prod.hofmananimalcare.nl/storage/media/6537/COME075A+7.png
-15700124828025,Jouet de rapport flottant Dog Comets Pan-Stars,simulation,6,1,2,8,2,non,deja-presente=7 trop-petite=1 doublon-hofman=5 plafond=10,67649590329721 67649590526329 67649590002041 67649590788473 67649590428025,https://api-prod.hofmananimalcare.nl/storage/media/62937/COME020_1.png https://api-prod.hofmananimalcare.nl/storage/media/5806/COME020_COME021+GROEP+0.png
-15700125909369,Balle à garnir sonore Dog Comets Moonstone,simulation,5,2,3,8,4,oui,deja-presente=3 trop-petite=1 plafond=7 doublon-hofman=2,67649597702521 67649598292345,https://api-prod.hofmananimalcare.nl/storage/media/39560/COME062_3.jpg https://api-prod.hofmananimalcare.nl/storage/media/7793/COME062-COME067-COME071+groep.jpg https://api-prod.hofmananimalcare.nl/storage/media/7901/COME062+2EXTRA.png
-15700125942137,Dummy de rapport flottant Dog Comets Orion — 20 cm,simulation,3,0,5,8,0,non,deja-presente=3 doublon-hofman=2 trop-petite=1 plafond=3,,https://api-prod.hofmananimalcare.nl/storage/media/1303/COME055A+4.png https://api-prod.hofmananimalcare.nl/storage/media/7277/COME055A+3.png https://api-prod.hofmananimalcare.nl/storage/media/7401/COME055A+2.png https://api-prod.hofmananimalcare.nl/storage/media/4686/COME055A+7.png https://api-prod.hofmananimalcare.nl/storage/media/11944/COME055A+5.png
-15700125974905,Grande balle de rapport Dog Comets Planets — Ø 14 cm,simulation,3,0,3,6,2,non,deja-presente=6 trop-petite=1 doublon-hofman=4,67649594360185,https://api-prod.hofmananimalcare.nl/storage/media/39450/COME042B_4.jpg https://api-prod.hofmananimalcare.nl/storage/media/39449/COME042B_1.jpg https://api-prod.hofmananimalcare.nl/storage/media/1419/COME042B+1.png
-15700126171513,Machine à lancer Dog Comets Star Chaser — Kit complet,simulation,1,1,2,3,3,oui,deja-presente=1 trop-petite=1,,https://api-prod.hofmananimalcare.nl/storage/media/32095/COME041+1.png https://api-prod.hofmananimalcare.nl/storage/media/32092/COME041+2.png
+15689882829177,KONG Bat-a-Bout Clackz Caterpillar – Jouet chat 13 cm,rien-a-ajouter,4,0,0,4,0,non,deja-presente=3,,
+15689882894713,KONG Cat Luvs Lizard – Lézard pour chat 17 cm,rien-a-ajouter,5,0,0,5,0,non,deja-presente=4,,
+15700069679481,Bâton de lancer Dog Comets Meteor,rien-a-ajouter,8,2,0,8,2,non,deja-presente=16 trop-petite=3 plafond=6,,
+15700072792441,Balle à lancer avec ficelle rétractable Dog Comets Blazar Jet,rien-a-ajouter,8,0,0,8,0,non,deja-presente=12 trop-petite=1 plafond=2,,
+15700124828025,Jouet de rapport flottant Dog Comets Pan-Stars,rien-a-ajouter,8,2,0,8,2,non,deja-presente=14 trop-petite=1 plafond=10,67649590329721 67649590526329 67649590002041 67649590788473 67649590428025,
+15700125942137,Dummy de rapport flottant Dog Comets Orion — 20 cm,rien-a-ajouter,8,0,0,8,0,non,deja-presente=10 trop-petite=1 plafond=3,,
+15700125974905,Grande balle de rapport Dog Comets Planets — Ø 14 cm,rien-a-ajouter,6,2,0,6,2,non,deja-presente=13 trop-petite=1,67649594360185,
 15940356538745,Peluche lapin pour chiot AFP Little Buddy,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 15940358340985,"Sacs à déjections Pawise – 3 rouleaux, 60 sacs",rien-a-ajouter,1,1,0,1,1,non,trop-petite=1,,
-15960044470649,KONG Catnip Beaver – Peluche castor à l'herbe à chat,simulation,1,0,1,2,1,non,trop-petite=1,,https://api-prod.hofmananimalcare.nl/storage/media/6642/KONGNB44E+0.jpg
-15960044700025,KONG Catnip Rat – Rat à l'herbe à chat,simulation,1,0,2,3,2,non,,,https://api-prod.hofmananimalcare.nl/storage/media/2709/KONGNR45E+1.jpg https://api-prod.hofmananimalcare.nl/storage/media/5103/KONGNR45E.jpg
-15960044994937,KONG Curlz Teaser – Canne à pêche pour chat,simulation,1,0,3,4,3,oui,,,https://api-prod.hofmananimalcare.nl/storage/media/2164/KONGCAT52E.png https://api-prod.hofmananimalcare.nl/storage/media/628/KONGCAT52E+3.png https://api-prod.hofmananimalcare.nl/storage/media/6987/KONGCAT52E+2.png
+15960044470649,KONG Catnip Beaver – Peluche castor à l'herbe à chat,rien-a-ajouter,2,1,0,2,1,non,trop-petite=1 deja-presente=1,,
+15960044700025,KONG Catnip Rat – Rat à l'herbe à chat,rien-a-ajouter,3,2,0,3,2,non,deja-presente=2,,
 15960050565497,KONG Feather Mouse – Souris à plumes pour chat,rien-a-ajouter,1,0,0,1,0,non,trop-petite=1,,
-15960050762105,KONG Softies Buzzy Lama – Peluche pour chat,simulation,1,0,1,2,1,non,,,https://api-prod.hofmananimalcare.nl/storage/media/18418/KONGCSF53E.png
-15960050794873,KONG – Balles de tennis à grelot pour chat,simulation,1,0,2,3,2,non,,,https://api-prod.hofmananimalcare.nl/storage/media/4178/KONGCA56E.png https://api-prod.hofmananimalcare.nl/storage/media/4991/KONGCA56E+2.png
+15960050762105,KONG Softies Buzzy Lama – Peluche pour chat,rien-a-ajouter,2,1,0,2,1,non,deja-presente=1,,
+15960050794873,KONG – Balles de tennis à grelot pour chat,rien-a-ajouter,3,2,0,3,2,non,deja-presente=2,,
 16003859775865,AFP Doggies' Shoes – Chaussure Renard jouet pour chien,rien-a-ajouter,2,0,0,2,0,non,deja-presente=2,,
 16003860267385,AFP Safari – Serpent « Leave me alone » pour chien,rien-a-ajouter,3,0,0,3,0,non,deja-presente=3,,
 16003860431225,AFP Safari – Peluche paresseux avec corde,rien-a-ajouter,3,0,0,3,0,non,deja-presente=3,,
@@ -997,9 +879,8 @@ id,titre,statut,images_avant,hd_avant,ajoutees,images_apres,hd_apres,objectif_at
 16003867902329,AFP Treats In V – Peluche cache-friandises,rien-a-ajouter,7,1,0,7,1,non,deja-presente=7,,
 16003871113593,AFP Off Street – Collier néoprène mandarine,rien-a-ajouter,5,0,0,5,0,non,deja-presente=4,,
 16003871211897,AFP Off Street – Laisse néoprène mandarine S,rien-a-ajouter,2,0,0,2,0,non,deja-presente=2,,
-16003871244665,AFP Chill Out – Tapis de léchage Glace,simulation,2,0,1,3,0,non,deja-presente=2,,https://api-prod.hofmananimalcare.nl/storage/media/13721/AFPH08189+2.png
+16003871244665,AFP Chill Out – Tapis de léchage Glace,rien-a-ajouter,3,0,0,3,0,non,deja-presente=3,,
 16003871342969,AFP Happy Holidays – Couchage Ours polaire de Noël,rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
-16003871474041,AFP Green Rush – Jouet à l'herbe à chat,simulation,4,2,2,6,4,oui,deja-presente=10,,https://api-prod.hofmananimalcare.nl/storage/media/1684/AFPK02093-EGGPLANT+1.jpg https://api-prod.hofmananimalcare.nl/storage/media/4894/AFPK02093-EGGPLANT.jpg
 16003871572345,AFP Lambswool – Souris et balles à l'herbe à chat,rien-a-ajouter,8,0,0,8,0,non,deja-presente=8 plafond=1,,
 16003871637881,AFP Lambswool – Canne à pêche pour chat,rien-a-ajouter,3,0,0,3,0,non,deja-presente=3,,
 16003871670649,AFP Lambswool – Souris à suspendre à la poignée de porte,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
@@ -1007,41 +888,33 @@ id,titre,statut,images_avant,hd_avant,ajoutees,images_apres,hd_apres,objectif_at
 16003879502201,AFP Crumples – Sac crépitant pour chat violet,rien-a-ajouter,2,0,0,2,0,non,deja-presente=2,,
 16003879698809,"AFP Furry Ball – Fluffer, boule poilue pour chat",rien-a-ajouter,3,0,0,3,0,non,deja-presente=3,,
 16003879895417,Bodyguard – Lit sofa anti-insectes pour chien S,rien-a-ajouter,4,2,0,4,2,non,deja-presente=5 trop-petite=1,,
-16003916792185,Coolpets – Bandana rafraîchissant beige L,simulation,1,1,5,6,6,oui,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/62566/COOL030L_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/62569/COOL030L_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/62571/COOL030L_03.jpg https://api-prod.hofmananimalcare.nl/storage/media/62568/COOL030L_04.jpg https://api-prod.hofmananimalcare.nl/storage/media/62570/COOL030L_05.jpg
-16003917054329,Excellent Pets – Collier anti-aboiement sans choc,simulation,2,2,4,6,6,oui,deja-presente=2,,https://api-prod.hofmananimalcare.nl/storage/media/60682/EXCE7095+3.png https://api-prod.hofmananimalcare.nl/storage/media/60684/EXCE7095+4.png https://api-prod.hofmananimalcare.nl/storage/media/60683/EXCE7095+5.png https://api-prod.hofmananimalcare.nl/storage/media/60681/EXCE7095+6.png
 16003917087097,Fontaine à eau Nature Spa avec filtre UV,rien-a-ajouter,2,1,0,2,1,non,deja-presente=2,,
-16003917152633,Jinkies – Hélicoptère à l'herbe à chat,simulation,2,2,4,6,6,oui,deja-presente=2,,https://api-prod.hofmananimalcare.nl/storage/media/65697/JINK0610-6.png https://api-prod.hofmananimalcare.nl/storage/media/65698/JINK0610-8.png https://api-prod.hofmananimalcare.nl/storage/media/65699/JINK0610-9.png https://api-prod.hofmananimalcare.nl/storage/media/65700/JINK0610-16.png
 16003917185401,"Jolly Pets – Mini ballon de foot violet XS 7,5 cm",rien-a-ajouter,2,1,0,2,1,non,deja-presente=2,,
-16003917250937,Jolly Pets Tug-n-Toss – Balle à poignée violette,simulation,6,1,2,8,2,non,deja-presente=9 trop-petite=1,,https://api-prod.hofmananimalcare.nl/storage/media/18488/JOLL044A-JOLL045A-JOLL046A-JOLL047A+15.jpg https://api-prod.hofmananimalcare.nl/storage/media/18487/JOLL044A-JOLL045A-JOLL046A-JOLL047A+19.jpg
-16003919741305,"Jolly Pets Tuff Tosser S 7,5 cm",simulation,2,1,1,3,2,non,deja-presente=2 trop-petite=2,,https://api-prod.hofmananimalcare.nl/storage/media/5286/JOLL048F+2.jpg
+16003917250937,Jolly Pets Tug-n-Toss – Balle à poignée violette,rien-a-ajouter,8,2,0,8,2,non,deja-presente=11 trop-petite=1,,
+16003919741305,"Jolly Pets Tuff Tosser S 7,5 cm",rien-a-ajouter,3,2,0,3,2,non,deja-presente=3 trop-petite=2,,
 16003919774073,Jolly Pets Romp-n-Roll – Balle sur corde violette,rien-a-ajouter,4,2,0,4,2,non,deja-presente=4,,
 16003919839609,Jolly Pets Bounce-n-Play – Balle rebondissante violette,rien-a-ajouter,3,2,0,3,2,non,deja-presente=2 generique=1,,
 16003919937913,Jolly Pets – Ballon de rugby violet 20 cm,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
-16003919970681,Knock Pest – Collier anti-puces et anti-tiques chien 33 cm,simulation,1,1,4,5,5,oui,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/67688/KNOC00116E_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/67690/KNOC00116E_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/67691/KNOC00116E_03.jpg https://api-prod.hofmananimalcare.nl/storage/media/67689/KNOC00116E_04.jpg
-16003920036217,Knock Pest – Pipette anti-puces et anti-tiques chien ≥ 5 kg,simulation,1,1,4,5,5,oui,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/67816/KNOC00116M_01.jpg https://api-prod.hofmananimalcare.nl/storage/media/67817/KNOC00116M_02.jpg https://api-prod.hofmananimalcare.nl/storage/media/67818/KNOC00116M_03.jpg https://api-prod.hofmananimalcare.nl/storage/media/67819/KNOC00116M_04.jpg
-16003920101753,Tickless Pet – Répulsif à ultrasons anti-tiques et puces,simulation,5,1,1,6,2,non,deja-presente=6 trop-petite=3,74412011159929,https://api-prod.hofmananimalcare.nl/storage/media/4602/TICK101OR+2.jpg
+16003920101753,Tickless Pet – Répulsif à ultrasons anti-tiques et puces,rien-a-ajouter,6,2,0,6,2,non,deja-presente=7 trop-petite=3,74412011159929,
 16003920167289,Pawise – Parc pour chien 8 panneaux S,rien-a-ajouter,2,0,0,2,0,non,deja-presente=2,,
 16003923050873,Pawise – Muselière nylon réglable XS,rien-a-ajouter,2,0,0,2,0,non,deja-presente=2,,
 16003923149177,Spotted! Pro – Laisse d'exposition en cuir noir 180 cm,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
-16003923542393,YowUp! Milky Licks – Friandise crémeuse au poulet pour chat,simulation,1,1,1,2,2,non,deja-presente=1 trop-petite=2,,https://api-prod.hofmananimalcare.nl/storage/media/61241/8437023761724_HD_Back.png
-16003923640697,Petlux V3 XXL – Litière automatique connectée,simulation,1,1,5,6,6,oui,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/61001/Petlux-PL-27-Wit-EAN8720387874767-USP-1.png https://api-prod.hofmananimalcare.nl/storage/media/61002/Petlux-PL-27-Wit-EAN8720387874767-USP-2.png https://api-prod.hofmananimalcare.nl/storage/media/61000/Petlux-PL-27-Wit-EAN8720387874767-USP-3.png https://api-prod.hofmananimalcare.nl/storage/media/60998/Petlux-PL-27-Wit-EAN8720387874767-USP-4.png https://api-prod.hofmananimalcare.nl/storage/media/60999/Petlux-PL-27-Wit-EAN8720387874767-USP-5.png
-16003923739001,"Petlux – Litière tofu manioc 3,5 kg",simulation,2,2,1,3,2,non,deja-presente=2 trop-petite=1,,https://api-prod.hofmananimalcare.nl/storage/media/62147/PETL0003+4.png
+16003923542393,YowUp! Milky Licks – Friandise crémeuse au poulet pour chat,rien-a-ajouter,2,2,0,2,2,non,deja-presente=2 trop-petite=2,,
+16003923739001,"Petlux – Litière tofu manioc 3,5 kg",rien-a-ajouter,3,2,0,3,2,non,deja-presente=3 trop-petite=1,,
 16003923804537,RelaxoPet PRO Touch – Relaxation par le son,rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
-16003925639545,Zenpet ProCollar – Collerette gonflable de convalescence,simulation,4,2,4,8,3,oui,deja-presente=4 trop-petite=3 plafond=1,,https://api-prod.hofmananimalcare.nl/storage/media/6757/ZENP5908+1.jpg https://api-prod.hofmananimalcare.nl/storage/media/14976/ZENP5902.png https://api-prod.hofmananimalcare.nl/storage/media/11672/ZENP5908.png https://api-prod.hofmananimalcare.nl/storage/media/6546/ZENP5902_ZENP5905_ZENP5908_ZENP5910_ZENP5912_ZENP5914+GROEP.png
-16003975741817,YowUp! PetFlurry – Snack crémeux pour chien,simulation,5,1,1,6,2,non,deja-presente=5,,https://api-prod.hofmananimalcare.nl/storage/media/66333/YOWUP280+2.png
+16003975741817,YowUp! PetFlurry – Snack crémeux pour chien,rien-a-ajouter,6,2,0,6,2,non,deja-presente=6,,
 16003975774585,YowUp! Kefir – Snack fermenté canard & potiron pour chien,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 16003975840121,Porte-couvertures mural pivotant pour 3 couvertures,rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
 16003975872889,Excellent Horse – Pâte de soin pour sabots 60 ml,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 16003975938425,Excellent Horse – Crème Mud Cream paturons 250 ml,rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
-16003976003961,Excellent Horse – No Stress Paste 30 ml,simulation,2,2,1,3,3,oui,deja-presente=2,,https://api-prod.hofmananimalcare.nl/storage/media/68658/NOST0013+2.png
-16003976135033,Excellent Horse – Brosse de pansage Grooming Brush,simulation,4,0,1,5,0,non,deja-presente=3 trop-petite=2,,https://api-prod.hofmananimalcare.nl/storage/media/4775/BORS0004F+3.png
-16003976200569,OK Plast – Râtelier d'angle Hay Rack Multi 115 L,simulation,2,0,2,4,0,non,deja-presente=2,,https://api-prod.hofmananimalcare.nl/storage/media/60174/HOOI0003Y+4.png https://api-prod.hofmananimalcare.nl/storage/media/60176/HOOI0003Y+3.png
+16003976135033,Excellent Horse – Brosse de pansage Grooming Brush,rien-a-ajouter,5,0,0,5,0,non,deja-presente=4 trop-petite=2,,
+16003976200569,OK Plast – Râtelier d'angle Hay Rack Multi 115 L,rien-a-ajouter,4,0,0,4,0,non,deja-presente=4,,
 16003977871737,Excellent Horse – Pierre à sel 10 kg,rien-a-ajouter,3,1,0,3,1,non,deja-presente=3,,
 16003977904505,Plaque de nom pour box 11 x 13 cm,rien-a-ajouter,2,0,0,2,0,non,deja-presente=2 trop-petite=1,,
-16003977970041,Tickless Horse – Répulsif à ultrasons anti-tiques,simulation,2,1,1,3,1,non,deja-presente=2 trop-petite=2,,https://api-prod.hofmananimalcare.nl/storage/media/7281/TICK105BE_TICK105BR+GROEP.png
+16003977970041,Tickless Horse – Répulsif à ultrasons anti-tiques,rien-a-ajouter,3,1,0,3,1,non,deja-presente=3 trop-petite=2,,
 16003978002809,RugBe – Chemise anti-mouches et anti-dermite Zèbre avec couvre-cou,rien-a-ajouter,4,0,0,4,0,non,deja-presente=6,,
-16003978068345,Seau de stockage 40 L avec couvercle,simulation,2,0,3,5,0,non,deja-presente=2 doublon-hofman=1,,https://api-prod.hofmananimalcare.nl/storage/media/3144/VOER00007_VOER00008+GROEP_variatie.png https://api-prod.hofmananimalcare.nl/storage/media/6677/VOER00007.png https://api-prod.hofmananimalcare.nl/storage/media/1627/VOER00002_VOER00003+GROEP.png
-16003978133881,vPlast – Mesure à grain Plus 2 L graduée,simulation,3,0,1,4,1,non,deja-presente=4,,https://api-prod.hofmananimalcare.nl/storage/media/14834/VOER0012F+2.jpg
+16003978068345,Seau de stockage 40 L avec couvercle,rien-a-ajouter,5,0,0,5,0,non,deja-presente=6,75055835742585,
+16003978133881,vPlast – Mesure à grain Plus 2 L graduée,rien-a-ajouter,4,1,0,4,1,non,deja-presente=5,,
 16003978199417,vPlast – Mangeoire portable 15 L avec crochets,rien-a-ajouter,2,1,0,2,1,non,deja-presente=2,,
 16003978264953,OK Plast – Mangeoire d'angle 16 L,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
 16003978297721,vPlast – Mangeoire 6 L,rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
@@ -1053,7 +926,7 @@ id,titre,statut,images_avant,hd_avant,ajoutees,images_apres,hd_apres,objectif_at
 16003980099961,ZoneGuard – Isolateur d'angle / tendeur blanc,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 16003980132729,ZoneGuard – Plaque de jonction ruban 40 mm (10 pcs),rien-a-ajouter,2,1,0,2,1,non,deja-presente=2,,
 16003980198265,ZoneGuard – Panneau « Attention clôture électrique »,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
-16003980231033,Dräger – Filtre combiné A2-P3,simulation,3,0,1,4,1,non,deja-presente=3,,https://api-prod.hofmananimalcare.nl/storage/media/741/DRAG6738860+1.jpg
+16003980231033,Dräger – Filtre combiné A2-P3,rien-a-ajouter,4,1,0,4,1,non,deja-presente=4,,
 16003980263801,Dräger – Boîte de stockage pour filtres,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
 16003981312377,Dräger Mabox II – Boîte de rangement pour masque complet,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
 16003981345145,Dräger X-plore – Masque complet,rien-a-ajouter,3,1,0,3,1,non,deja-presente=3 trop-petite=1,,
@@ -1062,39 +935,20 @@ id,titre,statut,images_avant,hd_avant,ajoutees,images_apres,hd_apres,objectif_at
 16003981508985,Laine d'acier inox anti-rongeurs 40 g,rien-a-ajouter,1,1,0,1,1,non,deja-presente=1,,
 16003981541753,Bague de pompe pour fût,rien-a-ajouter,2,0,0,2,0,non,deja-presente=2,,
 16003981574521,Bürsten Walter – Raclette à eau Premium 50 cm,rien-a-ajouter,2,0,0,2,0,non,deja-presente=2,,
-16003981640057,Gobel – Câble antigel 48 m (768 W),simulation,2,1,1,3,1,non,deja-presente=2,,https://api-prod.hofmananimalcare.nl/storage/media/18673/VORST001+GROEP.png
+16003981640057,Gobel – Câble antigel 48 m (768 W),rien-a-ajouter,3,1,0,3,1,non,deja-presente=3,,
 16003981672825,Combinaison jetable avec capuche XL,rien-a-ajouter,1,0,0,1,0,non,deja-presente=1,,
 16003982426489,AFP Off Street – Harnais anti-traction XL,rien-a-ajouter,4,0,0,4,0,non,deja-presente=4,,
-16007086932345,Braaaf Seafood lanières de poisson – Friandise à mâcher pour chien,simulation,1,0,2,3,2,non,deja-presente=1 trop-petite=2,74636566397305,https://api-prod.hofmananimalcare.nl/storage/media/36843/BRAA250102+2.png https://api-prod.hofmananimalcare.nl/storage/media/36844/BRAA250102+3.png
-16007086997881,Braaaf Seafood saumon rouleau sticks – Friandise à mâcher pour chien,simulation,1,0,3,4,3,oui,deja-presente=1 trop-petite=2,74636566724985,https://api-prod.hofmananimalcare.nl/storage/media/37562/BRAA250109+2.png https://api-prod.hofmananimalcare.nl/storage/media/37563/BRAA250109+3.png https://api-prod.hofmananimalcare.nl/storage/media/9807/BRAA250109+3.jpg
-16007087063417,Braaaf Peau de buffle pressed os canard (2pcs) – Friandise à mâcher pour chien,simulation,1,0,2,3,2,non,deja-presente=1,74636566626681,https://api-prod.hofmananimalcare.nl/storage/media/36848/BRAA400271+2.png https://api-prod.hofmananimalcare.nl/storage/media/36850/BRAA400271+3.png
-16007087128953,Braaaf Peau de buffle pressed os poulet (2pcs) – Friandise à mâcher pour chien,simulation,1,0,3,4,3,oui,deja-presente=1,74636566299001,https://api-prod.hofmananimalcare.nl/storage/media/36308/BRAA400272+2.png https://api-prod.hofmananimalcare.nl/storage/media/36310/BRAA400272+3.png https://api-prod.hofmananimalcare.nl/storage/media/11591/BRAA400272+12.jpg
-16007087194489,Braaaf Peau de buffle rouleau sticks poulet – Friandise à mâcher pour chien,simulation,1,0,3,4,3,oui,deja-presente=1,74636566331769,https://api-prod.hofmananimalcare.nl/storage/media/37444/BRAA400278+3.png https://api-prod.hofmananimalcare.nl/storage/media/37445/BRAA400278+2.png https://api-prod.hofmananimalcare.nl/storage/media/12605/BRAA400278+12.jpg
-16007087260025,Braaaf Peau de buffle rouleau sticks canard – Friandise à mâcher pour chien,simulation,1,0,2,3,2,non,deja-presente=1,74636566561145,https://api-prod.hofmananimalcare.nl/storage/media/36839/BRAA400283+2.png https://api-prod.hofmananimalcare.nl/storage/media/36841/BRAA400283+3.png
-16007087292793,Braaaf Tendre agneau slices – Friandises pour chien,simulation,1,0,2,3,2,non,deja-presente=1,74636566233465,https://api-prod.hofmananimalcare.nl/storage/media/37572/BRAA500104+2.png https://api-prod.hofmananimalcare.nl/storage/media/37573/BRAA500104+3.png
-16007087456633,Braaaf Tendre thon stick carrot & vert bean – Friandises pour chien,simulation,1,0,2,3,2,non,deja-presente=1 trop-petite=2,74636566364537,https://api-prod.hofmananimalcare.nl/storage/media/66398/BRAA500115+3.png https://api-prod.hofmananimalcare.nl/storage/media/66399/BRAA500115+2.png
-16007087587705,Braaaf Tendre saumon stick pumpkin & sellery – Friandises pour chien,simulation,1,0,2,3,2,non,deja-presente=1 trop-petite=2,74636566462841,https://api-prod.hofmananimalcare.nl/storage/media/66405/BRAA500118+2.png https://api-prod.hofmananimalcare.nl/storage/media/66403/BRAA500118+3.png
-16007119044985,Chuckit! Ultra balle M – Jouet pour chien,simulation,2,0,6,8,6,oui,trop-petite=1 generique=1 doublon-hofman=1 plafond=1,,https://api-prod.hofmananimalcare.nl/storage/media/36452/CHUC170015.jpg https://api-prod.hofmananimalcare.nl/storage/media/36451/CHUC170015+2.jpg https://api-prod.hofmananimalcare.nl/storage/media/39961/Chuckit---A+---Ultra-Balls_02---Standard-Image---Fetch.jpg https://api-prod.hofmananimalcare.nl/storage/media/39960/Chuckit---A+---Ultra-Balls_03---Standard-Image---Ball-1.png https://api-prod.hofmananimalcare.nl/storage/media/36430/CHUC17001.jpg https://api-prod.hofmananimalcare.nl/storage/media/36431/CHUC17001+2.jpg
-16007119110521,Chuckit! Max glow M 2-pack – Jouet pour chien,simulation,1,0,5,6,5,oui,generique=1,,https://api-prod.hofmananimalcare.nl/storage/media/6764/CHUC33067.jpg https://api-prod.hofmananimalcare.nl/storage/media/39926/Chuckit---A+---Max-Glow_02---Standard-Image---Fetch.jpg https://api-prod.hofmananimalcare.nl/storage/media/39925/Chuckit---A+---Max-Glow_03---Standard-Image---Ball-1.jpg https://api-prod.hofmananimalcare.nl/storage/media/39923/Chuckit---A+---Max-Glow_04---Standard-Image---Ball-2.jpg https://api-prod.hofmananimalcare.nl/storage/media/39924/Chuckit---A+---Max-Glow_05---Standard-Image---Play.jpg
-16007119176057,Chuckit! Ultra squeaker balle M 2-pack – Jouet pour chien,simulation,1,0,4,5,4,oui,deja-presente=1 generique=1,74636604834169,https://api-prod.hofmananimalcare.nl/storage/media/39984/Chuckit---A+---Ultra-Balls_03---Standard-Image---Ball-1.png https://api-prod.hofmananimalcare.nl/storage/media/39985/Chuckit---A+---Ultra-Balls_04---Standard-Image---Ball-2.png https://api-prod.hofmananimalcare.nl/storage/media/39873/Chuckit---A+---Blue-Ultra_02---Standard-Image---Fetch.jpg https://api-prod.hofmananimalcare.nl/storage/media/39874/Chuckit---A+---Blue-Ultra_05---Standard-Image---Play.jpg
-16007119208825,Chuckit! Ultra balle S – Jouet pour chien,simulation,1,0,5,6,5,oui,generique=1,,https://api-prod.hofmananimalcare.nl/storage/media/39964/Chuckit---A+---Ultra-Balls_02---Standard-Image---Fetch.jpg https://api-prod.hofmananimalcare.nl/storage/media/39963/Chuckit---A+---Ultra-Balls_03---Standard-Image---Ball-1.png https://api-prod.hofmananimalcare.nl/storage/media/39966/Chuckit---A+---Ultra-Balls_04---Standard-Image---Ball-2.png https://api-prod.hofmananimalcare.nl/storage/media/36432/CHUC17020.jpg https://api-prod.hofmananimalcare.nl/storage/media/36433/CHUC17020+2.jpg
-16007119274361,Chuckit! Indoor balle – Jouet pour chien,simulation,1,0,5,6,5,oui,trop-petite=1,,https://api-prod.hofmananimalcare.nl/storage/media/4354/CHUC213201.jpg https://api-prod.hofmananimalcare.nl/storage/media/266/CHUC213201+9.jpg https://api-prod.hofmananimalcare.nl/storage/media/1133/CHUC213201+5.jpg https://api-prod.hofmananimalcare.nl/storage/media/39851/Chuckit---A+---Indoor-Fetch_02---Standard-Image---Fetch.jpg https://api-prod.hofmananimalcare.nl/storage/media/39850/Chuckit---A+---Indoor-Fetch_03---Standard-Image---Ball-1.jpg
-16007119372665,Chuckit! Ultra balle L – Jouet pour chien,simulation,1,0,5,6,5,oui,generique=1,,https://api-prod.hofmananimalcare.nl/storage/media/39968/Chuckit---A+---Ultra-Balls_02---Standard-Image---Fetch.jpg https://api-prod.hofmananimalcare.nl/storage/media/39967/Chuckit---A+---Ultra-Balls_03---Standard-Image---Ball-1.png https://api-prod.hofmananimalcare.nl/storage/media/39969/Chuckit---A+---Ultra-Balls_04---Standard-Image---Ball-2.png https://api-prod.hofmananimalcare.nl/storage/media/36434/CHUC17030.jpg https://api-prod.hofmananimalcare.nl/storage/media/36435/CHUC17030+2.jpg
-16007119438201,Chuckit! Ultra squeaker balle L – Jouet pour chien,simulation,1,0,5,6,4,oui,generique=1,,https://api-prod.hofmananimalcare.nl/storage/media/39885/Chuckit---A+---Blue-Ultra_02---Standard-Image---Fetch.jpg https://api-prod.hofmananimalcare.nl/storage/media/39883/Chuckit---A+---Blue-Ultra_03---Standard-Image---Ball-1.jpg https://api-prod.hofmananimalcare.nl/storage/media/39886/Chuckit---A+---Blue-Ultra_04---Standard-Image---Ball-2.jpg https://api-prod.hofmananimalcare.nl/storage/media/39884/Chuckit---A+---Blue-Ultra_05---Standard-Image---Play.jpg https://api-prod.hofmananimalcare.nl/storage/media/18239/CHUC52069.png
-16007119536505,Chuckit! Kick fetch L – Jouet pour chien,simulation,1,0,5,6,5,oui,deja-presente=1,74636604342649,"https://api-prod.hofmananimalcare.nl/storage/media/2884/CHUC251101-CHUC251201+GROEP.jpg https://api-prod.hofmananimalcare.nl/storage/media/40489/251201_B0084DRJKO_CI_Chuckit-Kick-Fetch-Ball-Dog-Toy,-Large-(8-Inch)_Nectar(1).jpg https://api-prod.hofmananimalcare.nl/storage/media/8237/CHUC251201+1.jpg https://api-prod.hofmananimalcare.nl/storage/media/9625/CHUC251201+3.jpg https://api-prod.hofmananimalcare.nl/storage/media/39944/Chuckit---A+---Kick-Fetch_03---Standard-Image---Ball-1.png"
-16007119602041,Chuckit! Max glow M – Jouet pour chien,simulation,1,0,5,6,5,oui,generique=1,,"https://api-prod.hofmananimalcare.nl/storage/media/40437/33067_B0171NK6TI_CI_Chuckit-Max-Glow-Ball-Dog-Toy,-Medium-(2.5-Inch-Diameter)-for-dogs-20-60-lbs,-Pack-of-2_Nectar(1).jpg https://api-prod.hofmananimalcare.nl/storage/media/3516/CHUC32313.jpg https://api-prod.hofmananimalcare.nl/storage/media/39910/Chuckit---A+---Max-Glow_02---Standard-Image---Fetch.jpg https://api-prod.hofmananimalcare.nl/storage/media/39907/Chuckit---A+---Max-Glow_03---Standard-Image---Ball-1.jpg https://api-prod.hofmananimalcare.nl/storage/media/39908/Chuckit---A+---Max-Glow_04---Standard-Image---Ball-2.jpg"
-16007119634809,Chuckit! Max glow S – Jouet pour chien,simulation,1,0,5,6,5,oui,generique=1,,https://api-prod.hofmananimalcare.nl/storage/media/15241/CHUC32312.jpg https://api-prod.hofmananimalcare.nl/storage/media/39914/Chuckit---A+---Max-Glow_02---Standard-Image---Fetch.jpg https://api-prod.hofmananimalcare.nl/storage/media/39913/Chuckit---A+---Max-Glow_03---Standard-Image---Ball-1.jpg https://api-prod.hofmananimalcare.nl/storage/media/39912/Chuckit---A+---Max-Glow_04---Standard-Image---Ball-2.jpg https://api-prod.hofmananimalcare.nl/storage/media/9518/CHUC32312+1.jpg
-16007119765881,Excellent Himalaya liksteen – Soin pour chevaux,simulation,1,0,3,4,2,non,trop-petite=2,,https://api-prod.hofmananimalcare.nl/storage/media/14007/LIKS0020+1.jpg https://api-prod.hofmananimalcare.nl/storage/media/28167/LIKS0020.png https://api-prod.hofmananimalcare.nl/storage/media/1619/LIKS0020+2.jpg
-16007119831417,Jolly Soccer balle oceaan bleu – Jouet pour chien,simulation,1,0,1,2,1,non,deja-presente=1 generique=3,,https://api-prod.hofmananimalcare.nl/storage/media/18619/JOLL037F.png
-16007119896953,Jolly Soccer balle orange – Jouet pour chien,simulation,2,0,6,8,5,oui,deja-presente=2 generique=3,,https://api-prod.hofmananimalcare.nl/storage/media/1511/JOLL036B-JOLL037+1.jpg https://api-prod.hofmananimalcare.nl/storage/media/3971/JOLL036B-JOLL037B+2.jpg https://api-prod.hofmananimalcare.nl/storage/media/13656/JOLL036B-JOLL037B+3.jpg https://api-prod.hofmananimalcare.nl/storage/media/18366/JOLL036B.png https://api-prod.hofmananimalcare.nl/storage/media/18615/JOLL037B.png https://api-prod.hofmananimalcare.nl/storage/media/8747/JOLL037B.png
-16007119995257,Chuckit! Amphibious balls 3-pack – Jouet pour chien,simulation,1,0,1,2,1,non,deja-presente=1,74636604735865,https://api-prod.hofmananimalcare.nl/storage/media/5349/CHUC32355+2.jpg
-16007120093561,Chuckit! Fetch balle M – Jouet pour chien,simulation,1,0,5,6,5,oui,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/8761/CHUC0519200-CHUC194002-CHUC19400-CHUC19600+GROEP.jpg https://api-prod.hofmananimalcare.nl/storage/media/39826/Chuckit---A+---Fetch-Medley-Bundle_02---Standard-Image---Fetch.jpg https://api-prod.hofmananimalcare.nl/storage/media/39824/Chuckit---A+---Fetch-Medley-Bundle_03---Standard-Image---Ball-1.jpg https://api-prod.hofmananimalcare.nl/storage/media/39825/Chuckit---A+---Fetch-Medley-Bundle_04---Standard-Image---Ball-2.jpg https://api-prod.hofmananimalcare.nl/storage/media/39827/Chuckit---A+---Fetch-Medley-Bundle_05---Standard-Image---Play.jpg
-16007120159097,Chuckit! Kick fetch S – Jouet pour chien,simulation,1,0,4,5,4,oui,deja-presente=1 trop-petite=1,74636604572025,https://api-prod.hofmananimalcare.nl/storage/media/2884/CHUC251101-CHUC251201+GROEP.jpg https://api-prod.hofmananimalcare.nl/storage/media/39939/Chuckit---A+---Kick-Fetch_03---Standard-Image---Ball-1.png https://api-prod.hofmananimalcare.nl/storage/media/39940/Chuckit---A+---Kick-Fetch_05---Standard-Image---Play.jpg https://api-prod.hofmananimalcare.nl/storage/media/39941/Chuckit---A+---Kick-Fetch_02---Standard-Image---Fetch.jpg
-16007120224633,Chuckit! Ultra ring – Jouet pour chien,simulation,1,0,2,3,2,non,deja-presente=1,74636604506489,https://api-prod.hofmananimalcare.nl/storage/media/8667/CHUC32139+2.jpg https://api-prod.hofmananimalcare.nl/storage/media/12399/CHUC32139+3.jpg
-16007120290169,Chuckit! Indoor slider – Jouet pour chien,simulation,1,0,3,4,3,oui,deja-presente=1 trop-petite=2,,https://api-prod.hofmananimalcare.nl/storage/media/39937/Chuckit---A+---Flying-Discs_02---Standard-Image---Fetch.jpg https://api-prod.hofmananimalcare.nl/storage/media/39938/Chuckit---A+---Flying-Discs_03---Standard-Image---Ball-1.jpg https://api-prod.hofmananimalcare.nl/storage/media/39936/Chuckit---A+---Flying-Discs_04---Standard-Image---Ball-2.jpg
-16007120322937,Jolly Soccer balle vert – Jouet pour chien,simulation,2,0,4,6,4,oui,deja-presente=2 generique=3,,https://api-prod.hofmananimalcare.nl/storage/media/14452/JOLL036D-JOLL037D+2.jpg https://api-prod.hofmananimalcare.nl/storage/media/4519/JOLL036D-JOLL037D+1.jpg https://api-prod.hofmananimalcare.nl/storage/media/18368/JOLL036D.png https://api-prod.hofmananimalcare.nl/storage/media/18617/JOLL037D.png
-16007120388473,Jolly Soccer balle bleu – Jouet pour chien,simulation,1,0,5,6,5,oui,deja-presente=1,,https://api-prod.hofmananimalcare.nl/storage/media/9478/JOLL036F-JOLL037F+6.jpg https://api-prod.hofmananimalcare.nl/storage/media/6472/JOLL036F-JOLL037F+7.jpg https://api-prod.hofmananimalcare.nl/storage/media/7378/JOLL036F-JOLL037F+2.jpg https://api-prod.hofmananimalcare.nl/storage/media/9050/JOLL036F-JOLL037F+3.jpg https://api-prod.hofmananimalcare.nl/storage/media/18370/JOLL036F.png
-16007120454009,Jolly Soccer balle rouge – Jouet pour chien,simulation,2,0,2,4,2,non,deja-presente=2 generique=3,,https://api-prod.hofmananimalcare.nl/storage/media/18371/JOLL036R.png https://api-prod.hofmananimalcare.nl/storage/media/18620/JOLL037R.png
+16007086932345,Braaaf Seafood lanières de poisson – Friandise à mâcher pour chien,rien-a-ajouter,3,2,0,3,2,non,deja-presente=3 trop-petite=2,74636566397305,
+16007087063417,Braaaf Peau de buffle pressed os canard (2pcs) – Friandise à mâcher pour chien,rien-a-ajouter,3,2,0,3,2,non,deja-presente=3,74636566626681,
+16007087260025,Braaaf Peau de buffle rouleau sticks canard – Friandise à mâcher pour chien,rien-a-ajouter,3,2,0,3,2,non,deja-presente=3,74636566561145,
+16007087292793,Braaaf Tendre agneau slices – Friandises pour chien,rien-a-ajouter,3,2,0,3,2,non,deja-presente=3,74636566233465,
+16007087456633,Braaaf Tendre thon stick carrot & vert bean – Friandises pour chien,rien-a-ajouter,3,2,0,3,2,non,deja-presente=3 trop-petite=2,74636566364537,
+16007087587705,Braaaf Tendre saumon stick pumpkin & sellery – Friandises pour chien,rien-a-ajouter,3,2,0,3,2,non,deja-presente=3 trop-petite=2,74636566462841,
+16007119765881,Excellent Himalaya liksteen – Soin pour chevaux,rien-a-ajouter,4,2,0,4,2,non,deja-presente=3 trop-petite=2,,
+16007119831417,Jolly Soccer balle oceaan bleu – Jouet pour chien,rien-a-ajouter,2,1,0,2,1,non,deja-presente=2 generique=3,,
+16007119995257,Chuckit! Amphibious balls 3-pack – Jouet pour chien,rien-a-ajouter,2,1,0,2,1,non,deja-presente=2,74636604735865,
+16007120224633,Chuckit! Ultra ring – Jouet pour chien,rien-a-ajouter,3,2,0,3,2,non,deja-presente=3,74636604506489,
+16007120454009,Jolly Soccer balle rouge – Jouet pour chien,rien-a-ajouter,4,2,0,4,2,non,deja-presente=4 generique=3,,
 16037818696057,YowUp! PetFlurry Bouchées Dinde & Pomme – Édition Noël 2026,rien-a-ajouter,2,2,0,2,2,non,deja-presente=2,,
 16058638172537,KONG Extreme Flyer,rien-a-ajouter,3,2,0,3,2,non,deja-presente=3,,
 16058638270841,KONG Wubba™ Ballistic High-Viz,rien-a-ajouter,2,0,0,2,0,non,deja-presente=2,,
@@ -1192,4 +1046,3 @@ id,titre,statut,images_avant,hd_avant,ajoutees,images_apres,hd_apres,objectif_at
 16060755542393,KONG Wild Low Stuff,rien-a-ajouter,6,0,0,6,0,non,deja-presente=6,,
 16060755706233,KONG Artz,rien-a-ajouter,7,0,0,7,0,non,deja-presente=7,,
 16060755804537,KONG Toughz,rien-a-ajouter,4,1,0,4,1,non,deja-presente=2,,
-16061888725369,KONG Tuggz,simulation,4,2,1,5,3,oui,deja-presente=3 doublon-hofman=1,74636597100921 73703471153529,https://api-prod.hofmananimalcare.nl/storage/media/2435/KONGRTGX1E.png
