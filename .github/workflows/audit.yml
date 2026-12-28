@@ -1,0 +1,41 @@
+name: Truffeo - Controle hebdomadaire
+
+on:
+  schedule:
+    # Lundi 04h23 UTC
+    - cron: "23 4 * * 1"
+  workflow_dispatch:
+    inputs:
+      jours:
+        description: "Nombre de jours de commandes a analyser"
+        type: string
+        default: "7"
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+
+      # Aucun artefact : le depot est public, le detail part par e-mail.
+      - name: Controle
+        env:
+          HOFMAN_API_KEY: ${{ secrets.HOFMAN_API_KEY }}
+          SHOPIFY_TOKEN:  ${{ secrets.SHOPIFY_TOKEN }}
+          SHOPIFY_STORE:  ${{ secrets.SHOPIFY_STORE }}
+          JOURS:          ${{ inputs.jours || '7' }}
+          MAIL_TO:   ${{ secrets.MAIL_TO }}
+          MAIL_FROM: ${{ secrets.MAIL_FROM }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+        run: python audit_boutique.py
