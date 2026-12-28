@@ -20,6 +20,8 @@ Ce dépôt est public : ne jamais y écrire de chiffre d'affaires, prix d'achat,
 - **Trafic** : une grande partie des sessions vient de robots (ordinateur, États-Unis, pages `/en`, paiement atteint sans ajout au panier). Mesurer la conversion avec `WHERE session_country = 'France'`.
 - **Marge** : le `gross_profit` de Shopify ignore les ventes sans prix d'achat. Calculer la marge seulement sur les lignes dont `unitCost` est renseigné, et indiquer la part couverte.
 - **Prix** : les prix sont TTC, les achats HT. Marge = prix ÷ 1,2 − achat − 13 % de charges sur le prix HT − port non refacturé.
+- **Prix d'achat** : `unitCost` peut être faux ou ancien, avec ou sans transport selon les fiches. Avant de proposer un changement de prix, le vérifier sur la facture fournisseur (`list_supplier_invoices` puis `get_attachment` dans Qonto, ou Gmail si la lecture est disponible). Sans facture, demander à Séb et ne pas annoncer de perte.
+- **Port refacturé** : ajouter le port payé par le client (TTC ÷ 1,2) avant de conclure à une perte.
 - **Couveuses** : gros chiffre d'affaires, faible marge. Toujours les présenter à part, sinon elles masquent le reste.
 - **Commandes** : retirer les annulations, et distinguer rupture (`INVENTORY`) et autres motifs.
 - **Stock** : un stock à 0 non suivi reste vendable. Se fier à `availableForSale`, pas à `inventory_total`.
