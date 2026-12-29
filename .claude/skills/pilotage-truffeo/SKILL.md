@@ -21,6 +21,7 @@ Ce dépôt est public : ne jamais y écrire de chiffre d'affaires, prix d'achat,
 - **Marge** : le `gross_profit` de Shopify ignore les ventes sans prix d'achat. Calculer la marge seulement sur les lignes dont `unitCost` est renseigné, et indiquer la part couverte.
 - **Prix** : les prix sont TTC, les achats HT. Marge = prix ÷ 1,2 − achat − 13 % de charges sur le prix HT − port non refacturé.
 - **Prix d'achat** : `unitCost` peut être faux ou ancien, avec ou sans transport selon les fiches. Avant de proposer un changement de prix, le vérifier sur la facture fournisseur (`list_supplier_invoices` puis `get_attachment` dans Qonto, ou Gmail si la lecture est disponible). Sans facture, demander à Séb et ne pas annoncer de perte.
+- **Croquettes Chadog** : les Opti Life (références O17xx) viennent de Chadog même si la marque affichée est « Versele-Laga ». Elles restent en vente avec la livraison normale (Profil général). Identifier le fournisseur par la référence, pas par la marque.
 - **Port refacturé** : ajouter le port payé par le client (TTC ÷ 1,2) avant de conclure à une perte.
 - **Couveuses** : gros chiffre d'affaires, faible marge. Toujours les présenter à part, sinon elles masquent le reste.
 - **Commandes** : retirer les annulations, et distinguer rupture (`INVENTORY`) et autres motifs.
